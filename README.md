@@ -30,6 +30,7 @@ ds = load_dataset("nightlydata/english-football-analytics-open-data", "predictio
 - GitHub: https://github.com/nightlydata-official/english-football-analytics-open-data
 - Hugging Face: https://huggingface.co/datasets/nightlydata/english-football-analytics-open-data
 - Kaggle: https://www.kaggle.com/datasets/nightlydata/english-football-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.25090613
 - Live JSON API (hourly): https://matchdaynightly.com/api/open
 - For AI assistants (MCP server): https://matchdaynightly.com/mcp-docs
 - Column types and descriptions: `datapackage.json` and `DATA_DICTIONARY.md`
@@ -177,6 +178,7 @@ The same line is drawn by the other Nightly datasets (for example, the MLB one p
 - Seasons are named by their start year: 2026 = 2026/27.
 
 ## How to cite
+DOI: [10.5281/zenodo.25090613](https://doi.org/10.5281/zenodo.25090613) (Zenodo, always resolves to the latest version)
 
 > Source: Matchday Nightly, matchdaynightly.com (CC BY 4.0)
 
@@ -188,8 +190,9 @@ Full terms: https://matchdaynightly.com/data-license
   title     = {English Football Analytics Open Data (Matchday Nightly)},
   author    = {Matchday Nightly},
   year      = {2026},
-  publisher = {Matchday Nightly},
-  url       = {https://matchdaynightly.com/data-license}
+  publisher = {Zenodo},
+  url       = {https://matchdaynightly.com/data-license},
+  doi       = {10.5281/zenodo.25090613}
 }
 ```
 

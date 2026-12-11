@@ -8,6 +8,7 @@ authors:
     website: "https://matchdaynightly.com"
 version: "2026.12.11"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25090613"
 license: CC-BY-4.0
 url: "https://matchdaynightly.com/data-license"
 repository: "https://github.com/nightlydata-official/english-football-analytics-open-data"
