@@ -1,0 +1,1748 @@
+{
+ "name": "english-football-analytics-open-data",
+ "title": "English Football Analytics Open Data (Matchday Nightly)",
+ "description": "Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated weekly from https://matchdaynightly.com.",
+ "version": "2026.12.11",
+ "created": "2026-12-11T12:30:42.912Z",
+ "homepage": "https://matchdaynightly.com/data-license",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Matchday Nightly",
+   "path": "https://matchdaynightly.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Matchday Nightly",
+   "path": "https://matchdaynightly.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "football",
+  "sports",
+  "tabular",
+  "premier league",
+  "efl championship",
+  "sports analytics",
+  "open data"
+ ],
+ "resources": [
+  {
+   "name": "clubs",
+   "path": "data/clubs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The 44 clubs of the season (Premier League and Championship): competition, ground, city, capacity, league position and record, our Elo, attack, defence and power ratings, last five results.",
+   "schema": {
+    "fields": [
+     {
+      "name": "club_id",
+      "description": "Club id (the official Premier League / Opta id, shared by both divisions)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "short_name",
+      "description": "Short club name",
+      "type": "string"
+     },
+     {
+      "name": "abbr",
+      "description": "Three-letter abbreviation",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "ground",
+      "description": "Stadium",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "capacity",
+      "description": "Stadium capacity",
+      "type": "integer"
+     },
+     {
+      "name": "position",
+      "description": "League position",
+      "type": "integer"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "elo",
+      "description": "Elo rating (1500 = an average Premier League club at the start of the data)",
+      "type": "number"
+     },
+     {
+      "name": "attack",
+      "description": "Attack rating: goals the club would score on neutral ground against an average Premier League side",
+      "type": "number"
+     },
+     {
+      "name": "defence",
+      "description": "Defence rating: goals the club would concede on neutral ground against an average Premier League side (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "power",
+      "description": "Attack rating minus defence rating",
+      "type": "number"
+     },
+     {
+      "name": "rank_all",
+      "description": "Rank by Elo among all 44 clubs of both divisions",
+      "type": "integer"
+     },
+     {
+      "name": "rank_competition",
+      "description": "Rank by Elo within the club's division",
+      "type": "integer"
+     },
+     {
+      "name": "form5",
+      "description": "Last five league results, oldest to newest (W win, D draw, L defeat)",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "table",
+   "path": "data/table.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The league table of both competitions with home and away records, points per match, form over the last five and ten, clean sheets and matches without scoring.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "League position",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "goal_difference",
+      "description": "Goals scored minus goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "points_deducted",
+      "description": "Points deducted by the league",
+      "type": "integer"
+     },
+     {
+      "name": "note",
+      "description": "The league's own note on the club's points, when there is one",
+      "type": "string"
+     },
+     {
+      "name": "points_per_match",
+      "description": "Points per match",
+      "type": "number"
+     },
+     {
+      "name": "home_played",
+      "description": "Home matches played",
+      "type": "integer"
+     },
+     {
+      "name": "home_won",
+      "description": "Home wins",
+      "type": "integer"
+     },
+     {
+      "name": "home_drawn",
+      "description": "Home draws",
+      "type": "integer"
+     },
+     {
+      "name": "home_lost",
+      "description": "Home defeats",
+      "type": "integer"
+     },
+     {
+      "name": "home_goals_for",
+      "description": "Goals scored at home",
+      "type": "integer"
+     },
+     {
+      "name": "home_goals_against",
+      "description": "Goals conceded at home",
+      "type": "integer"
+     },
+     {
+      "name": "home_points",
+      "description": "Points won at home",
+      "type": "integer"
+     },
+     {
+      "name": "away_played",
+      "description": "Away matches played",
+      "type": "integer"
+     },
+     {
+      "name": "away_won",
+      "description": "Away wins",
+      "type": "integer"
+     },
+     {
+      "name": "away_drawn",
+      "description": "Away draws",
+      "type": "integer"
+     },
+     {
+      "name": "away_lost",
+      "description": "Away defeats",
+      "type": "integer"
+     },
+     {
+      "name": "away_goals_for",
+      "description": "Goals scored away",
+      "type": "integer"
+     },
+     {
+      "name": "away_goals_against",
+      "description": "Goals conceded away",
+      "type": "integer"
+     },
+     {
+      "name": "away_points",
+      "description": "Points won away",
+      "type": "integer"
+     },
+     {
+      "name": "form5",
+      "description": "Last five league results, oldest to newest (W win, D draw, L defeat)",
+      "type": "string"
+     },
+     {
+      "name": "form10",
+      "description": "Last ten league results, oldest to newest",
+      "type": "string"
+     },
+     {
+      "name": "clean_sheets",
+      "description": "Matches without conceding",
+      "type": "integer"
+     },
+     {
+      "name": "failed_to_score",
+      "description": "Matches without scoring",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "matches",
+   "path": "data/matches.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every match of the season in both competitions, played and to play: matchweek, kick-off (UTC and UK date), clubs, status, full-time and half-time score, ground and attendance.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "matchweek",
+      "description": "Matchweek (round of league fixtures)",
+      "type": "integer"
+     },
+     {
+      "name": "kickoff_utc",
+      "description": "Kick-off, UTC, ISO 8601",
+      "type": "string"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "time_to_be_confirmed",
+      "description": "True when the kick-off time is not confirmed yet",
+      "type": "boolean"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "description": "played, live, scheduled or postponed (matches); upcoming, reached or active (milestones)",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_home",
+      "description": "Home goals at half-time",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_away",
+      "description": "Away goals at half-time",
+      "type": "integer"
+     },
+     {
+      "name": "ground",
+      "description": "Stadium",
+      "type": "string"
+     },
+     {
+      "name": "attendance",
+      "description": "Attendance",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings",
+   "path": "data/ratings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our club ratings day by day through the season: Elo, attack and defence (goals scored and conceded against an average Premier League side on neutral ground) and power.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date of the snapshot (UK)",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "elo",
+      "description": "Elo rating (1500 = an average Premier League club at the start of the data)",
+      "type": "number"
+     },
+     {
+      "name": "attack",
+      "description": "Attack rating: goals the club would score on neutral ground against an average Premier League side",
+      "type": "number"
+     },
+     {
+      "name": "defence",
+      "description": "Defence rating: goals the club would concede on neutral ground against an average Premier League side (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "power",
+      "description": "Attack rating minus defence rating",
+      "type": "number"
+     },
+     {
+      "name": "matches_played",
+      "description": "League matches played that season at that date",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "power-rankings",
+   "path": "data/power-rankings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our weekly power rankings, every Monday of the season: rank, movement, Elo and its weekly change, attack, defence, league position, form, luck, strength of schedule played and to come, and the main reason for the move.",
+   "schema": {
+    "fields": [
+     {
+      "name": "week",
+      "description": "Monday of the ranking week; the snapshot uses matches up to the Sunday before",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "description": "Rank within the division, by Elo",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "previous_rank",
+      "description": "Rank the week before",
+      "type": "integer"
+     },
+     {
+      "name": "move",
+      "description": "Places gained (+) or lost (-) on the previous week",
+      "type": "integer"
+     },
+     {
+      "name": "rank_all",
+      "description": "Rank by Elo among all 44 clubs of both divisions",
+      "type": "integer"
+     },
+     {
+      "name": "elo",
+      "description": "Elo rating (1500 = an average Premier League club at the start of the data)",
+      "type": "number"
+     },
+     {
+      "name": "elo_change",
+      "description": "Elo change over the week",
+      "type": "number"
+     },
+     {
+      "name": "attack",
+      "description": "Attack rating: goals the club would score on neutral ground against an average Premier League side",
+      "type": "number"
+     },
+     {
+      "name": "defence",
+      "description": "Defence rating: goals the club would concede on neutral ground against an average Premier League side (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "power",
+      "description": "Attack rating minus defence rating",
+      "type": "number"
+     },
+     {
+      "name": "matches_played",
+      "description": "League matches played that season at that date",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "league_position",
+      "description": "League position at the time",
+      "type": "integer"
+     },
+     {
+      "name": "form5",
+      "description": "Last five league results, oldest to newest (W win, D draw, L defeat)",
+      "type": "string"
+     },
+     {
+      "name": "points_last5",
+      "description": "Points from the last five matches",
+      "type": "integer"
+     },
+     {
+      "name": "luck",
+      "description": "Real points minus the points expected from chance quality, season to date (Premier League only)",
+      "type": "number"
+     },
+     {
+      "name": "schedule_strength_played",
+      "description": "Mean Elo of the opponents met",
+      "type": "number"
+     },
+     {
+      "name": "schedule_strength_next5",
+      "description": "Mean Elo of the next five opponents",
+      "type": "number"
+     },
+     {
+      "name": "reason",
+      "description": "Main driver of the week's move (beat_stronger, big_win, win, draw_vs_stronger, draw_vs_weaker, lost_to_weaker, heavy_defeat, defeat, idle, preseason)",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "predictions",
+   "path": "data/predictions.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our pre-match probabilities for every match of the season (home, draw, away), expected goals of the model, most likely score, clean-sheet probabilities, with the result once played. kind says whether the call was made before kick-off or reconstructed afterwards.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "matchweek",
+      "description": "Matchweek (round of league fixtures)",
+      "type": "integer"
+     },
+     {
+      "name": "kickoff_utc",
+      "description": "Kick-off, UTC, ISO 8601",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "p_home",
+      "description": "Model probability of a home win",
+      "type": "number"
+     },
+     {
+      "name": "p_draw",
+      "description": "Model probability of a draw",
+      "type": "number"
+     },
+     {
+      "name": "p_away",
+      "description": "Model probability of an away win",
+      "type": "number"
+     },
+     {
+      "name": "model_goals_home",
+      "description": "Goals the model expects from the home side",
+      "type": "number"
+     },
+     {
+      "name": "model_goals_away",
+      "description": "Goals the model expects from the away side",
+      "type": "number"
+     },
+     {
+      "name": "most_likely_score",
+      "description": "Most likely scoreline (home-away)",
+      "type": "string"
+     },
+     {
+      "name": "most_likely_score_p",
+      "description": "Probability of that scoreline",
+      "type": "number"
+     },
+     {
+      "name": "p_clean_sheet_home",
+      "description": "Probability that the home side keeps a clean sheet",
+      "type": "number"
+     },
+     {
+      "name": "p_clean_sheet_away",
+      "description": "Probability that the away side keeps a clean sheet",
+      "type": "number"
+     },
+     {
+      "name": "elo_home",
+      "description": "Home club's Elo when the prediction was made",
+      "type": "number"
+     },
+     {
+      "name": "elo_away",
+      "description": "Away club's Elo when the prediction was made",
+      "type": "number"
+     },
+     {
+      "name": "kind",
+      "description": "predictions: 'before kick-off' = a real pre-match call, 'reconstructed' = rebuilt afterwards from that morning's ratings; simulations: 'made that day' or 'reconstructed'; milestones: career, club, streak or record",
+      "type": "string"
+     },
+     {
+      "name": "model",
+      "description": "Model version",
+      "type": "string"
+     },
+     {
+      "name": "made_at_utc",
+      "description": "When the prediction was last written, UTC",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "result",
+      "description": "home, draw or away once played",
+      "type": "string"
+     },
+     {
+      "name": "most_likely_outcome",
+      "description": "The outcome the model made most likely",
+      "type": "string"
+     },
+     {
+      "name": "most_likely_outcome_hit",
+      "description": "True when that outcome came in",
+      "type": "boolean"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "prediction-record-record",
+   "path": "data/prediction-record-record.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The track record of the match model: walk-forward backtest since 2021/22 (log loss, Brier score, ranked probability score, accuracy against naive baselines) by competition and season, and the calibration table.",
+   "schema": {
+    "fields": [
+     {
+      "name": "scope",
+      "description": "What the row covers: all matches, clubs with history, a competition or a season",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "log_loss",
+      "description": "Mean log loss of the three-way forecast (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "description": "Three-way Brier score, 0 to 2 (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "rps",
+      "description": "Ranked probability score (lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "accuracy",
+      "description": "Share of matches in which the most likely outcome came in",
+      "type": "number"
+     },
+     {
+      "name": "baseline_frequencies_log_loss",
+      "description": "Log loss of always guessing the historical home/draw/away frequencies",
+      "type": "number"
+     },
+     {
+      "name": "baseline_frequencies_accuracy",
+      "description": "Accuracy of always picking the home side",
+      "type": "number"
+     },
+     {
+      "name": "baseline_uniform_log_loss",
+      "description": "Log loss of one third each",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "prediction-record-calibration",
+   "path": "data/prediction-record-calibration.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The track record of the match model: walk-forward backtest since 2021/22 (log loss, Brier score, ranked probability score, accuracy against naive baselines) by competition and season, and the calibration table.",
+   "schema": {
+    "fields": [
+     {
+      "name": "from",
+      "description": "Lower edge of the probability bin",
+      "type": "number"
+     },
+     {
+      "name": "to",
+      "description": "Upper edge of the probability bin",
+      "type": "number"
+     },
+     {
+      "name": "calls",
+      "description": "Forecasts in the bin (three per match)",
+      "type": "integer"
+     },
+     {
+      "name": "mean_predicted",
+      "description": "Mean probability forecast in the bin",
+      "type": "number"
+     },
+     {
+      "name": "observed",
+      "description": "Share of those forecasts that came in",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-simulation",
+   "path": "data/season-simulation.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The season played 10,000 times, as of today: expected points and position, the full finishing-position distribution and the probability of the title, top four, relegation, automatic promotion and the play-offs for every club.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date of the snapshot (UK)",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "goal_difference",
+      "description": "Goals scored minus goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "matches_left",
+      "description": "League matches still to play",
+      "type": "integer"
+     },
+     {
+      "name": "expected_points",
+      "description": "Simulations: mean final points. Table history: cumulative points expected from chance quality. Fantasy: expected Fantasy points",
+      "type": "number"
+     },
+     {
+      "name": "points_p10",
+      "description": "10th percentile of final points",
+      "type": "integer"
+     },
+     {
+      "name": "points_p90",
+      "description": "90th percentile of final points",
+      "type": "integer"
+     },
+     {
+      "name": "expected_position",
+      "description": "Mean final position",
+      "type": "number"
+     },
+     {
+      "name": "p_title",
+      "description": "Probability of finishing first",
+      "type": "number"
+     },
+     {
+      "name": "p_top4",
+      "description": "Probability of a top-four finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top5",
+      "description": "Probability of a top-five finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top6",
+      "description": "Probability of a top-six finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top7",
+      "description": "Probability of a top-seven finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_relegation",
+      "description": "Probability of relegation",
+      "type": "number"
+     },
+     {
+      "name": "p_automatic_promotion",
+      "description": "Probability of a top-two finish (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "p_playoffs",
+      "description": "Probability of finishing in a play-off place (Championship: 3rd to 8th from 2026/27)",
+      "type": "number"
+     },
+     {
+      "name": "p_playoff_winner",
+      "description": "Probability of winning the play-offs (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "p_promotion",
+      "description": "Probability of promotion, automatic or through the play-offs (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "remaining_opponents_elo",
+      "description": "Mean Elo of the opponents still to play",
+      "type": "number"
+     },
+     {
+      "name": "simulations",
+      "description": "Number of simulated seasons",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "description": "predictions: 'before kick-off' = a real pre-match call, 'reconstructed' = rebuilt afterwards from that morning's ratings; simulations: 'made that day' or 'reconstructed'; milestones: career, club, streak or record",
+      "type": "string"
+     },
+     {
+      "name": "position_distribution",
+      "description": "JSON list: probability of finishing 1st, 2nd, 3rd ...",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-simulation-history",
+   "path": "data/season-simulation-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The same season simulation for every match day of the season: how each club's title, top-four, promotion and relegation probabilities moved.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date of the snapshot (UK)",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "goal_difference",
+      "description": "Goals scored minus goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "matches_left",
+      "description": "League matches still to play",
+      "type": "integer"
+     },
+     {
+      "name": "expected_points",
+      "description": "Simulations: mean final points. Table history: cumulative points expected from chance quality. Fantasy: expected Fantasy points",
+      "type": "number"
+     },
+     {
+      "name": "points_p10",
+      "description": "10th percentile of final points",
+      "type": "integer"
+     },
+     {
+      "name": "points_p90",
+      "description": "90th percentile of final points",
+      "type": "integer"
+     },
+     {
+      "name": "expected_position",
+      "description": "Mean final position",
+      "type": "number"
+     },
+     {
+      "name": "p_title",
+      "description": "Probability of finishing first",
+      "type": "number"
+     },
+     {
+      "name": "p_top4",
+      "description": "Probability of a top-four finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top5",
+      "description": "Probability of a top-five finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top6",
+      "description": "Probability of a top-six finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_top7",
+      "description": "Probability of a top-seven finish (Premier League)",
+      "type": "number"
+     },
+     {
+      "name": "p_relegation",
+      "description": "Probability of relegation",
+      "type": "number"
+     },
+     {
+      "name": "p_automatic_promotion",
+      "description": "Probability of a top-two finish (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "p_playoffs",
+      "description": "Probability of finishing in a play-off place (Championship: 3rd to 8th from 2026/27)",
+      "type": "number"
+     },
+     {
+      "name": "p_playoff_winner",
+      "description": "Probability of winning the play-offs (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "p_promotion",
+      "description": "Probability of promotion, automatic or through the play-offs (Championship)",
+      "type": "number"
+     },
+     {
+      "name": "remaining_opponents_elo",
+      "description": "Mean Elo of the opponents still to play",
+      "type": "number"
+     },
+     {
+      "name": "simulations",
+      "description": "Number of simulated seasons",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "description": "predictions: 'before kick-off' = a real pre-match call, 'reconstructed' = rebuilt afterwards from that morning's ratings; simulations: 'made that day' or 'reconstructed'; milestones: career, club, streak or record",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fixture-difficulty",
+   "path": "data/fixture-difficulty.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every remaining match of every club as our model sees it: win, draw and loss probability, expected goals for and against, clean-sheet probability and a 1 to 5 difficulty rating (overall, for attackers, for defenders).",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "match_number",
+      "description": "1 = the club's next match, 2 = the one after ...",
+      "type": "integer"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "home or away",
+      "type": "string"
+     },
+     {
+      "name": "matchweek",
+      "description": "Matchweek (round of league fixtures)",
+      "type": "integer"
+     },
+     {
+      "name": "kickoff_utc",
+      "description": "Kick-off, UTC, ISO 8601",
+      "type": "string"
+     },
+     {
+      "name": "opponent_elo",
+      "description": "Opponent's Elo",
+      "type": "number"
+     },
+     {
+      "name": "p_win",
+      "description": "Model probability of a win",
+      "type": "number"
+     },
+     {
+      "name": "p_draw",
+      "description": "Model probability of a draw",
+      "type": "number"
+     },
+     {
+      "name": "p_loss",
+      "description": "Model probability of a defeat",
+      "type": "number"
+     },
+     {
+      "name": "model_goals_for",
+      "description": "Goals the model expects the club to score",
+      "type": "number"
+     },
+     {
+      "name": "model_goals_against",
+      "description": "Goals the model expects the club to concede",
+      "type": "number"
+     },
+     {
+      "name": "p_clean_sheet",
+      "description": "Probability of a clean sheet",
+      "type": "number"
+     },
+     {
+      "name": "difficulty",
+      "description": "1 (easiest) to 5, from win probability",
+      "type": "integer"
+     },
+     {
+      "name": "difficulty_attack",
+      "description": "1 to 5 for attackers, from goals expected for",
+      "type": "integer"
+     },
+     {
+      "name": "difficulty_defence",
+      "description": "1 to 5 for defenders and goalkeepers, from goals expected against",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "form",
+   "path": "data/form.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Form and open streaks for every club: last five and ten, points and goals in them, and the current runs (unbeaten, wins, winless, losses, scoring, clean sheets, not scoring, conceding).",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "form5",
+      "description": "Last five league results, oldest to newest (W win, D draw, L defeat)",
+      "type": "string"
+     },
+     {
+      "name": "form10",
+      "description": "Last ten league results, oldest to newest",
+      "type": "string"
+     },
+     {
+      "name": "points_last5",
+      "description": "Points from the last five matches",
+      "type": "integer"
+     },
+     {
+      "name": "points_last10",
+      "description": "Points from the last ten matches",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_last5",
+      "description": "Goals scored in the last five",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_last5",
+      "description": "Goals conceded in the last five",
+      "type": "integer"
+     },
+     {
+      "name": "streak_unbeaten",
+      "description": "Current run of matches without defeat",
+      "type": "integer"
+     },
+     {
+      "name": "streak_wins",
+      "description": "Current run of wins",
+      "type": "integer"
+     },
+     {
+      "name": "streak_winless",
+      "description": "Current run without a win",
+      "type": "integer"
+     },
+     {
+      "name": "streak_losses",
+      "description": "Current run of defeats",
+      "type": "integer"
+     },
+     {
+      "name": "streak_scoring",
+      "description": "Current run of matches scored in",
+      "type": "integer"
+     },
+     {
+      "name": "streak_clean_sheets",
+      "description": "Current run of clean sheets",
+      "type": "integer"
+     },
+     {
+      "name": "streak_not_scoring",
+      "description": "Current run without scoring",
+      "type": "integer"
+     },
+     {
+      "name": "streak_conceding",
+      "description": "Current run of matches conceded in",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "table-history",
+   "path": "data/table-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The table after every match of every club: position, points, goals for and against, and cumulative expected points where we can compute them.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "position",
+      "description": "League position",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "expected_points",
+      "description": "Simulations: mean final points. Table history: cumulative points expected from chance quality. Fantasy: expected Fantasy points",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "head-to-head",
+   "path": "data/head-to-head.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The league head-to-head record of every pair of this season's clubs, since 1993/94: matches, wins, draws, goals, first and last meeting.",
+   "schema": {
+    "fields": [
+     {
+      "name": "club_a",
+      "description": "First club of the pair",
+      "type": "string"
+     },
+     {
+      "name": "club_b",
+      "description": "Second club of the pair",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "a_wins",
+      "description": "Wins of club A",
+      "type": "integer"
+     },
+     {
+      "name": "draws",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "b_wins",
+      "description": "Wins of club B",
+      "type": "integer"
+     },
+     {
+      "name": "a_goals",
+      "description": "Goals of club A",
+      "type": "integer"
+     },
+     {
+      "name": "b_goals",
+      "description": "Goals of club B",
+      "type": "integer"
+     },
+     {
+      "name": "first_meeting",
+      "description": "First league meeting in the data",
+      "type": "string"
+     },
+     {
+      "name": "last_meeting",
+      "description": "Latest league meeting",
+      "type": "string"
+     },
+     {
+      "name": "since_season",
+      "description": "First season the count includes (1993 = 1993/94)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "milestones",
+   "path": "data/milestones.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Milestones reached in the last fortnight and coming up: career and club totals of players, clubs and managers, open streaks and age records, each with the season our count starts from and a 1 to 100 significance score.",
+   "schema": {
+    "fields": [
+     {
+      "name": "who",
+      "description": "player, club or manager",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "predictions: 'before kick-off' = a real pre-match call, 'reconstructed' = rebuilt afterwards from that morning's ratings; simulations: 'made that day' or 'reconstructed'; milestones: career, club, streak or record",
+      "type": "string"
+     },
+     {
+      "name": "stat",
+      "description": "What is counted (goals, apps, wins ...)",
+      "type": "string"
+     },
+     {
+      "name": "milestone",
+      "description": "The milestone in words",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "description": "The count today",
+      "type": "integer"
+     },
+     {
+      "name": "target",
+      "description": "The mark being approached or reached",
+      "type": "integer"
+     },
+     {
+      "name": "to_go",
+      "description": "How many short of the target",
+      "type": "integer"
+     },
+     {
+      "name": "status",
+      "description": "played, live, scheduled or postponed (matches); upcoming, reached or active (milestones)",
+      "type": "string"
+     },
+     {
+      "name": "reached_on",
+      "description": "Date the mark was reached",
+      "type": "string"
+     },
+     {
+      "name": "significance",
+      "description": "1 to 100: how notable the milestone is (an ordering score, not a probability)",
+      "type": "integer"
+     },
+     {
+      "name": "counted_from_season",
+      "description": "First season our count includes (start year)",
+      "type": "integer"
+     },
+     {
+      "name": "whole_career",
+      "description": "True when the count certainly covers the whole career",
+      "type": "boolean"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "referees",
+   "path": "data/referees.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Referee records computed from the match records: matches, yellow and red cards, penalties awarded, per-match rates and home/draw/away results, by competition and season (season 0 = every season we hold).",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee",
+      "description": "Referee",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "matches_with_cards_data",
+      "description": "Matches with card detail loaded",
+      "type": "integer"
+     },
+     {
+      "name": "yellow_cards",
+      "description": "Yellow cards shown",
+      "type": "integer"
+     },
+     {
+      "name": "red_cards",
+      "description": "Red cards shown (straight and second yellow)",
+      "type": "integer"
+     },
+     {
+      "name": "second_yellows",
+      "description": "Second-yellow dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "straight_reds",
+      "description": "Straight red cards",
+      "type": "integer"
+     },
+     {
+      "name": "penalties",
+      "description": "Penalties awarded",
+      "type": "integer"
+     },
+     {
+      "name": "yellows_per_match",
+      "description": "Yellow cards per match",
+      "type": "number"
+     },
+     {
+      "name": "reds_per_match",
+      "description": "Red cards per match",
+      "type": "number"
+     },
+     {
+      "name": "penalties_per_match",
+      "description": "Penalties per match",
+      "type": "number"
+     },
+     {
+      "name": "goals_per_match",
+      "description": "Goals per match in the referee's matches",
+      "type": "number"
+     },
+     {
+      "name": "home_wins",
+      "description": "Home wins",
+      "type": "integer"
+     },
+     {
+      "name": "draws",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "away_wins",
+      "description": "Away wins",
+      "type": "integer"
+     },
+     {
+      "name": "first_match",
+      "description": "First match in the data",
+      "type": "string"
+     },
+     {
+      "name": "last_match",
+      "description": "Latest match in the data",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fantasy-expected-points",
+   "path": "data/fantasy-expected-points.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our Fantasy Premier League projections for the coming gameweeks: expected points and ceiling, expected minutes, chance of playing, model expected goals and assists, clean-sheet probability.",
+   "schema": {
+    "fields": [
+     {
+      "name": "gameweek",
+      "description": "Fantasy Premier League gameweek",
+      "type": "integer"
+     },
+     {
+      "name": "gameweeks_ahead",
+      "description": "1 = the next gameweek, 2 = the one after ...",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "League position",
+      "type": "string"
+     },
+     {
+      "name": "expected_points",
+      "description": "Simulations: mean final points. Table history: cumulative points expected from chance quality. Fantasy: expected Fantasy points",
+      "type": "number"
+     },
+     {
+      "name": "ceiling",
+      "description": "A good-day outcome for the player's Fantasy points",
+      "type": "number"
+     },
+     {
+      "name": "expected_minutes",
+      "description": "Minutes the model expects",
+      "type": "integer"
+     },
+     {
+      "name": "p_plays",
+      "description": "Probability of playing at all",
+      "type": "number"
+     },
+     {
+      "name": "p_60_minutes",
+      "description": "Probability of playing 60 minutes or more",
+      "type": "number"
+     },
+     {
+      "name": "model_goals",
+      "description": "Goals the model expects from the player",
+      "type": "number"
+     },
+     {
+      "name": "model_assists",
+      "description": "Assists the model expects from the player",
+      "type": "number"
+     },
+     {
+      "name": "p_clean_sheet",
+      "description": "Probability of a clean sheet",
+      "type": "number"
+     },
+     {
+      "name": "model",
+      "description": "Model version",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+competition,club,played,form5,form10,points_last5,points_last10,goals_for_last5,goals_against_last5,streak_unbeaten,streak_wins,streak_winless,streak_losses,streak_scoring,streak_clean_sheets,streak_not_scoring,streak_conceding,url
+Premier League,Manchester United,14,DLLLW,DDDLLDLLLW,4,7,8,15,1,1,0,0,2,0,0,14,https://matchdaynightly.com/clubs/manchester-united
+Premier League,Leeds United,14,WWWLW,DLDDLWWWLW,12,15,10,4,1,1,0,0,1,0,0,2,https://matchdaynightly.com/clubs/leeds-united
+Premier League,Arsenal,14,WDDDD,LWWWWWDDDD,7,19,7,6,9,0,4,0,9,0,0,4,https://matchdaynightly.com/clubs/arsenal
+Premier League,Newcastle United,14,DDWWL,WLLWLDDWWL,8,14,6,5,0,0,1,1,0,0,1,2,https://matchdaynightly.com/clubs/newcastle-united
+Premier League,Tottenham Hotspur,14,LWWDD,LDWWWLWWDD,8,18,6,3,4,0,2,0,4,0,0,2,https://matchdaynightly.com/clubs/tottenham-hotspur
+Premier League,Aston Villa,14,DDDWD,WDWWDDDDWD,7,18,11,10,10,0,1,0,3,0,0,3,https://matchdaynightly.com/clubs/aston-villa
+Premier League,Chelsea,14,LLLWW,LWWLWLLLWW,6,15,8,9,2,2,0,0,4,1,0,0,https://matchdaynightly.com/clubs/chelsea
+Premier League,Coventry City,14,LWLWL,WWLLWLWLWL,6,15,7,11,0,0,1,1,2,0,0,1,https://matchdaynightly.com/clubs/coventry-city
+Premier League,Everton,14,WLDLD,WDLLWWLDLD,5,12,7,10,1,0,4,0,3,0,0,5,https://matchdaynightly.com/clubs/everton
+Premier League,Liverpool,14,WWDWL,WLWWLWWDWL,10,19,10,6,0,0,1,1,0,0,1,3,https://matchdaynightly.com/clubs/liverpool
+Premier League,Nottingham Forest,14,WLWDD,LLLDLWLWDD,8,9,7,6,3,0,2,0,0,1,1,0,https://matchdaynightly.com/clubs/nottingham-forest
+Premier League,Crystal Palace,14,LLLLD,DWLLLLLLLD,1,5,9,14,1,0,8,0,5,0,0,9,https://matchdaynightly.com/clubs/crystal-palace
+Premier League,Brighton and Hove Albion,14,WLLDD,WWWLWWLLDD,5,17,2,3,2,0,4,0,0,2,4,0,https://matchdaynightly.com/clubs/brighton-and-hove-albion
+Premier League,Ipswich Town,14,LLDLL,LWLDDLLDLL,1,6,4,10,0,0,8,2,1,0,0,14,https://matchdaynightly.com/clubs/ipswich-town
+Premier League,Manchester City,14,LDDWD,WWWLLLDDWD,6,15,7,7,4,0,1,0,5,0,0,1,https://matchdaynightly.com/clubs/manchester-city
+Premier League,Fulham,14,DDLDD,DLWWDDDLDD,4,12,6,7,2,0,6,0,10,0,0,6,https://matchdaynightly.com/clubs/fulham
+Premier League,Sunderland,14,WDLLW,LLLDLWDLLW,7,8,3,4,1,1,0,0,2,1,0,0,https://matchdaynightly.com/clubs/sunderland
+Premier League,Hull City,14,LWWDW,LDLDDLWWDW,10,13,8,4,4,1,0,0,4,1,0,0,https://matchdaynightly.com/clubs/hull-city
+Premier League,Bournemouth,14,WWWDL,LLWWWWWWDL,10,19,6,4,0,0,2,1,0,0,2,1,https://matchdaynightly.com/clubs/bournemouth
+Premier League,Brentford,14,LWWDD,WDLDWLWWDD,8,16,10,4,4,0,2,0,4,0,0,2,https://matchdaynightly.com/clubs/brentford
+Championship,Blackburn Rovers,20,DWWLD,LWLLWDWWLD,8,14,7,7,1,0,2,0,7,0,0,2,https://matchdaynightly.com/clubs/blackburn-rovers
+Championship,Southampton,20,WDWLD,DWWDLWDWLD,8,16,7,6,1,0,2,0,5,0,0,2,https://matchdaynightly.com/clubs/southampton
+Championship,West Ham United,20,DLWDL,WLLDLDLWDL,5,9,3,5,0,0,2,1,0,0,1,2,https://matchdaynightly.com/clubs/west-ham-united
+Championship,Derby County,20,LLDDW,LDLLWLLDDW,5,9,4,6,3,1,0,0,2,1,0,0,https://matchdaynightly.com/clubs/derby-county
+Championship,Middlesbrough,20,WWLDW,DWWLDWWLDW,10,18,7,4,2,1,0,0,2,1,0,0,https://matchdaynightly.com/clubs/middlesbrough
+Championship,Bolton Wanderers,20,DLWWW,DLLWLDLWWW,10,14,11,8,3,3,0,0,9,0,0,6,https://matchdaynightly.com/clubs/bolton-wanderers
+Championship,Charlton Athletic,20,LWLWL,LLLLWLWLWL,6,9,7,6,0,0,1,1,0,0,1,3,https://matchdaynightly.com/clubs/charlton-athletic
+Championship,West Bromwich Albion,20,DWWWD,WDWDWDWWWD,11,22,9,4,11,0,1,0,11,0,0,1,https://matchdaynightly.com/clubs/west-bromwich-albion
+Championship,Wolverhampton Wanderers,20,WWDWW,DWWWDWWDWW,13,24,10,2,11,2,0,0,2,1,0,0,https://matchdaynightly.com/clubs/wolverhampton-wanderers
+Championship,Birmingham City,20,LWLLD,WLWWWLWLLD,4,16,8,10,1,0,3,0,4,0,0,3,https://matchdaynightly.com/clubs/birmingham-city
+Championship,Norwich City,20,WDDDD,LWWWWWDDDD,7,19,7,6,9,0,4,0,9,0,0,5,https://matchdaynightly.com/clubs/norwich-city
+Championship,Portsmouth,20,DWLLW,DWDWLDWLLW,7,15,3,4,1,1,0,0,1,1,0,0,https://matchdaynightly.com/clubs/portsmouth
+Championship,Sheffield United,20,WDDDD,WDWWLWDDDD,7,17,9,5,5,0,4,0,13,0,0,4,https://matchdaynightly.com/clubs/sheffield-united
+Championship,Queens Park Rangers,20,WDDLL,LWLDWWDDLL,5,12,3,4,0,0,4,2,0,0,2,4,https://matchdaynightly.com/clubs/queens-park-rangers
+Championship,Watford,20,LLDLD,WLLWDLLDLD,2,9,4,10,1,0,6,0,2,0,0,2,https://matchdaynightly.com/clubs/watford
+Championship,Swansea City,20,DLWWL,LLWLLDLWWL,7,10,11,8,0,0,1,1,8,0,0,2,https://matchdaynightly.com/clubs/swansea-city
+Championship,Lincoln City,20,LLDLW,DWLLLLLDLW,4,8,4,8,1,1,0,0,2,1,0,0,https://matchdaynightly.com/clubs/lincoln-city
+Championship,Burnley,20,DLWDD,LLDDLDLWDD,6,8,5,6,3,0,2,0,3,0,0,2,https://matchdaynightly.com/clubs/burnley
+Championship,Cardiff City,20,LLLWD,DWLDWLLLWD,4,12,5,12,2,0,1,0,2,0,0,8,https://matchdaynightly.com/clubs/cardiff-city
+Championship,Millwall,20,LLLWD,DLWLLLLLWD,4,8,5,7,2,0,1,0,2,0,0,11,https://matchdaynightly.com/clubs/millwall
+Championship,Preston North End,20,DWDDL,LDLLWDWDDL,6,10,7,4,0,0,3,1,0,0,1,3,https://matchdaynightly.com/clubs/preston-north-end
+Championship,Wrexham,20,WDWDW,WLLWDWDWDW,11,18,6,2,7,1,0,0,7,1,0,0,https://matchdaynightly.com/clubs/wrexham
+Championship,Stoke City,20,WWLWL,WDWWWWWLWL,9,22,4,4,0,0,1,1,0,0,1,1,https://matchdaynightly.com/clubs/stoke-city
+Championship,Bristol City,20,LDLLL,LDWLLLDLLL,1,5,3,11,0,0,7,3,0,0,1,8,https://matchdaynightly.com/clubs/bristol-city

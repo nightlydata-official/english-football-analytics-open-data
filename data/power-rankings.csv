@@ -1,0 +1,793 @@
+week,competition,rank,club,previous_rank,move,rank_all,elo,elo_change,attack,defence,power,matches_played,points,league_position,form5,points_last5,luck,schedule_strength_played,schedule_strength_next5,reason,url
+2026-08-10,Premier League,1,Arsenal,,,1,1766.6,0,1.7,0.879,0.821,0,0,3,,0,,,1585.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,2,Manchester City,,,2,1755.2,0,1.864,1.091,0.773,0,0,15,,0,,,1582.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,3,Liverpool,,,3,1693.1,0,1.699,1.27,0.428,0,0,10,,0,,,1584.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,4,Manchester United,,,4,1659.3,0,1.62,1.288,0.332,0,0,1,,0,,,1565.4,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,5,Aston Villa,,,5,1650.2,0,1.431,1.358,0.073,0,0,6,,0,,,1591.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,6,Bournemouth,,,6,1632.9,0,1.567,1.355,0.212,0,0,19,,0,,,1651.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,7,Chelsea,,,7,1626.5,0,1.578,1.324,0.254,0,0,7,,0,,,1600.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,8,Brighton and Hove Albion,,,8,1621.3,0,1.478,1.283,0.195,0,0,13,,0,,,1626.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,9,Newcastle United,,,9,1617.2,0,1.576,1.367,0.208,0,0,4,,0,,,1576.6,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,10,Brentford,,,10,1609.9,0,1.536,1.377,0.159,0,0,20,,0,,,1586.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,11,Nottingham Forest,,,11,1595.6,0,1.308,1.381,-0.073,0,0,11,,0,,,1597.9,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,12,Fulham,,,12,1592.4,0,1.309,1.34,-0.031,0,0,16,,0,,,1618.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,13,Crystal Palace,,,13,1586.9,0,1.395,1.327,0.068,0,0,12,,0,,,1599.6,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,14,Leeds United,,,14,1584.9,0,1.388,1.409,-0.021,0,0,2,,0,,,1606.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,15,Everton,,,15,1583.4,0,1.194,1.306,-0.112,0,0,9,,0,,,1583.9,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,16,Tottenham Hotspur,,,16,1558.3,0,1.29,1.451,-0.161,0,0,5,,0,,,1611.3,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,17,Sunderland,,,17,1528.4,0,0.959,1.446,-0.487,0,0,17,,0,,,1641.3,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,18,Coventry City,,,19,1502.8,0,1.19,1.817,-0.627,0,0,8,,0,,,1630.5,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,19,Ipswich Town,,,20,1482.2,0,1.078,1.82,-0.742,0,0,14,,0,,,1610.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Premier League,20,Hull City,,,24,1413.7,0,0.87,2.083,-1.213,0,0,18,,0,,,1611.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-10,Championship,1,West Ham United,,,18,1514,0,1.228,1.545,-0.317,0,0,3,,0,,,1376.8,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,2,Burnley,,,21,1450.1,0,0.977,1.699,-0.722,0,0,18,,0,,,1396.9,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,3,Wolverhampton Wanderers,,,22,1448.9,0,1.011,1.621,-0.61,0,0,9,,0,,,1362,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,4,Southampton,,,23,1436.3,0,1.084,2.021,-0.937,0,0,2,,0,,,1331.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,5,Millwall,,,25,1402.9,0,0.783,1.819,-1.036,0,0,20,,0,,,1366.4,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,6,Middlesbrough,,,26,1402.7,0,0.877,1.912,-1.034,0,0,5,,0,,,1348.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,7,Sheffield United,,,27,1381.2,0,0.908,2.267,-1.359,0,0,13,,0,,,1338,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,8,Norwich City,,,28,1378.1,0,0.894,2.137,-1.243,0,0,11,,0,,,1376.5,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,9,Derby County,,,29,1362.4,0,0.833,2.166,-1.332,0,0,4,,0,,,1364.3,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,10,Swansea City,,,30,1358.8,0,0.8,2.214,-1.414,0,0,16,,0,,,1343.5,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,11,Wrexham,,,31,1358.4,0,0.896,2.478,-1.582,0,0,22,,0,,,1342.5,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,12,Bristol City,,,32,1345.9,0,0.767,2.259,-1.492,0,0,24,,0,,,1370.8,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,13,West Bromwich Albion,,,33,1343.7,0,0.702,2.04,-1.338,0,0,8,,0,,,1370.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,14,Birmingham City,,,34,1341,0,0.717,2.141,-1.424,0,0,10,,0,,,1394.1,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,15,Portsmouth,,,35,1338.4,0,0.739,2.443,-1.704,0,0,12,,0,,,1325.5,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,16,Blackburn Rovers,,,36,1329.1,0,0.636,2.063,-1.428,0,0,1,,0,,,1358.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,17,Preston North End,,,37,1321.5,0,0.725,2.454,-1.73,0,0,21,,0,,,1349.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,18,Queens Park Rangers,,,38,1321.1,0,0.782,2.651,-1.869,0,0,14,,0,,,1336.4,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,19,Bolton Wanderers,,,39,1313.2,0,0.606,2.52,-1.914,0,0,6,,0,,,1345.2,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,20,Charlton Athletic,,,40,1311.4,0,0.639,2.282,-1.643,0,0,7,,0,,,1369.2,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,21,Watford,,,41,1311,0,0.685,2.546,-1.861,0,0,15,,0,,,1402.2,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,22,Stoke City,,,42,1304.4,0,0.662,2.345,-1.683,0,0,23,,0,,,1386.7,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,23,Lincoln City,,,43,1299.3,0,0.743,2.308,-1.564,0,0,17,,0,,,1363.9,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-10,Championship,24,Cardiff City,,,44,1298.8,0,0.681,2.596,-1.914,0,0,19,,0,,,1352.3,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Premier League,1,Arsenal,1,0,1,1766.6,0,1.7,0.879,0.821,0,0,3,,0,,,1585.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,2,Manchester City,2,0,2,1755.2,0,1.864,1.091,0.773,0,0,15,,0,,,1582.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,3,Liverpool,3,0,3,1693.1,0,1.699,1.27,0.428,0,0,10,,0,,,1584.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,4,Manchester United,4,0,4,1659.3,0,1.62,1.288,0.332,0,0,1,,0,,,1565.4,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,5,Aston Villa,5,0,5,1650.2,0,1.431,1.358,0.073,0,0,6,,0,,,1591.1,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,6,Bournemouth,6,0,6,1632.9,0,1.567,1.355,0.212,0,0,19,,0,,,1651.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,7,Chelsea,7,0,7,1626.5,0,1.578,1.324,0.254,0,0,7,,0,,,1600.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,8,Brighton and Hove Albion,8,0,8,1621.3,0,1.478,1.283,0.195,0,0,13,,0,,,1626.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,9,Newcastle United,9,0,9,1617.2,0,1.576,1.367,0.208,0,0,4,,0,,,1576.6,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,10,Brentford,10,0,10,1609.9,0,1.536,1.377,0.159,0,0,20,,0,,,1586.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,11,Nottingham Forest,11,0,11,1595.6,0,1.308,1.381,-0.073,0,0,11,,0,,,1597.9,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,12,Fulham,12,0,12,1592.4,0,1.309,1.34,-0.031,0,0,16,,0,,,1618.8,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,13,Crystal Palace,13,0,13,1586.9,0,1.395,1.327,0.068,0,0,12,,0,,,1599.6,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,14,Leeds United,14,0,14,1584.9,0,1.388,1.409,-0.021,0,0,2,,0,,,1606.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,15,Everton,15,0,15,1583.4,0,1.194,1.306,-0.112,0,0,9,,0,,,1583.9,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,16,Tottenham Hotspur,16,0,16,1558.3,0,1.29,1.451,-0.161,0,0,5,,0,,,1611.3,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,17,Sunderland,17,0,17,1528.4,0,0.959,1.446,-0.487,0,0,17,,0,,,1641.3,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,18,Coventry City,18,0,19,1502.8,0,1.19,1.817,-0.627,0,0,8,,0,,,1630.5,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,19,Ipswich Town,19,0,20,1482.2,0,1.078,1.82,-0.742,0,0,14,,0,,,1610.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Premier League,20,Hull City,20,0,24,1413.7,0,0.87,2.083,-1.213,0,0,18,,0,,,1611.2,preseason,https://matchdaynightly.com/power-rankings
+2026-08-17,Championship,1,West Ham United,1,0,18,1514.1,0.1,1.246,1.573,-0.327,1,1,10,D,1,,1450,1351.2,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,2,Burnley,2,0,21,1450,-0.1,0.995,1.724,-0.729,1,1,12,D,1,,1514.1,1364.5,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,3,Wolverhampton Wanderers,3,0,22,1445.9,-3,1.019,1.666,-0.647,1,1,11,D,1,,1332.1,1370.2,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,4,Southampton,4,0,23,1429.4,-6.9,1.067,2.059,-0.992,1,0,17,L,0,,1317.9,1341.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,5,Millwall,5,0,25,1412.2,9.3,0.797,1.78,-0.984,1,3,2,W,3,,1336.6,1361.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,6,Middlesbrough,6,0,26,1405.9,3.2,0.886,1.919,-1.033,1,3,3,W,3,,1291.2,1367.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,7,Sheffield United,7,0,27,1379.4,-1.8,0.88,2.218,-1.338,1,1,14,D,1,,1342.8,1336.9,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,8,Norwich City,8,0,28,1370.4,-7.7,0.888,2.186,-1.297,1,0,19,L,0,,1351.4,1376.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,9,Swansea City,10,1,29,1365.1,6.3,0.814,2.212,-1.398,1,3,8,W,3,,1298.1,1368.4,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,10,Wrexham,11,1,30,1358.4,0,0.896,2.478,-1.582,0,0,16,,0,,,1347.4,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,11,Derby County,9,-2,31,1356.7,-5.7,0.831,2.209,-1.379,1,0,18,L,0,,1317.1,1371.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,12,West Bromwich Albion,13,1,32,1351.4,7.7,0.718,2.026,-1.308,1,3,6,W,3,,1370.4,1369.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,13,Birmingham City,14,1,33,1342.8,1.8,0.701,2.075,-1.374,1,1,13,D,1,,1379.4,1388.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,14,Bristol City,12,-2,34,1336.6,-9.3,0.751,2.299,-1.548,1,0,24,L,0,,1412.2,1373.2,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,15,Queens Park Rangers,18,3,35,1332.3,11.2,0.812,2.627,-1.816,1,3,1,W,3,,1327.2,1334.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,16,Blackburn Rovers,16,0,36,1332.1,3,0.654,2.079,-1.426,1,1,9,D,1,,1445.9,1345.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,17,Portsmouth,15,-2,37,1327.2,-11.2,0.732,2.535,-1.803,1,0,23,L,0,,1332.3,1320.1,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,18,Bolton Wanderers,19,1,38,1318.2,5,0.618,2.515,-1.897,1,3,4,W,3,,1316.5,1385.8,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,19,Watford,21,2,39,1317.9,6.9,0.698,2.506,-1.807,1,3,7,W,3,,1429.4,1381.1,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,20,Charlton Athletic,20,0,40,1317.1,5.7,0.652,2.275,-1.623,1,3,5,W,3,,1356.7,1362.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,21,Preston North End,17,-4,41,1316.5,-5,0.723,2.5,-1.777,1,0,21,L,0,,1318.2,1349.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,22,Cardiff City,24,2,42,1298.8,0,0.681,2.596,-1.914,0,0,15,,0,,,1350.8,preseason,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,23,Stoke City,22,-1,43,1298.1,-6.3,0.661,2.386,-1.725,1,0,22,L,0,,1365.1,1372.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-17,Championship,24,Lincoln City,23,-1,44,1291.2,-8.1,0.747,2.358,-1.61,1,0,20,L,0,,1405.9,1344.7,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Premier League,1,Arsenal,1,0,1,1769.3,2.7,1.696,0.869,0.827,1,3,2,W,3,,1500.2,1602.6,big_win,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,2,Manchester City,2,0,2,1758.2,3,1.882,1.091,0.791,1,3,7,W,3,,1629.9,1588.3,win,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,3,Liverpool,3,0,3,1693,-0.1,1.749,1.284,0.465,1,1,9,D,1,,1617.3,1611.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,4,Manchester United,4,0,4,1646.1,-13.2,1.584,1.302,0.282,1,0,16,L,0,,1426.9,1596.1,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,5,Aston Villa,5,0,5,1640.3,-9.9,1.412,1.431,-0.02,1,0,20,L,0,,1631.2,1590.6,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,6,Brighton and Hove Albion,8,2,6,1631.2,9.9,1.558,1.266,0.292,1,3,1,W,3,,1640.3,1602.2,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,7,Bournemouth,6,-1,7,1629.9,-3,1.568,1.368,0.2,1,0,14,L,0,,1758.2,1628.9,defeat,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,8,Chelsea,7,-1,8,1626.5,0,1.578,1.324,0.254,0,0,11,,0,,,1607.3,preseason,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,9,Newcastle United,9,0,9,1617.3,0.1,1.593,1.407,0.185,1,1,10,D,1,,1693,1540.1,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,10,Brentford,10,0,10,1616.9,7,1.593,1.357,0.237,1,3,3,W,3,,1551.4,1602.4,big_win,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,11,Fulham,12,1,11,1592.4,0,1.309,1.34,-0.031,0,0,12,,0,,,1613.6,preseason,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,12,Leeds United,14,2,12,1592.3,7.4,1.376,1.383,-0.007,1,3,8,W,3,,1588.3,1642.9,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,13,Everton,15,2,13,1590.7,7.3,1.205,1.311,-0.107,1,3,4,W,3,,1579.6,1548.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,14,Nottingham Forest,11,-3,14,1588.3,-7.3,1.284,1.37,-0.085,1,0,15,L,0,,1592.3,1592.9,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,15,Crystal Palace,13,-2,15,1579.6,-7.3,1.401,1.339,0.062,1,0,17,L,0,,1590.7,1603.8,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,16,Tottenham Hotspur,16,0,16,1551.4,-6.9,1.271,1.506,-0.235,1,0,18,L,0,,1616.9,1616.5,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,17,Sunderland,17,0,17,1522.8,-5.6,0.957,1.472,-0.515,1,0,13,L,0,,1487.8,1673.6,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,18,Coventry City,18,0,19,1500.2,-2.6,1.177,1.813,-0.635,1,0,19,L,0,,1769.3,1604.4,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,19,Ipswich Town,19,0,20,1487.8,5.6,1.097,1.817,-0.72,1,3,6,W,3,,1522.8,1620.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Premier League,20,Hull City,20,0,24,1426.9,13.2,0.88,2.038,-1.158,1,3,5,W,3,,1646.1,1595,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-24,Championship,1,West Ham United,1,0,18,1504.2,-9.9,1.213,1.613,-0.4,2,1,17,DL,1,,1383.6,1360.8,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,2,Wolverhampton Wanderers,3,1,21,1453.4,7.5,1.052,1.677,-0.625,2,4,4,DW,4,,1323.7,1376.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,3,Burnley,2,-1,22,1440.2,-9.8,0.991,1.799,-0.808,2,1,19,DL,1,,1432.7,1364.4,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,4,Southampton,4,0,23,1433.7,4.3,1.092,2.072,-0.98,2,3,10,LW,3,,1306.8,1346.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,5,Millwall,5,0,25,1419.4,7.2,0.826,1.75,-0.924,2,6,1,WW,6,,1350.6,1369.6,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,6,Middlesbrough,6,0,26,1399.8,-6.1,0.884,1.962,-1.078,2,3,12,WL,3,,1303.2,1383,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,7,Sheffield United,7,0,27,1380.4,1,0.86,2.16,-1.3,2,2,16,DD,2,,1352.8,1355,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,8,Swansea City,9,1,28,1364.1,-1,0.791,2.154,-1.364,2,4,9,WD,4,,1337.1,1381,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,9,Norwich City,8,-1,29,1363.2,-7.2,0.872,2.262,-1.39,2,0,24,LL,0,,1390.3,1371.1,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,10,West Bromwich Albion,12,2,30,1361.2,9.8,0.749,2.017,-1.268,2,6,2,WW,6,,1401.7,1346.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,11,Wrexham,10,-1,31,1356.8,-1.6,0.872,2.453,-1.581,2,2,15,DD,2,,1310.2,1413.9,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,12,Derby County,11,-1,32,1354.6,-2.1,0.839,2.263,-1.424,2,1,18,LD,1,,1313.8,1381.6,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,13,Birmingham City,13,0,33,1341.5,-1.3,0.713,2.121,-1.408,2,2,14,DD,2,,1359.2,1392.3,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,14,Blackburn Rovers,16,2,34,1338.2,6.1,0.669,2.078,-1.409,2,4,6,DW,4,,1426.6,1341.6,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,15,Bristol City,14,-1,35,1337.9,1.3,0.767,2.335,-1.569,2,1,20,LD,1,,1380.5,1357.7,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,16,Portsmouth,17,1,36,1337,9.8,0.76,2.509,-1.749,2,3,11,LW,3,,1299.6,1331.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,17,Queens Park Rangers,15,-2,37,1330.9,-1.4,0.786,2.574,-1.787,2,4,5,WD,4,,1328.3,1345.4,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,18,Charlton Athletic,20,2,38,1327,9.9,0.668,2.216,-1.547,2,6,3,WW,6,,1429.4,1326.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,19,Watford,19,0,39,1319.8,1.9,0.696,2.465,-1.769,2,4,7,WD,4,,1395.2,1366.5,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,20,Bolton Wanderers,18,-2,40,1319.6,1.4,0.605,2.437,-1.832,2,4,8,WD,4,,1320,1374.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,21,Preston North End,21,0,41,1309.1,-7.4,0.727,2.577,-1.85,2,0,22,LL,0,,1386.5,1318.2,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,22,Cardiff City,22,0,42,1300.7,1.9,0.694,2.597,-1.903,2,2,13,DD,2,,1355.7,1332.3,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,23,Stoke City,23,0,43,1293.8,-4.3,0.664,2.438,-1.775,2,0,23,LL,0,,1398.9,1352.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-24,Championship,24,Lincoln City,24,0,44,1268.3,-22.9,0.73,2.569,-1.84,2,0,21,LL,0,,1368.4,1347.7,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Premier League,1,Arsenal,1,0,1,1769.3,0,1.696,0.869,0.827,1,3,9,W,3,,1491.8,1605,idle,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,2,Manchester City,2,0,2,1765.5,7.3,1.933,1.084,0.849,2,6,1,WW,6,,1600.2,1568.9,big_win,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,3,Liverpool,3,0,3,1690.2,-2.8,1.748,1.314,0.434,2,2,13,DD,2,,1608.8,1614.9,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,4,Manchester United,4,0,4,1650.5,4.4,1.707,1.363,0.344,2,3,10,LW,3,,1459.2,1614.4,big_win,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,5,Aston Villa,5,0,5,1640.3,0,1.412,1.431,-0.02,1,0,17,L,0,,1626.5,1591.1,idle,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,6,Chelsea,8,2,6,1637.9,11.4,1.705,1.375,0.33,2,6,3,WW,6,,1603.2,1608.6,win,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,7,Bournemouth,7,0,7,1628.1,-1.8,1.579,1.388,0.191,2,1,15,LD,1,,1679,1620.2,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,8,Brighton and Hove Albion,6,-2,8,1626.5,-4.7,1.599,1.327,0.272,2,3,8,WL,3,,1639.1,1590.7,defeat,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,9,Newcastle United,9,0,9,1626.4,9.1,1.596,1.399,0.197,2,4,5,DW,4,,1616.2,1557.4,win,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,10,Brentford,10,0,10,1617.7,0.8,1.62,1.375,0.245,2,4,4,WD,4,,1566.9,1625,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,11,Everton,13,2,11,1592.6,1.9,1.225,1.324,-0.099,2,4,6,WD,4,,1600.2,1549.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,12,Leeds United,12,0,12,1591.5,-0.8,1.393,1.404,-0.012,2,4,7,WD,4,,1604.4,1649,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,13,Nottingham Forest,14,1,13,1591.1,2.8,1.32,1.376,-0.056,2,1,14,LD,1,,1640.8,1603.2,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,14,Fulham,11,-3,14,1579.9,-12.5,1.322,1.415,-0.092,2,0,16,LL,0,,1583.3,1566.3,defeat,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,15,Crystal Palace,15,0,15,1572.3,-7.3,1.395,1.379,0.016,2,0,19,LL,0,,1679,1574.5,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,16,Tottenham Hotspur,16,0,16,1542.3,-9.1,1.271,1.518,-0.247,2,0,20,LL,0,,1622.1,1593.3,defeat,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,17,Sunderland,17,0,17,1528.7,5.9,0.983,1.473,-0.49,2,3,11,LW,3,,1531.6,1681.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,18,Coventry City,18,0,19,1491.8,-8.4,1.163,1.824,-0.661,2,0,18,LL,0,,1602.2,1630.4,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,19,Ipswich Town,19,0,20,1483.3,-4.5,1.143,1.948,-0.805,2,3,12,WL,3,,1589.6,1640.1,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-08-31,Premier League,20,Hull City,20,0,23,1435.2,8.3,0.885,2.012,-1.127,2,6,2,WW,6,,1571.2,1615.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-08-31,Championship,1,West Ham United,1,0,18,1502.3,-1.9,1.21,1.646,-0.435,3,2,19,DLD,2,,1360.9,1374.4,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,2,Wolverhampton Wanderers,2,0,21,1457.8,4.4,1.101,1.697,-0.596,3,7,2,DWW,7,,1308.2,1398.5,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,3,Southampton,4,1,22,1442.2,8.5,1.187,2.096,-0.909,3,6,5,LWW,6,,1340.6,1340.6,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,4,Burnley,3,-1,24,1429.5,-10.7,0.991,1.919,-0.929,3,1,22,DLL,1,,1410.4,1363.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,5,Millwall,5,0,25,1410.8,-8.6,0.836,1.903,-1.068,3,6,8,WWL,6,,1386.2,1380,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,6,Middlesbrough,6,0,26,1406.1,6.3,0.918,1.973,-1.056,3,6,6,WLW,6,,1323.8,1380.3,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,7,Sheffield United,7,0,27,1380.2,-0.2,0.877,2.216,-1.339,3,3,15,DDD,3,,1342.1,1352.7,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,8,Swansea City,8,0,28,1376.4,12.3,0.824,2.105,-1.28,3,7,3,WDW,7,,1337.3,1365.7,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,9,Norwich City,9,0,29,1373.9,10.7,0.93,2.262,-1.332,3,3,16,LLW,3,,1398.4,1347.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,10,West Bromwich Albion,10,0,30,1354.9,-6.3,0.754,2.093,-1.34,3,6,7,WWL,6,,1403.2,1358.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,11,Wrexham,11,0,31,1349.3,-7.5,0.871,2.517,-1.645,3,2,20,DDL,2,,1323.8,1432.2,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,12,Birmingham City,13,1,32,1348.9,7.4,0.73,2.113,-1.384,3,5,9,DDW,5,,1357.4,1404.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,13,Bristol City,15,2,33,1342.6,4.7,0.78,2.345,-1.565,3,4,13,LDW,4,,1364,1356.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,14,Derby County,12,-2,34,1342.3,-12.3,0.816,2.351,-1.534,3,1,21,LDL,1,,1336.3,1393.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,15,Queens Park Rangers,17,2,35,1338.2,7.3,0.807,2.575,-1.768,3,7,4,WDW,7,,1324.9,1339.6,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,16,Portsmouth,16,0,36,1332.2,-4.8,0.763,2.552,-1.789,3,3,17,LWL,3,,1322.2,1349.5,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,17,Charlton Athletic,18,1,37,1331.5,4.5,0.67,2.189,-1.52,3,9,1,WWW,9,,1383,1323.1,win,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,18,Blackburn Rovers,14,-4,38,1330.8,-7.4,0.669,2.13,-1.462,3,4,11,DWL,4,,1400.7,1342.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,19,Watford,19,0,39,1321.7,1.9,0.71,2.462,-1.752,3,5,10,WDD,5,,1431.3,1333.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,20,Bolton Wanderers,20,0,40,1311.6,-8,0.594,2.442,-1.849,3,4,12,WDL,4,,1309.5,1393.6,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,21,Preston North End,21,0,41,1304.5,-4.6,0.714,2.567,-1.853,3,0,23,LLL,0,,1367,1323.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,22,Cardiff City,22,0,42,1300.9,0.2,0.71,2.639,-1.929,3,3,14,DDD,3,,1357.3,1320.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,23,Stoke City,23,0,43,1289.4,-4.4,0.673,2.557,-1.884,3,0,24,LLL,0,,1425.5,1341.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-08-31,Championship,24,Lincoln City,24,0,44,1285.7,17.4,0.729,2.451,-1.722,3,3,18,LLW,3,,1350,1359.3,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Premier League,1,Arsenal,1,0,1,1777.1,7.8,1.712,0.865,0.847,3,9,2,WWW,9,2.03,1586.2,1586.2,win,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,2,Manchester City,2,0,2,1767,1.5,1.915,1.099,0.816,3,9,1,WWW,9,2.4,1566.4,1597.8,win,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,3,Liverpool,3,0,3,1695.9,5.7,1.731,1.308,0.423,3,5,6,DDW,5,0.52,1564,1641.7,win,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,4,Manchester United,4,0,4,1650.8,0.3,1.687,1.356,0.33,3,4,11,LWD,4,-1.49,1502.5,1621.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,5,Chelsea,6,1,5,1635.1,-2.8,1.69,1.377,0.313,3,6,4,WWL,6,1.5,1658.1,1563.7,defeat,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,6,Aston Villa,5,-1,6,1633.1,-7.2,1.386,1.412,-0.025,3,1,18,LLD,1,-2.07,1613.1,1628.1,defeat,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,7,Bournemouth,7,0,7,1629.2,1.1,1.593,1.381,0.212,3,2,15,LDD,2,-1.89,1661.5,1625.6,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,8,Newcastle United,9,1,8,1625.2,-1.2,1.581,1.406,0.176,3,5,7,DWD,5,2.42,1623.1,1546.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,9,Brighton and Hove Albion,8,-1,9,1624.7,-1.8,1.601,1.349,0.252,3,4,10,WLD,4,-0.76,1620.5,1614.9,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,10,Brentford,10,0,10,1615.1,-2.6,1.599,1.393,0.206,3,5,5,WDD,5,-0.39,1556.3,1606.1,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,11,Leeds United,12,1,11,1593.3,1.8,1.416,1.406,0.009,3,5,9,WDD,5,1.09,1609.6,1632.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,12,Everton,11,-1,12,1592.4,-0.2,1.233,1.324,-0.09,3,5,8,WDD,5,1.33,1619.9,1574.3,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,13,Nottingham Forest,13,0,13,1589.1,-2,1.309,1.379,-0.07,3,2,16,LDD,2,-2.42,1611.1,1591.6,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,14,Crystal Palace,15,1,14,1579.6,7.3,1.449,1.436,0.013,3,3,13,LLW,3,-0.23,1644,1582,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,15,Fulham,14,-1,15,1572.6,-7.3,1.361,1.452,-0.091,3,0,19,LLL,0,-3.58,1582,1550.4,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,16,Tottenham Hotspur,16,0,16,1544.2,1.9,1.263,1.492,-0.23,3,1,17,LLD,1,-2.24,1609.8,1600.4,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,17,Sunderland,17,0,17,1531.3,2.6,0.995,1.453,-0.458,3,4,12,LWD,4,-0.41,1555.1,1678.3,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,18,Coventry City,18,0,19,1490.4,-1.4,1.176,1.802,-0.626,3,0,20,LLL,0,-3.02,1660.5,1591.2,defeat,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,19,Ipswich Town,19,0,20,1477.7,-5.6,1.121,1.899,-0.778,3,3,14,WLL,3,-0.93,1626,1620.1,defeat,https://matchdaynightly.com/power-rankings
+2026-09-07,Premier League,20,Hull City,20,0,23,1437.4,2.2,0.88,2,-1.12,3,7,3,WWD,7,4.74,1591.4,1608.1,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-07,Championship,1,West Ham United,1,0,18,1512.9,10.6,1.289,1.646,-0.357,5,8,9,DLDWW,8,,1370.7,1338.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,2,Wolverhampton Wanderers,2,0,21,1451.1,-6.7,1.135,1.823,-0.688,5,8,10,DWWLD,8,,1358.9,1373,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,3,Southampton,3,0,22,1440.4,-1.8,1.152,2.078,-0.926,5,8,8,LWWDD,8,,1331.6,1362.8,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,4,Burnley,4,0,24,1419.6,-9.9,0.97,1.963,-0.994,5,2,24,DLLDL,2,,1404.7,1345.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,5,Middlesbrough,6,1,25,1413.7,7.6,0.915,1.924,-1.009,5,10,2,WLWDW,10,,1345.4,1377.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,6,Millwall,5,-1,26,1403,-7.8,0.851,1.955,-1.104,5,9,7,WWLLW,9,,1369.3,1386.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,7,Swansea City,8,1,27,1380.8,4.4,0.811,2.03,-1.219,5,11,1,WDWWD,11,,1340.7,1385.9,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,8,Norwich City,9,1,28,1378.8,4.9,0.938,2.24,-1.302,5,6,13,LLWLW,6,,1371.7,1377.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,9,Sheffield United,7,-2,29,1372.7,-7.5,0.898,2.366,-1.468,5,6,16,DDDWL,6,,1340.2,1339.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,10,Wrexham,11,1,30,1365.1,15.8,0.89,2.374,-1.484,5,6,12,DDLWD,6,,1347.1,1415.7,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,11,Bristol City,13,2,31,1360.8,18.2,0.831,2.315,-1.484,5,10,4,LDWWW,10,,1360.2,1337.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,12,West Bromwich Albion,10,-2,32,1357.5,2.6,0.749,2.077,-1.328,5,10,5,WWLDW,10,,1369.3,1370.1,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,13,Birmingham City,12,-1,33,1349.9,1,0.748,2.125,-1.377,5,7,11,DDWDD,7,,1398,1359.7,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,14,Derby County,14,0,34,1348.3,6,0.822,2.346,-1.524,5,4,20,LDLWL,4,,1367,1365.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,15,Queens Park Rangers,15,0,35,1336.3,-1.9,0.799,2.561,-1.762,5,10,3,WDWWL,10,,1331.9,1368.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,16,Portsmouth,16,0,36,1328.3,-3.9,0.758,2.556,-1.798,5,6,15,LWLLW,6,,1324.6,1368.1,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,17,Blackburn Rovers,18,1,37,1325.8,-5,0.658,2.129,-1.472,5,5,17,DWLDL,5,,1357.8,1351,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,18,Charlton Athletic,17,-1,38,1322.9,-8.6,0.664,2.331,-1.667,5,10,6,WWWDL,10,,1364.9,1347,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,19,Watford,19,0,39,1311.6,-10.1,0.684,2.46,-1.776,5,5,18,WDDLL,5,,1411.3,1335.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,20,Stoke City,23,3,40,1305.8,16.4,0.716,2.448,-1.732,5,6,14,LLLWW,6,,1394.8,1337.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,21,Bolton Wanderers,20,-1,41,1301.4,-10.2,0.606,2.666,-2.06,5,4,21,WDLLL,4,,1339.9,1387.7,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,22,Preston North End,21,-1,42,1300.1,-4.4,0.728,2.671,-1.944,5,3,23,LLLLW,3,,1352.4,1337.7,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,23,Cardiff City,22,-1,43,1290.1,-10.8,0.698,2.709,-2.011,5,3,22,DDDLL,3,,1350.1,1313.5,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-07,Championship,24,Lincoln City,24,0,44,1287.6,1.9,0.695,2.294,-1.599,5,5,19,LLWDD,5,,1361.9,1385.5,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Premier League,1,Arsenal,1,0,1,1781.9,4.8,1.729,0.875,0.854,4,12,1,WWWW,12,3.59,1565.9,1622.1,win,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,2,Manchester City,2,0,2,1772.2,5.2,1.882,1.075,0.807,4,12,2,WWWW,12,3.98,1581.2,1593.1,win,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,3,Liverpool,3,0,3,1692.8,-3.1,1.682,1.284,0.399,4,6,7,DDWD,6,-0.28,1571.1,1686.6,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,4,Manchester United,4,0,4,1645.5,-5.3,1.658,1.34,0.319,4,4,13,LWDL,4,-2.77,1573.2,1594.4,defeat,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,5,Brighton and Hove Albion,9,4,5,1634.5,9.8,1.656,1.333,0.323,4,7,4,WLDW,7,0.03,1582.6,1668.9,big_win,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,6,Chelsea,5,-1,6,1631.2,-3.9,1.645,1.4,0.245,4,7,5,WWLD,7,1.49,1608.3,1605.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,7,Bournemouth,7,0,7,1627.8,-1.4,1.598,1.373,0.225,4,3,15,LDDD,3,-3.15,1651.7,1617.9,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,8,Aston Villa,6,-2,8,1625.2,-7.9,1.37,1.44,-0.07,4,1,19,LLDL,1,-2.61,1613.7,1626.7,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,9,Newcastle United,8,-1,9,1625.2,0,1.581,1.406,0.176,3,5,10,DWD,5,2.42,1621.5,1542.3,idle,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,10,Brentford,10,0,10,1616.5,1.4,1.585,1.393,0.192,4,6,6,WDDD,6,0.09,1572.9,1597.5,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,11,Nottingham Forest,13,2,11,1597,7.9,1.332,1.36,-0.027,4,5,12,LDDW,5,-1.7,1613.8,1587.3,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,12,Leeds United,11,-1,12,1593.3,0,1.416,1.406,0.009,3,5,11,WDD,5,1.09,1616,1630,idle,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,13,Everton,12,-1,13,1592.7,0.3,1.225,1.304,-0.08,4,6,8,WDDD,6,0.65,1597,1593.2,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,14,Fulham,15,1,14,1575.7,3.1,1.329,1.404,-0.075,4,1,18,LLLD,1,-3.48,1605.3,1535.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,15,Crystal Palace,14,-1,15,1570.9,-8.7,1.409,1.459,-0.049,4,3,16,LLWL,3,-0.86,1606.8,1598.8,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,16,Tottenham Hotspur,16,0,16,1543.9,-0.3,1.24,1.477,-0.237,4,2,17,LLDD,2,-2.24,1607.8,1590.7,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,17,Sunderland,17,0,17,1526.5,-4.8,1.003,1.462,-0.459,4,4,14,LWDL,4,-1.75,1615.2,1621.7,defeat,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,18,Ipswich Town,19,1,19,1486.5,8.8,1.144,1.857,-0.713,4,6,9,WLLW,6,-0.06,1608.9,1595.8,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,19,Coventry City,18,-1,20,1480.6,-9.8,1.162,1.864,-0.701,4,0,20,LLLL,0,-3.65,1657.5,1573.7,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-09-14,Premier League,20,Hull City,20,0,23,1441.3,3.9,0.894,1.945,-1.051,4,8,3,WWDD,8,4.03,1595.6,1579.3,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-14,Championship,1,West Ham United,1,0,18,1522.2,9.3,1.408,1.656,-0.248,7,14,1,DWWWW,13,,1356.3,1373.8,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,2,Wolverhampton Wanderers,2,0,21,1457.1,6,1.12,1.779,-0.659,6,11,8,WWLDW,10,,1363.2,1364.9,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,3,Southampton,3,0,22,1452.3,11.9,1.226,2.074,-0.848,7,14,2,WDDWW,11,,1344,1378.4,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,4,Middlesbrough,5,1,24,1418.1,4.4,0.958,1.992,-1.034,6,13,5,LWDWW,10,,1353.6,1360.4,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,5,Burnley,4,-1,25,1411.5,-8.1,0.957,2.023,-1.066,7,3,24,LDLDL,2,,1397.1,1344.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,6,Millwall,6,0,26,1393.6,-9.4,0.843,2.023,-1.18,6,9,13,WLLWL,6,,1362.7,1382.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,7,Swansea City,7,0,27,1383.4,2.6,0.844,2.079,-1.235,7,14,3,WWDLW,10,,1364.8,1386.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,8,Norwich City,8,0,28,1378.8,0,0.98,2.343,-1.362,7,9,12,WLWWL,9,,1375.2,1357.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,9,Sheffield United,9,0,29,1373.2,0.5,0.886,2.317,-1.431,7,9,14,DWLWL,7,,1355.4,1326.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,10,West Bromwich Albion,12,2,30,1362.9,5.4,0.74,2.021,-1.281,7,14,4,LDWWD,8,,1358.7,1357.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,11,Wrexham,10,-1,31,1359.3,-5.8,0.871,2.539,-1.667,7,7,19,LWDDL,5,,1379.5,1353.3,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,12,Bristol City,11,-1,32,1354.7,-6.1,0.829,2.402,-1.573,6,10,11,DWWWL,10,,1371.3,1326.5,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,13,Birmingham City,13,0,33,1352.7,2.8,0.762,2.134,-1.372,7,10,9,WDDLW,8,,1387.1,1338.5,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,14,Queens Park Rangers,15,1,34,1338.9,2.6,0.779,2.467,-1.688,7,12,6,WWLDD,8,,1335.3,1376.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,15,Derby County,14,-1,35,1334.1,-14.2,0.795,2.38,-1.586,7,4,22,LWLLL,3,,1365.1,1359.4,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,16,Portsmouth,16,0,36,1329.4,1.1,0.735,2.471,-1.735,6,7,18,WLLWD,7,,1322.3,1398,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,17,Blackburn Rovers,17,0,37,1328.8,3,0.68,2.151,-1.47,7,8,15,LDLLW,4,,1367.1,1338.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,18,Charlton Athletic,18,0,38,1320.8,-2.1,0.626,2.209,-1.583,7,12,7,WDLDD,6,,1355.7,1347.7,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,19,Stoke City,20,1,39,1314.1,8.3,0.725,2.415,-1.69,7,10,10,LWWDW,10,,1369.4,1356.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,20,Watford,19,-1,40,1308.8,-2.8,0.689,2.502,-1.813,7,8,17,DLLWL,4,,1383.2,1365.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,21,Bolton Wanderers,21,0,41,1302.4,1,0.616,2.636,-2.021,7,7,20,LLLLW,3,,1357.3,1404.1,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,22,Lincoln City,24,2,42,1300.8,13.2,0.689,2.187,-1.498,6,8,16,LWDDW,8,,1353.2,1405.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,23,Preston North End,22,-1,43,1288.2,-11.9,0.705,2.685,-1.98,7,3,23,LLWLL,3,,1339.1,1361.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-14,Championship,24,Cardiff City,23,-1,44,1284.5,-5.6,0.675,2.672,-1.996,7,4,21,DLLDL,2,,1335.9,1345.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Premier League,1,Manchester City,2,1,1,1774.7,2.5,1.957,1.143,0.813,5,15,1,WWWWW,15,5.9,1570.7,1609.7,win,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,2,Arsenal,1,-1,2,1769.1,-12.8,1.717,0.893,0.824,5,12,2,WWWWL,12,2,1582.8,1584.5,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,3,Liverpool,3,0,3,1698.9,6.1,1.695,1.267,0.428,5,9,6,DDWDW,9,0.74,1577.4,1677.8,win,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,4,Brighton and Hove Albion,5,1,4,1647.3,12.8,1.693,1.327,0.367,5,10,3,WLDWW,10,1.86,1622.6,1639.1,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,5,Manchester United,4,-1,5,1645.5,0,1.667,1.35,0.317,5,5,12,LWDLD,5,-3.14,1573.7,1602.8,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,6,Aston Villa,8,2,6,1631,5.8,1.387,1.449,-0.062,5,4,16,LLDLW,4,-0.78,1596.3,1647.9,win,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,7,Brentford,10,3,7,1625.4,8.9,1.618,1.365,0.253,5,9,4,WDDDW,9,0.66,1581.4,1600.8,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,8,Chelsea,6,-2,8,1622.4,-8.8,1.616,1.432,0.184,5,7,10,WWLDL,7,1.06,1611.3,1585,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,9,Bournemouth,7,-2,9,1621.7,-6.1,1.569,1.376,0.193,5,3,17,LDDDL,3,-3.93,1662.6,1575.2,defeat,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,10,Newcastle United,9,-1,10,1618.2,-7,1.549,1.463,0.086,5,8,9,DWDLW,8,3.46,1579.7,1572.9,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,11,Leeds United,12,1,11,1600.9,7.6,1.426,1.375,0.051,5,9,5,WDDWD,9,1.43,1610.3,1619.7,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,12,Everton,13,1,12,1595.9,3.2,1.227,1.306,-0.079,5,9,7,WDDDW,9,1.78,1572.2,1587.6,win,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,13,Nottingham Forest,11,-2,13,1588,-9,1.305,1.361,-0.056,5,5,13,LDDWL,5,-3.39,1591.7,1645,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,14,Fulham,14,0,14,1575.7,0,1.343,1.416,-0.073,5,2,19,LLLDD,2,-3.88,1612.7,1532.2,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,15,Crystal Palace,15,0,15,1572.6,1.7,1.4,1.442,-0.042,5,4,15,LLWLD,4,-1.04,1606.1,1618.1,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,16,Tottenham Hotspur,16,0,16,1538.1,-5.8,1.246,1.493,-0.247,5,2,20,LLDDL,2,-3.82,1611.7,1586.2,defeat,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,17,Sunderland,17,0,17,1524,-2.5,1.062,1.514,-0.452,5,4,14,LWDLL,4,-3.52,1645.6,1596.4,defeat,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,18,Coventry City,19,1,19,1489.5,8.9,1.163,1.825,-0.662,5,3,18,LLLLW,3,-1.64,1643.6,1570.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,19,Ipswich Town,18,-1,20,1483.3,-3.2,1.151,1.869,-0.718,5,6,11,WLLWL,6,-0.99,1607.4,1599.8,defeat,https://matchdaynightly.com/power-rankings
+2026-09-21,Premier League,20,Hull City,20,0,23,1438.9,-2.4,0.909,1.927,-1.018,5,8,8,WWDDL,8,2.54,1601.3,1609.9,defeat,https://matchdaynightly.com/power-rankings
+2026-09-21,Championship,1,West Ham United,1,0,18,1521.2,-1,1.414,1.687,-0.274,8,15,2,WWWWD,13,,1362,1367.3,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,2,Wolverhampton Wanderers,2,0,21,1460.5,3.4,1.107,1.755,-0.649,7,14,5,WLDWW,10,,1363,1353.9,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,3,Southampton,3,0,22,1445.9,-6.4,1.209,2.112,-0.903,8,14,4,DDWWL,8,,1348,1373.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,4,Middlesbrough,4,0,24,1416.6,-1.5,0.986,2.072,-1.087,8,15,3,DWWDD,9,,1357.4,1339.3,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,5,Burnley,5,0,25,1409.1,-2.4,0.943,2.024,-1.081,8,4,24,DLDLD,3,,1388.8,1342.2,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,6,Millwall,6,0,26,1396.2,2.6,0.879,2.059,-1.18,8,11,12,LWLDD,5,,1388.9,1329.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,7,Swansea City,7,0,27,1389.4,6,0.86,2.077,-1.217,8,17,1,WDLWW,10,,1356.7,1390.9,win,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,8,Norwich City,8,0,28,1370.4,-8.4,1.006,2.507,-1.502,8,9,17,LWWLL,6,,1366.5,1356.2,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,9,Sheffield United,9,0,29,1367.3,-5.9,0.883,2.359,-1.476,8,9,18,WLWLL,6,,1353.3,1337.2,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,10,Wrexham,11,1,30,1365.7,6.4,0.886,2.5,-1.614,8,10,14,WDDLW,8,,1389,1336.7,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,11,West Bromwich Albion,10,-1,31,1359.5,-3.4,0.73,1.996,-1.266,8,14,6,DWWDL,8,,1368.4,1371.9,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,12,Birmingham City,13,1,32,1352.6,-0.1,0.777,2.173,-1.396,8,11,11,DDLWD,6,,1389.2,1316.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,13,Bristol City,12,-1,33,1350.9,-3.8,0.795,2.343,-1.548,8,13,9,WWLLW,9,,1354,1328.1,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,14,Queens Park Rangers,14,0,34,1336.9,-2,0.79,2.527,-1.738,8,13,7,WLDDD,6,,1330.1,1409.1,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,15,Derby County,15,0,35,1336.5,2.4,0.797,2.351,-1.554,8,5,22,WLLLD,4,,1370.7,1357.2,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,16,Blackburn Rovers,17,1,36,1330,1.2,0.698,2.201,-1.502,8,9,16,DLLWD,5,,1362.6,1351.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,17,Portsmouth,16,-1,37,1328.2,-1.2,0.754,2.543,-1.788,7,8,19,LLWDD,5,,1323.5,1408.1,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,18,Stoke City,19,1,38,1319.9,5.8,0.736,2.4,-1.664,8,13,8,WWDWW,13,,1367.9,1341,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,19,Charlton Athletic,18,-1,39,1312.7,-8.1,0.629,2.306,-1.677,8,12,10,DLDDL,3,,1348.1,1370.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,20,Bolton Wanderers,21,1,40,1310.8,8.4,0.658,2.703,-2.044,8,10,15,LLLWW,6,,1360,1398.8,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,21,Lincoln City,22,1,41,1304.8,4,0.689,2.156,-1.467,8,11,13,DDWWL,8,,1357.8,1409.3,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,22,Watford,20,-2,42,1304.6,-4.2,0.672,2.462,-1.791,8,8,20,LLWLL,3,,1380.3,1369.1,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,23,Cardiff City,24,1,43,1292.6,8.1,0.701,2.67,-1.969,8,7,21,LLDLW,4,,1334.8,1372.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-21,Championship,24,Preston North End,23,-1,44,1290.2,2,0.724,2.728,-2.004,8,4,23,LWLLD,4,,1338.9,1358.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Premier League,1,Manchester City,1,0,1,1774.7,0,1.957,1.143,0.813,5,15,1,WWWWW,15,5.9,1570.7,1609.7,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,2,Arsenal,2,0,2,1769.1,0,1.717,0.893,0.824,5,12,2,WWWWL,12,2,1582.8,1584.5,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,3,Liverpool,3,0,3,1698.9,0,1.695,1.267,0.428,5,9,6,DDWDW,9,0.74,1577.4,1677.8,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,4,Brighton and Hove Albion,4,0,4,1647.3,0,1.693,1.327,0.367,5,10,3,WLDWW,10,1.86,1622.6,1639.1,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,5,Manchester United,5,0,5,1645.5,0,1.667,1.35,0.317,5,5,12,LWDLD,5,-3.14,1573.7,1602.8,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,6,Aston Villa,6,0,6,1631,0,1.387,1.449,-0.062,5,4,16,LLDLW,4,-0.78,1596.3,1647.9,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,7,Brentford,7,0,7,1625.4,0,1.618,1.365,0.253,5,9,4,WDDDW,9,0.66,1581.4,1600.8,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,8,Chelsea,8,0,8,1622.4,0,1.616,1.432,0.184,5,7,10,WWLDL,7,1.06,1611.3,1585,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,9,Bournemouth,9,0,9,1621.7,0,1.569,1.376,0.193,5,3,17,LDDDL,3,-3.93,1662.6,1575.2,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,10,Newcastle United,10,0,10,1618.2,0,1.549,1.463,0.086,5,8,9,DWDLW,8,3.46,1579.7,1572.9,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,11,Leeds United,11,0,11,1600.9,0,1.426,1.375,0.051,5,9,5,WDDWD,9,1.43,1610.3,1619.7,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,12,Everton,12,0,12,1595.9,0,1.227,1.306,-0.079,5,9,7,WDDDW,9,1.78,1572.2,1587.6,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,13,Nottingham Forest,13,0,13,1588,0,1.305,1.361,-0.056,5,5,13,LDDWL,5,-3.39,1591.7,1645,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,14,Fulham,14,0,14,1575.7,0,1.343,1.416,-0.073,5,2,19,LLLDD,2,-3.88,1612.7,1532.2,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,15,Crystal Palace,15,0,15,1572.6,0,1.4,1.442,-0.042,5,4,15,LLWLD,4,-1.04,1606.1,1618.1,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,16,Tottenham Hotspur,16,0,16,1538.1,0,1.246,1.493,-0.247,5,2,20,LLDDL,2,-3.82,1611.7,1586.2,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,17,Sunderland,17,0,17,1524,0,1.062,1.514,-0.452,5,4,14,LWDLL,4,-3.52,1645.6,1596.4,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,18,Coventry City,18,0,19,1489.5,0,1.163,1.825,-0.662,5,3,18,LLLLW,3,-1.64,1643.6,1570.4,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,19,Ipswich Town,19,0,20,1483.3,0,1.151,1.869,-0.718,5,6,11,WLLWL,6,-0.99,1607.4,1599.8,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Premier League,20,Hull City,20,0,23,1438.9,0,0.909,1.927,-1.018,5,8,8,WWDDL,8,2.54,1601.3,1609.9,idle,https://matchdaynightly.com/power-rankings
+2026-09-28,Championship,1,West Ham United,1,0,18,1521.2,0,1.414,1.687,-0.274,8,15,2,WWWWD,13,,1362,1367.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,2,Wolverhampton Wanderers,2,0,21,1460.5,0,1.107,1.755,-0.649,7,14,5,WLDWW,10,,1363,1353.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,3,Southampton,3,0,22,1445.9,0,1.209,2.112,-0.903,8,14,4,DDWWL,8,,1348,1373.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,4,Middlesbrough,4,0,24,1416.6,0,0.986,2.072,-1.087,8,15,3,DWWDD,9,,1357.4,1339.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,5,Burnley,5,0,25,1409.1,0,0.943,2.024,-1.081,8,4,24,DLDLD,3,,1388.8,1342.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,6,Millwall,6,0,26,1396.2,0,0.879,2.059,-1.18,8,11,12,LWLDD,5,,1388.9,1329.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,7,Swansea City,7,0,27,1389.4,0,0.86,2.077,-1.217,8,17,1,WDLWW,10,,1356.7,1390.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,8,Norwich City,8,0,28,1370.4,0,1.006,2.507,-1.502,8,9,17,LWWLL,6,,1366.5,1356.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,9,Sheffield United,9,0,29,1367.3,0,0.883,2.359,-1.476,8,9,18,WLWLL,6,,1353.3,1337.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,10,Wrexham,10,0,30,1365.7,0,0.886,2.5,-1.614,8,10,14,WDDLW,8,,1389,1336.7,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,11,West Bromwich Albion,11,0,31,1359.5,0,0.73,1.996,-1.266,8,14,6,DWWDL,8,,1368.4,1371.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,12,Birmingham City,12,0,32,1352.6,0,0.777,2.173,-1.396,8,11,11,DDLWD,6,,1389.2,1316.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,13,Bristol City,13,0,33,1350.9,0,0.795,2.343,-1.548,8,13,9,WWLLW,9,,1354,1328.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,14,Queens Park Rangers,14,0,34,1336.9,0,0.79,2.527,-1.738,8,13,7,WLDDD,6,,1330.1,1409.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,15,Derby County,15,0,35,1336.5,0,0.797,2.351,-1.554,8,5,22,WLLLD,4,,1370.7,1357.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,16,Blackburn Rovers,16,0,36,1330,0,0.698,2.201,-1.502,8,9,16,DLLWD,5,,1362.6,1351.6,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,17,Portsmouth,17,0,37,1328.2,0,0.754,2.543,-1.788,7,8,19,LLWDD,5,,1323.5,1408.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,18,Stoke City,18,0,38,1319.9,0,0.736,2.4,-1.664,8,13,8,WWDWW,13,,1367.9,1341,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,19,Charlton Athletic,19,0,39,1312.7,0,0.629,2.306,-1.677,8,12,10,DLDDL,3,,1348.1,1370.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,20,Bolton Wanderers,20,0,40,1310.8,0,0.658,2.703,-2.044,8,10,15,LLLWW,6,,1360,1398.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,21,Lincoln City,21,0,41,1304.8,0,0.689,2.156,-1.467,8,11,13,DDWWL,8,,1357.8,1409.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,22,Watford,22,0,42,1304.6,0,0.672,2.462,-1.791,8,8,20,LLWLL,3,,1380.3,1369.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,23,Cardiff City,23,0,43,1292.6,0,0.701,2.67,-1.969,8,7,21,LLDLW,4,,1334.8,1372.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-09-28,Championship,24,Preston North End,24,0,44,1290.2,0,0.724,2.728,-2.004,8,4,23,LWLLD,4,,1338.9,1358.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Premier League,1,Manchester City,1,0,1,1774.7,0,1.957,1.143,0.813,5,15,1,WWWWW,15,5.9,1570.7,1609.7,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,2,Arsenal,2,0,2,1769.1,0,1.717,0.893,0.824,5,12,2,WWWWL,12,2,1582.8,1584.5,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,3,Liverpool,3,0,3,1698.9,0,1.695,1.267,0.428,5,9,6,DDWDW,9,0.74,1577.4,1677.8,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,4,Brighton and Hove Albion,4,0,4,1647.3,0,1.693,1.327,0.367,5,10,3,WLDWW,10,1.86,1622.6,1639.1,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,5,Manchester United,5,0,5,1645.5,0,1.667,1.35,0.317,5,5,12,LWDLD,5,-3.14,1573.7,1602.8,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,6,Aston Villa,6,0,6,1631,0,1.387,1.449,-0.062,5,4,16,LLDLW,4,-0.78,1596.3,1647.9,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,7,Brentford,7,0,7,1625.4,0,1.618,1.365,0.253,5,9,4,WDDDW,9,0.66,1581.4,1600.8,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,8,Chelsea,8,0,8,1622.4,0,1.616,1.432,0.184,5,7,10,WWLDL,7,1.06,1611.3,1585,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,9,Bournemouth,9,0,9,1621.7,0,1.569,1.376,0.193,5,3,17,LDDDL,3,-3.93,1662.6,1575.2,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,10,Newcastle United,10,0,10,1618.2,0,1.549,1.463,0.086,5,8,9,DWDLW,8,3.46,1579.7,1572.9,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,11,Leeds United,11,0,11,1600.9,0,1.426,1.375,0.051,5,9,5,WDDWD,9,1.43,1610.3,1619.7,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,12,Everton,12,0,12,1595.9,0,1.227,1.306,-0.079,5,9,7,WDDDW,9,1.78,1572.2,1587.6,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,13,Nottingham Forest,13,0,13,1588,0,1.305,1.361,-0.056,5,5,13,LDDWL,5,-3.39,1591.7,1645,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,14,Fulham,14,0,14,1575.7,0,1.343,1.416,-0.073,5,2,19,LLLDD,2,-3.88,1612.7,1532.2,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,15,Crystal Palace,15,0,15,1572.6,0,1.4,1.442,-0.042,5,4,15,LLWLD,4,-1.04,1606.1,1618.1,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,16,Tottenham Hotspur,16,0,16,1538.1,0,1.246,1.493,-0.247,5,2,20,LLDDL,2,-3.82,1611.7,1586.2,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,17,Sunderland,17,0,17,1524,0,1.062,1.514,-0.452,5,4,14,LWDLL,4,-3.52,1645.6,1596.4,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,18,Coventry City,18,0,19,1489.5,0,1.163,1.825,-0.662,5,3,18,LLLLW,3,-1.64,1643.6,1570.4,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,19,Ipswich Town,19,0,20,1483.3,0,1.151,1.869,-0.718,5,6,11,WLLWL,6,-0.99,1607.4,1599.8,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Premier League,20,Hull City,20,0,23,1438.9,0,0.909,1.927,-1.018,5,8,8,WWDDL,8,2.54,1601.3,1609.9,idle,https://matchdaynightly.com/power-rankings
+2026-10-05,Championship,1,West Ham United,1,0,18,1521.2,0,1.414,1.687,-0.274,8,15,2,WWWWD,13,,1362,1367.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,2,Wolverhampton Wanderers,2,0,21,1460.5,0,1.107,1.755,-0.649,7,14,5,WLDWW,10,,1363,1353.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,3,Southampton,3,0,22,1445.9,0,1.209,2.112,-0.903,8,14,4,DDWWL,8,,1348,1373.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,4,Middlesbrough,4,0,24,1416.6,0,0.986,2.072,-1.087,8,15,3,DWWDD,9,,1357.4,1339.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,5,Burnley,5,0,25,1409.1,0,0.943,2.024,-1.081,8,4,24,DLDLD,3,,1388.8,1342.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,6,Millwall,6,0,26,1396.2,0,0.879,2.059,-1.18,8,11,12,LWLDD,5,,1388.9,1329.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,7,Swansea City,7,0,27,1389.4,0,0.86,2.077,-1.217,8,17,1,WDLWW,10,,1356.7,1390.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,8,Norwich City,8,0,28,1370.4,0,1.006,2.507,-1.502,8,9,17,LWWLL,6,,1366.5,1356.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,9,Sheffield United,9,0,29,1367.3,0,0.883,2.359,-1.476,8,9,18,WLWLL,6,,1353.3,1337.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,10,Wrexham,10,0,30,1365.7,0,0.886,2.5,-1.614,8,10,14,WDDLW,8,,1389,1336.7,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,11,West Bromwich Albion,11,0,31,1359.5,0,0.73,1.996,-1.266,8,14,6,DWWDL,8,,1368.4,1371.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,12,Birmingham City,12,0,32,1352.6,0,0.777,2.173,-1.396,8,11,11,DDLWD,6,,1389.2,1316.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,13,Bristol City,13,0,33,1350.9,0,0.795,2.343,-1.548,8,13,9,WWLLW,9,,1354,1328.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,14,Queens Park Rangers,14,0,34,1336.9,0,0.79,2.527,-1.738,8,13,7,WLDDD,6,,1330.1,1409.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,15,Derby County,15,0,35,1336.5,0,0.797,2.351,-1.554,8,5,22,WLLLD,4,,1370.7,1357.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,16,Blackburn Rovers,16,0,36,1330,0,0.698,2.201,-1.502,8,9,16,DLLWD,5,,1362.6,1351.6,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,17,Portsmouth,17,0,37,1328.2,0,0.754,2.543,-1.788,7,8,19,LLWDD,5,,1323.5,1408.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,18,Stoke City,18,0,38,1319.9,0,0.736,2.4,-1.664,8,13,8,WWDWW,13,,1367.9,1341,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,19,Charlton Athletic,19,0,39,1312.7,0,0.629,2.306,-1.677,8,12,10,DLDDL,3,,1348.1,1370.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,20,Bolton Wanderers,20,0,40,1310.8,0,0.658,2.703,-2.044,8,10,15,LLLWW,6,,1360,1398.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,21,Lincoln City,21,0,41,1304.8,0,0.689,2.156,-1.467,8,11,13,DDWWL,8,,1357.8,1409.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,22,Watford,22,0,42,1304.6,0,0.672,2.462,-1.791,8,8,20,LLWLL,3,,1380.3,1369.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,23,Cardiff City,23,0,43,1292.6,0,0.701,2.67,-1.969,8,7,21,LLDLW,4,,1334.8,1372.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-05,Championship,24,Preston North End,24,0,44,1290.2,0,0.724,2.728,-2.004,8,4,23,LWLLD,4,,1338.9,1358.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Premier League,1,Manchester City,1,0,1,1785,10.3,1.958,1.114,0.844,6,18,1,WWWWW,15,7.28,1588.4,1584.8,big_win,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,2,Arsenal,2,0,2,1771.5,2.4,1.727,0.891,0.836,6,15,2,WWWLW,12,2.57,1586.8,1584.4,win,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,3,Liverpool,3,0,3,1688.6,-10.3,1.655,1.27,0.385,6,9,9,DWDWL,8,-0.36,1609.2,1655.2,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,4,Brighton and Hove Albion,4,0,4,1654.9,7.6,1.691,1.307,0.384,6,13,3,LDWWW,10,2.98,1606.2,1624.2,win,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,5,Manchester United,5,0,5,1642.7,-2.8,1.621,1.349,0.272,6,6,13,WDLDD,6,-2.94,1570,1632.2,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,6,Chelsea,8,2,6,1631.4,9,1.654,1.432,0.221,6,10,6,WLDLW,7,2.9,1612.6,1578.6,big_win,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,7,Aston Villa,6,-1,7,1629.8,-1.2,1.412,1.452,-0.041,6,5,15,LDLWD,5,-1.91,1602.5,1626.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,8,Brentford,7,-1,8,1626.7,1.3,1.621,1.389,0.232,6,10,4,DDDWD,7,0.98,1588.3,1591.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,9,Newcastle United,10,1,9,1618.2,0,1.549,1.463,0.086,5,8,11,DWDLW,8,3.46,1576.2,1572.7,idle,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,10,Bournemouth,9,-1,10,1612.7,-9,1.561,1.401,0.16,6,3,17,DDDLL,3,-5.49,1657.4,1565.5,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,11,Leeds United,11,0,11,1598.5,-2.4,1.427,1.386,0.04,6,9,7,DDWDL,6,1.03,1638.6,1588.8,defeat,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,12,Everton,12,0,12,1594.5,-1.4,1.23,1.319,-0.089,6,10,5,DDDWD,7,1.16,1551.1,1627.5,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,13,Nottingham Forest,13,0,13,1580.4,-7.6,1.33,1.386,-0.056,6,5,14,DDWLL,5,-5.25,1587.9,1657.1,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,14,Crystal Palace,15,1,14,1580.2,7.6,1.428,1.472,-0.044,6,7,12,LWLDW,7,0.98,1602.9,1598.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,15,Fulham,14,-1,15,1569.3,-6.4,1.337,1.419,-0.082,6,2,20,LLDDL,2,-5.7,1591.5,1592.6,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,16,Tottenham Hotspur,16,0,16,1540.9,2.8,1.254,1.463,-0.209,6,3,18,LDDLD,3,-4.77,1615.4,1557.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,17,Sunderland,17,0,18,1516.4,-7.6,1.045,1.51,-0.464,6,4,16,WDLLL,4,-4.37,1649.5,1592.4,defeat,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,18,Ipswich Town,19,1,19,1489.6,6.3,1.156,1.864,-0.709,6,9,10,LLWLW,6,1.06,1598.6,1591.9,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,19,Coventry City,18,-1,20,1489.5,0,1.163,1.825,-0.662,5,3,19,LLLLW,3,-1.64,1646.4,1567.9,idle,https://matchdaynightly.com/power-rankings
+2026-10-12,Premier League,20,Hull City,20,0,23,1440.4,1.5,0.918,1.933,-1.014,6,9,8,WDDLD,6,2.4,1601,1622.4,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-12,Championship,1,West Ham United,1,0,17,1517.4,-3.8,1.364,1.693,-0.329,9,16,4,WWWDD,11,,1358.8,1355.6,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,2,Wolverhampton Wanderers,2,0,21,1454.9,-5.6,1.073,1.741,-0.668,8,14,6,LDWWL,7,,1371.4,1326.2,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,3,Southampton,3,0,22,1448.9,3,1.165,2.05,-0.885,9,17,3,DWWLW,10,,1346,1376,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,4,Middlesbrough,4,0,24,1422.1,5.5,0.976,2.006,-1.03,9,18,2,WWDDW,11,,1369.2,1319.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,5,Burnley,5,0,25,1419.2,10.1,0.989,1.976,-0.987,9,7,22,LDLDW,5,,1377.7,1345.4,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,6,Millwall,6,0,26,1401.6,5.4,0.867,2.005,-1.139,9,14,9,WLDDW,8,,1377.2,1341.8,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,7,Swansea City,7,0,27,1393.9,4.5,0.865,2.062,-1.197,9,20,1,DLWWW,10,,1358.4,1383.8,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,8,Sheffield United,9,1,28,1374,6.7,0.909,2.305,-1.397,9,12,14,LWLLW,6,,1346.9,1332.7,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,9,Wrexham,10,1,29,1366.4,0.7,0.877,2.463,-1.587,9,11,15,DDLWD,6,,1384.4,1353.5,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,10,Norwich City,8,-2,30,1365.9,-4.5,0.996,2.517,-1.521,9,9,18,WWLLL,6,,1372.6,1343.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,11,Birmingham City,12,1,31,1359.9,7.3,0.775,2.113,-1.338,9,14,8,DLWDW,8,,1385.7,1322,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,12,West Bromwich Albion,11,-1,32,1352.2,-7.3,0.711,1.994,-1.282,9,14,10,WWDLL,7,,1367.2,1390.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,13,Bristol City,13,0,33,1351.4,0.5,0.796,2.348,-1.552,9,14,11,WLLWD,7,,1348.9,1358.7,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,14,Queens Park Rangers,14,0,34,1340.6,3.7,0.789,2.43,-1.641,9,14,7,LDDDD,4,,1348.9,1391.5,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,15,Derby County,15,0,35,1335.8,-0.7,0.787,2.333,-1.546,9,6,23,LLLDD,2,,1370.5,1361.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,16,Blackburn Rovers,16,0,36,1334.2,4.2,0.705,2.198,-1.493,9,12,13,LLWDW,7,,1354,1358.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,17,Stoke City,18,1,37,1326.9,7,0.747,2.39,-1.643,9,16,5,WDWWW,13,,1359.6,1345.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,18,Portsmouth,17,-1,38,1325.1,-3.1,0.733,2.452,-1.72,8,8,19,LWDDL,5,,1338.2,1403.1,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,19,Charlton Athletic,19,0,39,1312.1,-0.6,0.628,2.302,-1.674,9,13,12,LDDLD,3,,1347,1361.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,20,Bolton Wanderers,20,0,40,1303.7,-7.1,0.654,2.736,-2.082,9,10,17,LLWWL,6,,1354.9,1397.9,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,21,Watford,22,1,41,1294.5,-10.1,0.66,2.597,-1.937,9,8,20,LWLLL,3,,1384.6,1343.1,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,22,Lincoln City,21,-1,42,1294.4,-10.4,0.665,2.254,-1.588,9,11,16,DWWLL,7,,1359.8,1398.5,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,23,Cardiff City,23,0,43,1288.4,-4.2,0.703,2.706,-2.003,9,7,21,LDLWL,4,,1335.4,1409.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-12,Championship,24,Preston North End,24,0,44,1284.8,-5.4,0.703,2.681,-1.978,9,4,24,WLLDL,4,,1343,1355.9,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Premier League,1,Manchester City,1,0,1,1786.3,1.3,1.992,1.15,0.841,7,21,1,WWWWW,15,8.14,1575.7,1644.6,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,2,Arsenal,2,0,2,1775.5,4,1.711,0.884,0.826,7,18,2,WWLWW,12,4.03,1589.7,1620.5,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,3,Liverpool,3,0,3,1694.7,6.1,1.682,1.266,0.416,7,12,5,WDWLW,10,0.74,1608.7,1647.7,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,4,Brighton and Hove Albion,4,0,4,1662.2,7.3,1.737,1.29,0.447,7,16,3,DWWWW,13,3.79,1605.3,1627.6,big_win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,5,Manchester United,5,0,5,1643.2,0.5,1.612,1.348,0.264,7,7,13,DLDDD,4,-2.95,1572.6,1642.1,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,6,Chelsea,6,0,6,1641.2,9.8,1.67,1.407,0.263,7,13,4,LDLWW,7,3.74,1610,1574,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,7,Aston Villa,7,0,7,1636.5,6.7,1.41,1.418,-0.008,7,8,12,DLWDW,8,-0.69,1601.7,1600.3,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,8,Brentford,8,0,8,1620.5,-6.2,1.61,1.407,0.204,7,10,6,DDWDL,6,0.13,1605.8,1580.8,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,9,Bournemouth,10,1,9,1617.7,5,1.608,1.376,0.233,7,6,15,DDLLW,5,-5.45,1634,1575.6,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,10,Newcastle United,9,-1,10,1599.2,-19,1.502,1.494,0.008,7,8,11,DLWLL,4,0.88,1575.3,1633.5,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,11,Leeds United,11,0,11,1598.1,-0.4,1.42,1.373,0.047,7,10,7,DWDLD,6,0.31,1635.7,1562.6,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,12,Everton,12,0,12,1584.6,-9.9,1.213,1.337,-0.124,7,10,8,DDWDL,6,0.58,1563.1,1638.3,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,13,Nottingham Forest,13,0,13,1576.4,-4,1.325,1.379,-0.054,7,5,18,DWLLL,4,-6.41,1617.2,1630.8,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,14,Crystal Palace,14,0,14,1572.9,-7.3,1.415,1.518,-0.103,7,7,14,WLDWL,7,0.38,1609.7,1554.8,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,15,Fulham,15,0,15,1572.2,2.9,1.321,1.404,-0.083,7,5,17,LDDLW,5,-5.04,1569.9,1628.3,win,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,16,Tottenham Hotspur,16,0,16,1540.9,0,1.254,1.463,-0.209,6,3,20,LDDLD,3,-4.77,1610.1,1560.5,idle,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,17,Sunderland,17,0,18,1511.4,-5,1.027,1.557,-0.529,7,4,19,DLLLL,1,-4.39,1646.1,1583.7,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,18,Coventry City,19,1,19,1501.8,12.3,1.186,1.806,-0.62,6,6,16,LLLWW,6,0.2,1639.5,1556.4,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,19,Ipswich Town,18,-1,20,1488.3,-1.3,1.187,1.887,-0.7,7,9,10,LWLWL,6,0.35,1623.6,1561.8,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Premier League,20,Hull City,20,0,23,1437.5,-2.9,0.912,1.917,-1.005,7,9,9,DDLDL,3,2.01,1597,1623.9,defeat,https://matchdaynightly.com/power-rankings
+2026-10-19,Championship,1,West Ham United,1,0,17,1530,12.6,1.442,1.617,-0.175,11,22,2,WDDWW,11,,1352.7,1345.1,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,2,Southampton,3,1,21,1451.5,2.6,1.093,1.954,-0.861,11,21,4,WLWWD,10,,1344.2,1365.5,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,3,Wolverhampton Wanderers,2,-1,22,1447.6,-7.3,1.068,1.822,-0.754,10,17,8,WWLLW,9,,1373.7,1327,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,4,Middlesbrough,4,0,24,1424.6,2.5,1.01,2.096,-1.086,11,22,3,DDWWD,9,,1357.7,1324.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,5,Burnley,5,0,25,1409.6,-9.6,0.994,2.069,-1.075,11,8,22,LDWDL,5,,1376.2,1321,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,6,Swansea City,7,1,26,1396.1,2.2,0.839,1.956,-1.117,11,23,1,WWWWL,12,,1373.2,1351.1,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,7,Millwall,6,-1,27,1391.4,-10.2,0.857,2.069,-1.212,11,15,12,DDWLD,6,,1370.4,1347.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,8,Sheffield United,8,0,28,1375.2,1.2,0.918,2.332,-1.414,11,15,11,LLWLW,6,,1347.4,1311.5,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,9,Birmingham City,11,2,29,1374.6,14.7,0.844,2.045,-1.201,11,20,5,WDWWW,13,,1368.3,1340.9,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,10,Wrexham,9,-1,30,1365.2,-1.2,0.908,2.502,-1.594,11,14,14,LWDLW,7,,1373,1374.4,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,11,West Bromwich Albion,12,1,31,1364.2,12,0.749,2.021,-1.271,11,20,6,DLLWW,7,,1361.2,1408.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,12,Norwich City,10,-2,32,1352.5,-13.4,0.929,2.46,-1.531,11,9,21,LLLLL,0,,1379.6,1311.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,13,Queens Park Rangers,14,1,33,1341,0.4,0.819,2.509,-1.691,11,17,9,DDDWL,6,,1353.6,1387.2,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,14,Portsmouth,18,4,34,1338.5,13.4,0.759,2.403,-1.644,10,14,13,DDLWW,8,,1341,1394.7,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,15,Blackburn Rovers,16,1,35,1337.2,3,0.717,2.209,-1.492,11,15,10,WDWWL,10,,1352.7,1405.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,16,Bristol City,13,-3,36,1337.2,-14.2,0.757,2.339,-1.582,11,14,16,LWDLL,4,,1348.9,1374.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,17,Stoke City,17,0,37,1328.7,1.8,0.758,2.394,-1.636,11,19,7,WWWLW,12,,1362.7,1331.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,18,Bolton Wanderers,20,2,38,1321,17.3,0.669,2.53,-1.86,11,14,15,WWLWD,10,,1370.7,1345.5,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,19,Derby County,15,-4,39,1320.3,-15.5,0.763,2.453,-1.69,11,6,23,LDDLL,2,,1368.7,1378.3,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,20,Charlton Athletic,19,-1,40,1307,-5.1,0.633,2.368,-1.735,11,14,17,DLDDL,3,,1348.7,1384.2,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,21,Cardiff City,23,2,41,1300.7,12.3,0.774,2.705,-1.931,11,11,19,LWLWD,7,,1341.1,1422.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,22,Watford,21,-1,42,1293.3,-1.2,0.675,2.752,-2.077,11,11,20,LLLLW,3,,1369.3,1377.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,23,Lincoln City,22,-1,43,1287.4,-7,0.675,2.583,-1.908,11,12,18,WLLLD,4,,1379.5,1356.7,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-19,Championship,24,Preston North End,24,0,44,1271.8,-13,0.69,2.942,-2.252,11,4,24,LDLLL,1,,1345.7,1409.9,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Premier League,1,Manchester City,1,0,1,1779,-7.3,1.958,1.14,0.818,8,21,1,WWWWL,12,6.08,1582.3,1637.3,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,2,Arsenal,2,0,2,1778.8,3.3,1.716,0.878,0.838,8,21,2,WLWWW,12,4.76,1585.5,1629.5,win,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,3,Liverpool,3,0,3,1701.2,6.5,1.661,1.239,0.422,8,15,4,DWLWW,10,2.46,1617.1,1612.9,win,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,4,Brighton and Hove Albion,4,0,4,1655.8,-6.4,1.708,1.28,0.428,8,16,3,WWWWL,12,2.34,1614.2,1615.5,defeat,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,5,Aston Villa,7,2,5,1643.9,7.4,1.408,1.405,0.003,8,11,9,LWDWW,10,1.63,1627.1,1557.9,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,6,Bournemouth,9,3,6,1631,13.3,1.637,1.342,0.295,8,9,13,DLLWW,7,-4.45,1632.4,1579.3,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,7,Manchester United,5,-2,7,1629.9,-13.3,1.572,1.371,0.201,8,7,16,LDDDL,3,-3.76,1581.9,1640.3,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,8,Chelsea,6,-2,8,1628.3,-12.9,1.606,1.4,0.206,8,13,5,DLWWL,7,2.69,1605.4,1575.6,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,9,Brentford,8,-1,9,1618.6,-1.9,1.579,1.404,0.175,8,11,6,DWDLD,6,-0.36,1589.2,1644.4,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,10,Newcastle United,10,0,10,1609.3,10.1,1.497,1.472,0.025,8,11,8,LWLLW,6,2.95,1578.2,1644.8,win,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,11,Leeds United,11,0,11,1597.8,-0.3,1.384,1.348,0.036,8,11,7,WDLDD,6,0.05,1617.9,1617.6,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,12,Everton,12,0,12,1581.3,-3.3,1.197,1.334,-0.137,8,10,11,DWDLL,5,0.05,1589.9,1612.5,defeat,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,13,Fulham,15,2,13,1578.1,5.9,1.29,1.366,-0.076,8,8,15,DDLWW,8,-3.36,1556.4,1644.7,win,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,14,Nottingham Forest,13,-1,14,1576.1,-0.3,1.326,1.359,-0.033,8,6,18,WLLLD,4,-7.94,1602.9,1619.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,15,Crystal Palace,14,-1,15,1562.8,-10.1,1.389,1.508,-0.119,8,7,17,LDWLL,4,-1.44,1608.3,1563.7,defeat,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,16,Tottenham Hotspur,16,0,16,1560.1,19.2,1.258,1.412,-0.154,8,9,14,DLDWW,8,-1.72,1597.1,1547.8,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,17,Sunderland,17,0,18,1511.6,0.2,1.009,1.518,-0.509,8,5,20,LLLLD,1,-4.77,1641,1604.6,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,18,Coventry City,18,0,19,1489.6,-12.2,1.157,1.775,-0.618,8,6,19,LWWLL,6,-2.29,1622.1,1548.4,defeat,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,19,Ipswich Town,19,0,20,1488.7,0.4,1.163,1.877,-0.714,8,10,12,WLWLD,7,1.02,1615,1552.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Premier League,20,Hull City,20,0,23,1439.4,1.9,0.912,1.883,-0.971,8,10,10,DLDLD,3,1.73,1597.4,1612.4,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-10-26,Championship,1,West Ham United,1,0,17,1521.6,-8.4,1.448,1.693,-0.245,12,22,4,DDWWL,8,,1359.2,1327,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,2,Southampton,2,0,21,1459.9,8.4,1.142,1.959,-0.817,12,24,2,LWWDW,10,,1358.2,1336.8,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,3,Wolverhampton Wanderers,3,0,22,1447.4,-0.2,1.015,1.786,-0.771,12,21,5,LLWDW,7,,1362.7,1324.4,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,4,Middlesbrough,4,0,24,1434.7,10.1,1.073,2.078,-1.005,12,25,1,DWWDW,11,,1356,1333.6,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,5,Burnley,5,0,25,1397.6,-12,0.975,2.179,-1.204,12,8,22,DWDLL,5,,1368.7,1344,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,6,Millwall,7,1,26,1385.7,-5.7,0.846,2.088,-1.241,12,15,13,DWLDL,5,,1369.8,1346.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,7,Swansea City,6,-1,27,1384.6,-11.5,0.825,2.132,-1.307,12,23,3,WWWLL,9,,1371.2,1371.8,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,8,Sheffield United,8,0,28,1373.1,-2.1,0.899,2.311,-1.412,12,16,12,LWLWD,7,,1347,1335.5,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,9,Birmingham City,9,0,29,1368.5,-6.1,0.811,2.014,-1.203,12,20,7,DWWWL,10,,1365.9,1359.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,10,West Bromwich Albion,11,1,30,1363.8,-0.4,0.745,2.023,-1.278,12,21,6,LLWWD,7,,1354,1412.5,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,11,Norwich City,12,1,31,1362.1,9.6,0.958,2.448,-1.49,12,12,20,LLLLW,3,,1370.9,1322.1,win,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,12,Wrexham,10,-2,32,1357.2,-8,0.882,2.525,-1.643,12,14,17,WDLWL,7,,1368.2,1379.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,13,Queens Park Rangers,13,0,33,1352.5,11.5,0.88,2.436,-1.556,12,20,8,DDWLW,8,,1356.2,1381.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,14,Portsmouth,14,0,34,1347,8.5,0.773,2.342,-1.569,12,18,11,LWWDW,10,,1357.9,1388.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,15,Blackburn Rovers,15,0,35,1345.1,7.9,0.726,2.153,-1.427,12,18,10,DWWLW,10,,1356.9,1384.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,16,Bristol City,16,0,36,1338.2,1,0.737,2.268,-1.531,12,15,14,WDLLD,5,,1347.4,1382.4,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,17,Stoke City,17,0,37,1327.6,-1.1,0.737,2.338,-1.601,12,20,9,WWLWD,10,,1360.7,1343.7,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,18,Derby County,19,1,38,1322.3,2,0.758,2.408,-1.65,12,7,23,DDLLD,3,,1366.5,1393.2,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,19,Bolton Wanderers,18,-1,39,1310.8,-10.2,0.67,2.713,-2.043,12,14,18,WLWDL,7,,1379,1333.7,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,20,Cardiff City,21,1,40,1306.8,6.1,0.764,2.602,-1.839,12,14,16,WLWDW,10,,1343.9,1400.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,21,Lincoln City,23,2,41,1304.1,16.7,0.728,2.522,-1.794,12,15,15,LLLDW,4,,1380.9,1333.2,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,22,Charlton Athletic,20,-2,42,1297.4,-9.6,0.625,2.423,-1.798,12,14,19,LDDLL,2,,1350.2,1374,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,23,Watford,22,-1,43,1290.6,-2.7,0.66,2.667,-2.007,12,11,21,LLLWL,3,,1372.9,1363.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-10-26,Championship,24,Preston North End,24,0,44,1272.2,0.4,0.689,2.917,-2.228,12,5,24,DLLLD,2,,1346.8,1397.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Premier League,1,Arsenal,2,1,1,1784.7,5.9,1.711,0.873,0.838,9,24,1,LWWWW,12,6.46,1597.9,1602.1,win,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,2,Manchester City,1,-1,2,1770,-9,1.909,1.128,0.782,9,21,2,WWWLL,9,4.26,1589.7,1630.2,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,3,Liverpool,3,0,3,1695.3,-5.9,1.654,1.237,0.417,9,15,5,WLWWL,9,1.06,1636.7,1579.8,defeat,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,4,Brighton and Hove Albion,4,0,4,1664.8,9,1.693,1.251,0.442,9,19,3,WWWLW,12,4.4,1630.6,1576.1,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,5,Aston Villa,5,0,5,1641.7,-2.2,1.415,1.429,-0.014,9,12,9,WDWWD,11,1.46,1623.4,1550.5,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,6,Bournemouth,6,0,6,1637.4,6.4,1.631,1.321,0.31,9,12,7,LLWWW,9,-3.25,1626,1548.6,win,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,7,Chelsea,8,1,7,1635.5,7.2,1.627,1.375,0.252,9,16,4,LWWLW,9,3.36,1611.4,1583.2,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,8,Brentford,9,1,8,1624.8,6.2,1.555,1.38,0.175,9,14,6,WDLDW,8,1.69,1586.8,1684.7,win,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,9,Manchester United,7,-2,9,1622.6,-7.3,1.547,1.392,0.155,9,7,17,DDDLL,3,-4.28,1587.9,1613.7,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,10,Newcastle United,10,0,10,1609.3,0,1.497,1.472,0.025,8,11,12,LWLLW,6,2.95,1578.1,1646.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,11,Leeds United,11,0,11,1591.4,-6.4,1.364,1.345,0.019,9,11,11,DLDDL,3,-0.86,1619.2,1591.9,defeat,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,12,Everton,12,0,12,1581.3,0,1.197,1.334,-0.137,8,10,14,DWDLL,5,0.05,1591.4,1613.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,13,Fulham,13,0,13,1580.3,2.2,1.314,1.376,-0.061,9,9,15,DLWWD,8,-3.99,1564.4,1633.1,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,14,Nottingham Forest,14,0,14,1570,-6.1,1.303,1.338,-0.035,9,6,19,LLLDL,1,-9.6,1605.2,1629.3,defeat,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,15,Tottenham Hotspur,16,1,15,1567.4,7.3,1.301,1.387,-0.086,9,12,8,LDWWW,10,-1.62,1593.1,1589.9,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,16,Crystal Palace,15,-1,16,1555.5,-7.3,1.366,1.562,-0.195,9,7,18,DWLLL,4,-1.5,1602.6,1581.8,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,17,Sunderland,17,0,18,1503.9,-7.7,1.016,1.526,-0.51,9,5,20,LLLDL,1,-6.93,1626.6,1629.8,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,18,Coventry City,18,0,19,1497.4,7.8,1.159,1.782,-0.623,9,9,16,WWLLW,9,0.09,1609.9,1568,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,19,Ipswich Town,19,0,20,1489,0.3,1.16,1.869,-0.709,9,11,13,LWLDD,5,0.46,1590.9,1587.1,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-02,Premier League,20,Hull City,20,0,24,1439,-0.4,0.908,1.878,-0.97,9,11,10,LDLDD,3,1.61,1586.9,1642.5,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-02,Championship,1,West Ham United,1,0,17,1507.4,-14.2,1.41,1.767,-0.357,13,22,8,DWWLL,7,,1359,1317.6,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,2,Southampton,2,0,21,1465.4,5.5,1.181,1.948,-0.767,13,27,2,WWDWW,13,,1357.4,1355.4,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,3,Wolverhampton Wanderers,3,0,22,1452.2,4.8,1.036,1.758,-0.723,13,24,4,LWDWW,10,,1358.1,1319.6,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,4,Middlesbrough,4,0,23,1439.6,4.9,1.088,2.031,-0.944,13,28,1,WWDWW,13,,1351.5,1368.5,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,5,Burnley,5,0,25,1395.5,-2.1,0.933,2.114,-1.181,13,9,22,WDLLD,5,,1366.9,1351.3,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,6,Swansea City,7,1,26,1392.5,7.9,0.868,2.085,-1.218,13,26,3,WWLLW,9,,1366.9,1369.3,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,7,Millwall,6,-1,27,1392.4,6.7,0.885,2.08,-1.195,13,18,12,WLDLW,7,,1364.1,1366.3,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,8,West Bromwich Albion,10,2,28,1378,14.2,0.78,1.975,-1.195,13,24,5,LWWDW,10,,1364.4,1379.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,9,Birmingham City,9,0,29,1377.7,9.2,0.837,2.004,-1.167,13,23,6,WWWLW,12,,1361.5,1363.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,10,Sheffield United,8,-2,30,1377.6,4.5,0.879,2.237,-1.357,13,19,10,WLWDW,10,,1347.6,1331.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,11,Norwich City,11,0,31,1365.8,3.7,0.975,2.488,-1.514,13,15,15,LLLWW,6,,1368.1,1315.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,12,Wrexham,12,0,32,1352.7,-4.5,0.855,2.475,-1.62,13,14,18,DLWLL,4,,1368.8,1375.5,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,13,Portsmouth,14,1,33,1349,2,0.75,2.242,-1.492,13,19,11,WWDWD,11,,1360,1378,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,14,Queens Park Rangers,13,-1,34,1346.9,-5.6,0.873,2.513,-1.64,13,20,9,DWLWL,7,,1363.7,1364.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,15,Bristol City,16,1,35,1345,6.8,0.757,2.289,-1.532,13,18,14,DLLDW,5,,1343.9,1397.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,16,Blackburn Rovers,15,-1,36,1337.3,-7.8,0.716,2.281,-1.565,13,18,13,WWLWL,9,,1360.5,1363.2,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,17,Stoke City,17,0,37,1333.5,5.9,0.737,2.276,-1.539,13,23,7,WLWDW,10,,1354.3,1392.8,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,18,Derby County,18,0,38,1315.7,-6.6,0.756,2.521,-1.765,13,7,23,DLLDL,2,,1369.1,1374.9,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,19,Bolton Wanderers,19,0,39,1304.1,-6.7,0.679,2.798,-2.119,13,14,19,LWDLL,4,,1375.8,1342.6,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,20,Cardiff City,20,0,40,1302,-4.8,0.755,2.668,-1.913,13,14,17,LWDWL,7,,1351.2,1385.5,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,21,Charlton Athletic,22,1,41,1292.5,-4.9,0.611,2.456,-1.845,13,14,20,DDLLL,2,,1356.3,1352.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,22,Lincoln City,21,-1,42,1291.9,-12.2,0.72,2.621,-1.901,13,15,16,LLDWL,4,,1380.8,1346.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,23,Watford,23,0,43,1287,-3.6,0.67,2.709,-2.039,13,11,21,LLWLL,3,,1373,1352.4,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-02,Championship,24,Preston North End,24,0,44,1266.3,-5.9,0.672,2.925,-2.253,13,5,24,LLLDL,1,,1345.5,1403.6,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Premier League,1,Arsenal,1,0,1,1785.7,1,1.666,0.869,0.797,10,27,1,WWWWW,15,7.37,1585.8,1636.8,win,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,2,Manchester City,2,0,2,1757.7,-12.3,1.938,1.165,0.773,10,21,3,WWLLL,6,2.41,1589.8,1641.6,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,3,Liverpool,3,0,3,1702.5,7.2,1.71,1.265,0.444,10,18,4,LWWLW,9,2.62,1627.2,1590.2,win,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,4,Brighton and Hove Albion,4,0,4,1671.1,6.3,1.732,1.252,0.48,10,22,2,WWLWW,12,5.04,1628.3,1571.8,win,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,5,Aston Villa,5,0,5,1642.5,0.8,1.495,1.507,-0.012,10,13,10,DWWDD,9,1.35,1622,1526,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,6,Bournemouth,6,0,6,1642.1,4.7,1.666,1.343,0.323,10,15,7,LWWWW,12,-2.23,1611.7,1611.3,win,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,7,Chelsea,7,0,7,1628.5,-7,1.62,1.423,0.197,10,16,5,WWLWL,9,2.95,1602.5,1637.3,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,8,Manchester United,9,1,8,1621.7,-0.9,1.649,1.487,0.162,10,8,18,DDLLD,3,-5.01,1592.5,1592.8,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,9,Brentford,8,-1,9,1618.6,-6.2,1.554,1.41,0.144,10,14,8,DLDWL,5,1.24,1597.7,1667.7,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,10,Newcastle United,10,0,10,1602.5,-6.8,1.477,1.48,-0.004,10,12,12,LLWLD,4,1.46,1579.8,1614.7,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,11,Leeds United,11,0,11,1595.8,4.4,1.384,1.344,0.04,10,14,9,LDDLW,5,-0.06,1614.6,1613.1,win,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,12,Everton,12,0,12,1594.1,12.8,1.231,1.327,-0.096,10,16,6,DLLWW,7,2.52,1580.6,1642.8,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,13,Nottingham Forest,14,1,13,1582.2,12.2,1.345,1.357,-0.012,10,9,16,LLDLW,4,-7.52,1619.1,1578.1,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,14,Fulham,13,-1,14,1579.4,-0.9,1.295,1.368,-0.074,10,10,15,LWWDD,8,-3.98,1567.2,1635.1,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,15,Tottenham Hotspur,15,0,15,1563,-4.4,1.288,1.395,-0.107,10,12,11,DWWWL,10,-2.21,1592.7,1559.7,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,16,Crystal Palace,16,0,16,1548.3,-7.2,1.397,1.612,-0.216,10,7,20,WLLLL,3,-2.88,1613.3,1564.6,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,17,Sunderland,17,0,17,1510.9,7,1.051,1.518,-0.467,10,8,19,LLDLW,4,-6.36,1625.5,1618.5,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,18,Coventry City,18,0,19,1492.3,-5.1,1.177,1.816,-0.639,10,9,17,WLLWL,6,-1.13,1608.5,1578.5,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,19,Ipswich Town,19,0,20,1484.3,-4.7,1.181,1.911,-0.73,10,11,14,WLDDL,5,-0.36,1597.7,1579.2,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Premier League,20,Hull City,20,0,23,1438,-1,0.912,1.846,-0.934,10,11,13,DLDDL,3,0.99,1605,1601.3,defeat,https://matchdaynightly.com/power-rankings
+2026-11-09,Championship,1,West Ham United,1,0,18,1497.4,-10,1.399,1.881,-0.482,15,23,9,WLLDL,4,,1352.4,1354.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,2,Wolverhampton Wanderers,3,1,21,1457.1,4.9,1.037,1.757,-0.72,15,28,5,DWWWD,11,,1358.1,1338.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,3,Southampton,2,-1,22,1456.9,-8.5,1.13,1.963,-0.832,15,28,4,DWWDL,8,,1353.7,1392.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,4,Middlesbrough,4,0,24,1429,-10.6,1.029,2.045,-1.016,15,29,2,DWWLD,8,,1351.3,1394.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,5,Birmingham City,9,4,25,1391.3,13.6,0.883,1.974,-1.092,15,29,1,WLWWW,12,,1364.2,1325.3,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,6,Norwich City,11,5,26,1390.8,25,1.109,2.374,-1.265,15,21,12,LWWWW,12,,1360.6,1326.1,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,7,Burnley,5,-2,27,1389.5,-6,0.988,2.301,-1.314,15,10,22,LLDDL,2,,1361.2,1366,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,8,West Bromwich Albion,8,0,28,1386.8,8.8,0.811,1.931,-1.12,15,28,6,WDWDW,11,,1373.5,1334,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,9,Swansea City,6,-3,29,1379.4,-13.1,0.863,2.187,-1.324,15,26,7,LLWLL,3,,1367.4,1351.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,10,Sheffield United,10,0,30,1376.5,-1.1,0.913,2.363,-1.45,15,22,10,WDWWL,10,,1340.7,1394.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,11,Millwall,7,-4,31,1375,-17.4,0.859,2.255,-1.396,15,18,16,DLWLL,4,,1364.9,1351.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,12,Wrexham,12,0,32,1362.6,9.9,0.875,2.393,-1.519,15,18,15,WLLWD,7,,1377.4,1328,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,13,Queens Park Rangers,14,1,33,1350.4,3.5,0.88,2.512,-1.632,15,24,8,LWLDW,7,,1359,1389.5,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,14,Portsmouth,13,-1,34,1349.8,0.8,0.783,2.307,-1.524,15,22,11,DWDWL,8,,1358.8,1363.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,15,Stoke City,17,2,35,1348.2,14.7,0.773,2.271,-1.498,15,29,3,WDWWW,13,,1352.2,1379,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,16,Blackburn Rovers,16,0,36,1337.8,0.5,0.728,2.277,-1.549,15,21,13,LWLLW,6,,1366.6,1333.8,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,17,Bristol City,15,-2,37,1326.5,-18.5,0.744,2.508,-1.764,15,18,17,LDWLL,4,,1354.1,1373.8,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,18,Derby County,18,0,38,1311.2,-4.5,0.764,2.668,-1.904,15,10,23,LDLLW,4,,1366.9,1392.5,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,19,Cardiff City,20,1,39,1310.6,8.6,0.853,2.857,-2.003,15,18,14,DWLDW,8,,1366,1341.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,20,Bolton Wanderers,19,-1,40,1303.7,-0.4,0.684,2.839,-2.154,15,17,18,DLLWL,4,,1364.8,1369,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,21,Watford,23,2,41,1293,6,0.659,2.581,-1.922,15,15,20,WLLWD,7,,1371.8,1358.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,22,Charlton Athletic,21,-1,42,1292,-0.5,0.618,2.479,-1.861,15,17,19,LLLLW,3,,1355.5,1365.9,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,23,Lincoln City,22,-1,43,1280.7,-11.2,0.707,2.655,-1.948,15,15,21,DWLLL,4,,1368.4,1354.1,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-09,Championship,24,Preston North End,24,0,44,1269.2,2.9,0.693,2.914,-2.22,15,8,24,LDLLW,4,,1355.9,1387.6,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Premier League,1,Arsenal,1,0,1,1785.7,0,1.666,0.869,0.797,10,27,1,WWWWW,15,7.37,1585.8,1636.8,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,2,Manchester City,2,0,2,1757.7,0,1.938,1.165,0.773,10,21,3,WWLLL,6,2.41,1589.8,1641.6,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,3,Liverpool,3,0,3,1702.5,0,1.71,1.265,0.444,10,18,4,LWWLW,9,2.62,1627.2,1590.2,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,4,Brighton and Hove Albion,4,0,4,1671.1,0,1.732,1.252,0.48,10,22,2,WWLWW,12,5.04,1628.3,1571.8,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,5,Aston Villa,5,0,5,1642.5,0,1.495,1.507,-0.012,10,13,10,DWWDD,9,1.35,1622,1526,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,6,Bournemouth,6,0,6,1642.1,0,1.666,1.343,0.323,10,15,7,LWWWW,12,-2.23,1611.7,1611.3,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,7,Chelsea,7,0,7,1628.5,0,1.62,1.423,0.197,10,16,5,WWLWL,9,2.95,1602.5,1637.3,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,8,Manchester United,8,0,8,1621.7,0,1.649,1.487,0.162,10,8,18,DDLLD,3,-5.01,1592.5,1592.8,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,9,Brentford,9,0,9,1618.6,0,1.554,1.41,0.144,10,14,8,DLDWL,5,1.24,1597.7,1667.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,10,Newcastle United,10,0,10,1602.5,0,1.477,1.48,-0.004,10,12,12,LLWLD,4,1.46,1579.8,1614.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,11,Leeds United,11,0,11,1595.8,0,1.384,1.344,0.04,10,14,9,LDDLW,5,-0.06,1614.6,1613.1,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,12,Everton,12,0,12,1594.1,0,1.231,1.327,-0.096,10,16,6,DLLWW,7,2.52,1580.6,1642.8,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,13,Nottingham Forest,13,0,13,1582.2,0,1.345,1.357,-0.012,10,9,16,LLDLW,4,-7.52,1619.1,1578.1,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,14,Fulham,14,0,14,1579.4,0,1.295,1.368,-0.074,10,10,15,LWWDD,8,-3.98,1567.2,1635.1,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,15,Tottenham Hotspur,15,0,15,1563,0,1.288,1.395,-0.107,10,12,11,DWWWL,10,-2.21,1592.7,1559.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,16,Crystal Palace,16,0,16,1548.3,0,1.397,1.612,-0.216,10,7,20,WLLLL,3,-2.88,1613.3,1564.6,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,17,Sunderland,17,0,17,1510.9,0,1.051,1.518,-0.467,10,8,19,LLDLW,4,-6.36,1625.5,1618.5,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,18,Coventry City,18,0,19,1492.3,0,1.177,1.816,-0.639,10,9,17,WLLWL,6,-1.13,1608.5,1578.5,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,19,Ipswich Town,19,0,20,1484.3,0,1.181,1.911,-0.73,10,11,14,WLDDL,5,-0.36,1597.7,1579.2,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Premier League,20,Hull City,20,0,23,1438,0,0.912,1.846,-0.934,10,11,13,DLDDL,3,0.99,1605,1601.3,idle,https://matchdaynightly.com/power-rankings
+2026-11-16,Championship,1,West Ham United,1,0,18,1497.4,0,1.399,1.881,-0.482,15,23,9,WLLDL,4,,1352.4,1354.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,2,Wolverhampton Wanderers,2,0,21,1457.1,0,1.037,1.757,-0.72,15,28,5,DWWWD,11,,1358.1,1338.2,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,3,Southampton,3,0,22,1456.9,0,1.13,1.963,-0.832,15,28,4,DWWDL,8,,1353.7,1392.7,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,4,Middlesbrough,4,0,24,1429,0,1.029,2.045,-1.016,15,29,2,DWWLD,8,,1351.3,1394.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,5,Birmingham City,5,0,25,1391.3,0,0.883,1.974,-1.092,15,29,1,WLWWW,12,,1364.2,1325.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,6,Norwich City,6,0,26,1390.8,0,1.109,2.374,-1.265,15,21,12,LWWWW,12,,1360.6,1326.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,7,Burnley,7,0,27,1389.5,0,0.988,2.301,-1.314,15,10,22,LLDDL,2,,1361.2,1366,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,8,West Bromwich Albion,8,0,28,1386.8,0,0.811,1.931,-1.12,15,28,6,WDWDW,11,,1373.5,1334,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,9,Swansea City,9,0,29,1379.4,0,0.863,2.187,-1.324,15,26,7,LLWLL,3,,1367.4,1351.3,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,10,Sheffield United,10,0,30,1376.5,0,0.913,2.363,-1.45,15,22,10,WDWWL,10,,1340.7,1394.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,11,Millwall,11,0,31,1375,0,0.859,2.255,-1.396,15,18,16,DLWLL,4,,1364.9,1351.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,12,Wrexham,12,0,32,1362.6,0,0.875,2.393,-1.519,15,18,15,WLLWD,7,,1377.4,1328,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,13,Queens Park Rangers,13,0,33,1350.4,0,0.88,2.512,-1.632,15,24,8,LWLDW,7,,1359,1389.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,14,Portsmouth,14,0,34,1349.8,0,0.783,2.307,-1.524,15,22,11,DWDWL,8,,1358.8,1363.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,15,Stoke City,15,0,35,1348.2,0,0.773,2.271,-1.498,15,29,3,WDWWW,13,,1352.2,1379,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,16,Blackburn Rovers,16,0,36,1337.8,0,0.728,2.277,-1.549,15,21,13,LWLLW,6,,1366.6,1333.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,17,Bristol City,17,0,37,1326.5,0,0.744,2.508,-1.764,15,18,17,LDWLL,4,,1354.1,1373.8,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,18,Derby County,18,0,38,1311.2,0,0.764,2.668,-1.904,15,10,23,LDLLW,4,,1366.9,1392.5,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,19,Cardiff City,19,0,39,1310.6,0,0.853,2.857,-2.003,15,18,14,DWLDW,8,,1366,1341.4,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,20,Bolton Wanderers,20,0,40,1303.7,0,0.684,2.839,-2.154,15,17,18,DLLWL,4,,1364.8,1369,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,21,Watford,21,0,41,1293,0,0.659,2.581,-1.922,15,15,20,WLLWD,7,,1371.8,1358.4,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,22,Charlton Athletic,22,0,42,1292,0,0.618,2.479,-1.861,15,17,19,LLLLW,3,,1355.5,1365.9,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,23,Lincoln City,23,0,43,1280.7,0,0.707,2.655,-1.948,15,15,21,DWLLL,4,,1368.4,1354.1,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-16,Championship,24,Preston North End,24,0,44,1269.2,0,0.693,2.914,-2.22,15,8,24,LDLLW,4,,1355.9,1387.6,idle,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Premier League,1,Arsenal,1,0,1,1783.8,-1.9,1.68,0.889,0.792,11,28,1,WWWWD,13,7.13,1588.1,1640.8,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,2,Manchester City,2,0,2,1754.1,-3.6,1.924,1.167,0.757,11,22,3,WLLLD,4,1.27,1587.5,1615.5,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,3,Liverpool,3,0,3,1709.2,6.7,1.792,1.245,0.547,11,21,4,WWLWW,12,2.77,1623.9,1580.2,big_win,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,4,Brighton and Hove Albion,4,0,4,1658.1,-13,1.709,1.278,0.431,11,22,2,WLWWL,9,3.4,1612.3,1580.4,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,5,Bournemouth,6,1,5,1647.9,5.8,1.692,1.344,0.347,11,18,5,WWWWW,15,-1.11,1608.1,1594.8,win,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,6,Aston Villa,5,-1,6,1639.4,-3.1,1.451,1.472,-0.02,11,14,12,WWDDD,9,0.32,1611.5,1545.7,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,7,Brentford,9,2,7,1618.6,0,1.554,1.41,0.144,10,14,10,DLDWL,5,1.24,1598.9,1666,idle,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,8,Manchester United,8,0,8,1615.1,-6.6,1.615,1.551,0.064,11,8,19,DLLDL,2,-5.11,1604.6,1609.5,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,9,Chelsea,7,-2,9,1615,-13.5,1.586,1.477,0.108,11,16,8,WLWLL,6,2.65,1603.9,1644.3,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,10,Leeds United,11,1,10,1609.3,13.5,1.445,1.323,0.122,11,17,6,DDLWW,8,0.36,1613.1,1604.7,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,11,Newcastle United,10,-1,11,1604.4,1.9,1.512,1.494,0.018,11,13,13,LWLDD,5,0.93,1602.4,1577,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,12,Everton,12,0,12,1594.1,0,1.231,1.327,-0.096,10,16,7,DLLWW,7,2.52,1580.5,1641.7,idle,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,13,Fulham,14,1,13,1583.1,3.7,1.309,1.371,-0.062,11,11,15,WWDDD,9,-3.62,1583.8,1607.6,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,14,Nottingham Forest,13,-1,14,1576.4,-5.8,1.348,1.38,-0.032,11,9,17,LDLWL,4,-8.47,1622.7,1566.4,defeat,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,15,Tottenham Hotspur,15,0,15,1568.3,5.3,1.306,1.38,-0.074,11,15,9,WWWLW,12,-1.84,1581.1,1608.2,win,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,16,Crystal Palace,16,0,16,1542.5,-5.8,1.402,1.642,-0.24,11,7,20,LLLLL,0,-4.08,1603.1,1566.9,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,17,Sunderland,17,0,17,1514.1,3.2,1.031,1.48,-0.449,11,9,18,LDLWD,5,-5.98,1626,1600.2,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,18,Coventry City,18,0,18,1498,5.7,1.206,1.835,-0.629,11,12,14,LLWLW,6,0.28,1602.7,1598.1,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,19,Ipswich Town,19,0,20,1479,-5.3,1.162,1.927,-0.765,11,11,16,LDDLL,2,-0.61,1596,1601.8,defeat,https://matchdaynightly.com/power-rankings
+2026-11-23,Premier League,20,Hull City,20,0,23,1450.9,12.9,0.938,1.835,-0.897,11,14,11,LDDLW,5,2.82,1608.1,1617.8,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-23,Championship,1,West Ham United,1,0,19,1493.2,-4.2,1.344,1.895,-0.551,16,24,10,LLDLD,2,,1346.8,1368.5,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,2,Southampton,3,1,21,1461,4.1,1.123,1.927,-0.804,16,31,3,WWDLW,10,,1350.2,1394.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,3,Wolverhampton Wanderers,2,-1,22,1459.6,2.5,1.039,1.773,-0.733,16,31,4,WWWDW,13,,1354,1353.4,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,4,Middlesbrough,4,0,24,1433.9,4.9,1.029,2.006,-0.977,16,32,1,WWLDW,10,,1349,1382.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,5,Norwich City,6,1,25,1394.4,3.6,1.104,2.373,-1.269,16,24,11,WWWWW,15,,1356.5,1322.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,6,West Bromwich Albion,8,2,26,1387.9,1.1,0.827,1.96,-1.134,16,29,6,DWDWD,9,,1374,1327.2,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,7,Burnley,7,0,27,1387.5,-2,0.992,2.344,-1.352,16,11,22,LDDLD,3,,1359.3,1374.1,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,8,Birmingham City,5,-3,28,1385.7,-5.6,0.866,1.98,-1.114,16,29,5,LWWWL,9,,1364.3,1323.4,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,9,Sheffield United,10,1,29,1383,6.5,0.953,2.315,-1.362,16,25,9,DWWLW,10,,1337,1413.4,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,10,Swansea City,9,-1,30,1378.3,-1.1,0.882,2.244,-1.362,16,27,8,LWLLD,4,,1368.6,1331.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,11,Wrexham,12,1,31,1368.4,5.8,0.869,2.338,-1.469,16,21,14,LLWDW,7,,1370.3,1331.8,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,12,Millwall,11,-1,32,1367.4,-7.6,0.832,2.249,-1.417,16,18,16,LWLLL,3,,1364.4,1374.1,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,13,Queens Park Rangers,13,0,33,1358,7.6,0.877,2.434,-1.556,16,27,7,WLDWW,10,,1358.7,1375.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,14,Stoke City,15,1,34,1353.8,5.6,0.773,2.221,-1.449,16,32,2,DWWWW,13,,1354.6,1376,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,15,Portsmouth,14,-1,35,1350.2,0.4,0.78,2.306,-1.526,16,23,12,WDWLD,8,,1355.3,1381.7,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,16,Blackburn Rovers,16,0,36,1339.8,2,0.746,2.302,-1.556,16,22,13,WLLWD,7,,1368.5,1316.2,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,17,Bristol City,17,0,37,1321.6,-4.9,0.731,2.511,-1.78,16,18,18,DWLLL,4,,1358.9,1387,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,18,Derby County,18,0,38,1307.2,-4,0.752,2.659,-1.907,16,10,23,DLLWL,4,,1373,1368.3,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,19,Cardiff City,19,0,39,1307,-3.6,0.85,2.833,-1.983,16,18,15,WLDWL,7,,1368.4,1354.8,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,20,Bolton Wanderers,20,0,40,1303.3,-0.4,0.684,2.825,-2.142,16,18,17,LLWLD,4,,1364.2,1372,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,21,Charlton Athletic,22,1,41,1289.5,-2.5,0.62,2.47,-1.85,16,17,19,LLLWL,3,,1362.5,1349.2,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,22,Watford,21,-1,42,1286.4,-6.6,0.648,2.702,-2.054,16,15,21,LLWDL,4,,1372.9,1351.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,23,Lincoln City,23,0,43,1273.6,-7.1,0.683,2.619,-1.936,16,15,20,WLLLL,3,,1368.2,1360.9,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-23,Championship,24,Preston North End,24,0,44,1273.4,4.2,0.694,2.781,-2.087,16,9,24,DLLWD,5,,1364.5,1374.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Premier League,1,Arsenal,1,0,1,1782.1,-1.7,1.677,0.885,0.792,12,29,1,WWWDD,11,6.16,1601.2,1601.5,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,2,Manchester City,2,0,2,1755.7,1.6,1.906,1.158,0.748,12,23,2,LLLDD,2,1.46,1600.4,1587.3,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,3,Liverpool,3,0,3,1708.2,-1,1.758,1.218,0.54,12,22,4,WLWWD,10,1.76,1621.4,1553.3,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,4,Bournemouth,5,1,4,1654,6.1,1.685,1.326,0.358,12,21,5,WWWWW,15,0.35,1606.1,1592.4,win,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,5,Brighton and Hove Albion,4,-1,5,1650.1,-8,1.655,1.256,0.399,12,22,3,LWWLL,6,1.53,1612.6,1576,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,6,Brentford,7,1,6,1640,21.4,1.649,1.373,0.276,12,20,6,DWLWW,10,3.08,1598.9,1641.5,big_win,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,7,Aston Villa,6,-1,7,1637.9,-1.5,1.448,1.456,-0.008,12,15,13,WDDDD,7,-0.93,1602,1567.5,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,8,Leeds United,10,2,8,1614.8,5.5,1.468,1.305,0.163,12,20,7,DLWWW,10,0.75,1603.4,1631.9,big_win,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,9,Newcastle United,11,2,9,1612.4,8,1.489,1.45,0.039,12,16,12,WLDDW,8,3.04,1606.2,1596.6,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,10,Chelsea,9,-1,10,1609.5,-5.5,1.595,1.496,0.099,12,16,11,LWLLL,3,1.4,1602.5,1625.7,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,11,Manchester United,8,-3,11,1602,-13.1,1.598,1.591,0.007,12,8,19,LLDLL,1,-6.5,1608.5,1600.6,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,12,Everton,12,0,12,1586.7,-7.4,1.192,1.354,-0.162,12,17,10,LWWLD,7,2.61,1596,1590.3,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,13,Nottingham Forest,14,1,13,1581.8,5.4,1.361,1.384,-0.023,12,12,14,DLWLW,7,-6.96,1623.9,1560.6,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,14,Tottenham Hotspur,15,1,14,1577.8,9.5,1.3,1.343,-0.043,12,18,8,WWLWW,12,-0.71,1574.7,1636.2,win,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,15,Fulham,13,-2,15,1577,-6.1,1.287,1.36,-0.074,12,11,17,WDDDL,6,-4.86,1587.6,1613.9,defeat,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,16,Crystal Palace,16,0,16,1533.9,-8.6,1.37,1.654,-0.284,12,7,20,LLLLL,0,-5.34,1591.4,1627.2,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,17,Sunderland,17,0,17,1504.7,-9.4,1.004,1.474,-0.47,12,9,18,DLWDL,5,-6.83,1622.7,1604.6,defeat,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,18,Coventry City,18,0,18,1492.6,-5.4,1.188,1.862,-0.673,12,12,16,LWLWL,6,0.01,1603,1596.8,heavy_defeat,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,19,Ipswich Town,19,0,20,1480.5,1.5,1.148,1.919,-0.771,12,12,15,DDLLD,3,-0.17,1598.3,1602,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-11-30,Premier League,20,Hull City,20,0,23,1459.6,8.7,0.945,1.793,-0.848,12,17,9,DDLWW,8,4.35,1600.4,1655.5,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-11-30,Championship,1,West Ham United,1,0,19,1488.9,-4.3,1.252,1.841,-0.589,18,27,10,DLDLW,5,,1348.1,1381.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,2,Southampton,2,0,21,1467.5,6.5,1.116,1.866,-0.75,18,35,1,DLWDW,8,,1356.6,1355.2,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,3,Wolverhampton Wanderers,3,0,22,1462,2.4,1.019,1.713,-0.694,18,35,3,WDWWD,11,,1347,1390.9,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,4,Middlesbrough,4,0,24,1431.2,-2.7,1.011,2.02,-1.009,18,35,2,LDWWL,7,,1356.5,1363,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,5,West Bromwich Albion,6,1,25,1400.2,12.3,0.834,1.908,-1.074,18,35,4,DWDWW,11,,1367.7,1329,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,6,Norwich City,5,-1,26,1392,-2.4,1.058,2.332,-1.274,18,26,12,WWWDD,11,,1351.7,1388,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,7,Sheffield United,9,2,27,1384,1,0.931,2.246,-1.316,18,27,11,WLWDD,8,,1345.5,1411.9,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,8,Burnley,7,-1,28,1383.6,-3.9,0.95,2.295,-1.345,18,14,22,DLDLW,5,,1359.8,1360.7,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,9,Birmingham City,8,-1,29,1383.5,-2.2,0.88,2.048,-1.168,18,32,6,WWLWL,9,,1361.8,1353.5,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,10,Swansea City,10,0,30,1380.6,2.3,0.887,2.176,-1.289,18,30,7,LLDLW,4,,1367.3,1334,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,11,Wrexham,11,0,31,1373.4,5,0.846,2.249,-1.403,18,25,14,WDWDW,11,,1365.6,1341.7,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,12,Queens Park Rangers,13,1,32,1359,1,0.855,2.341,-1.486,18,29,8,DWWDD,9,,1361.8,1358.1,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,13,Stoke City,14,1,33,1355.9,2.1,0.761,2.141,-1.379,18,35,5,WWWWL,12,,1362.5,1356.4,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,14,Millwall,12,-2,34,1355.4,-12,0.799,2.245,-1.446,18,18,18,LLLLL,0,,1366.6,1341.6,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,15,Portsmouth,15,0,35,1352.8,2.6,0.752,2.171,-1.419,18,26,13,WLDWL,7,,1362.5,1357,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,16,Blackburn Rovers,16,0,36,1350.1,10.3,0.737,2.21,-1.473,18,28,9,LWDWW,10,,1358.9,1370.4,win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,17,Bristol City,17,0,37,1317.6,-4,0.71,2.447,-1.737,18,19,17,LLLDL,1,,1362.7,1363.2,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,18,Bolton Wanderers,20,2,38,1307.8,4.5,0.728,2.913,-2.185,18,21,15,WLDLW,7,,1365.9,1353.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,19,Derby County,18,-1,39,1301,-6.2,0.715,2.638,-1.923,18,11,24,LWLLD,4,,1372.7,1330.6,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,20,Charlton Athletic,21,1,40,1294,4.5,0.644,2.405,-1.761,18,20,16,LWLWL,6,,1356,1392.1,big_win,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,21,Preston North End,24,3,41,1288.5,15.1,0.728,2.636,-1.908,18,13,23,LWDWD,8,,1362.5,1369.8,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,22,Cardiff City,19,-3,42,1286.3,-20.7,0.79,3.015,-2.225,18,18,19,DWLLL,4,,1365,1361.3,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,23,Watford,22,-1,43,1281.7,-4.7,0.618,2.598,-1.98,18,16,20,WDLLD,5,,1367.9,1351.7,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-11-30,Championship,24,Lincoln City,23,-1,44,1265.8,-7.8,0.652,2.676,-2.025,18,16,21,LLLLD,1,,1370.1,1347.1,heavy_defeat,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Premier League,1,Arsenal,1,0,1,1778.7,-3.4,1.688,0.897,0.791,14,31,1,WDDDD,7,5.01,1604.2,1564.8,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,2,Manchester City,2,0,2,1759,3.3,1.898,1.15,0.748,14,27,2,LDDWD,6,2.18,1602.4,1573.6,win,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,3,Liverpool,3,0,3,1699,-9.2,1.723,1.25,0.473,14,25,3,WWDWL,10,1.95,1611.5,1560.2,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,4,Brighton and Hove Albion,5,1,4,1651.3,1.2,1.621,1.232,0.389,14,24,4,WLLDD,5,1.02,1614.1,1562.6,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,5,Brentford,6,1,5,1642,2,1.649,1.386,0.263,14,22,6,LWWDD,8,3.11,1623.8,1537.2,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,6,Aston Villa,7,1,6,1639,1.1,1.469,1.48,-0.011,14,19,11,DDDWD,7,-0.36,1596.6,1613.9,win,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,7,Bournemouth,4,-3,7,1638,-16,1.611,1.322,0.289,14,22,8,WWWDL,10,-2.04,1599.9,1604.8,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,8,Chelsea,10,2,8,1624.5,15,1.608,1.43,0.178,14,22,7,LLLWW,6,3.04,1604.7,1594.3,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,9,Leeds United,8,-1,9,1613.4,-1.4,1.41,1.271,0.139,14,23,5,WWWLW,12,0.95,1605.3,1594.8,defeat,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,10,Newcastle United,9,-1,10,1608.2,-4.2,1.467,1.45,0.017,14,19,12,DDWWL,8,2.75,1598.3,1615.5,lost_to_weaker,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,11,Manchester United,11,0,11,1602.3,0.3,1.587,1.581,0.006,14,11,19,DLLLW,4,-6.56,1600.2,1611.1,win,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,12,Everton,12,0,12,1581.5,-5.2,1.235,1.384,-0.149,14,18,13,WLDLD,5,0.05,1597.4,1623.2,defeat,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,13,Nottingham Forest,13,0,13,1581,-0.8,1.325,1.37,-0.045,14,14,15,WLWDD,8,-7.24,1614.1,1576.6,draw_vs_weaker,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,14,Fulham,15,1,14,1579.5,2.5,1.304,1.376,-0.072,14,13,16,DDLDD,4,-5.38,1586.8,1653.3,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,15,Tottenham Hotspur,14,-1,15,1578.8,1,1.297,1.329,-0.033,14,20,10,LWWDD,8,-1.48,1590,1644.5,draw_vs_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,16,Crystal Palace,16,0,16,1533.2,-0.7,1.375,1.667,-0.292,14,8,20,LLLLD,1,-5.83,1596.8,1634.5,defeat,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,17,Sunderland,17,0,17,1511.5,6.8,1.011,1.46,-0.45,14,12,18,WDLLW,7,-5.36,1626.9,1554.6,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,18,Coventry City,18,0,18,1494.5,1.9,1.185,1.833,-0.648,14,15,14,LWLWL,6,0.19,1594.6,1648.5,win,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,19,Hull City,20,1,20,1475.2,15.6,0.965,1.725,-0.76,14,21,9,LWWDW,10,5.5,1601.8,1632.3,beat_stronger,https://matchdaynightly.com/power-rankings
+2026-12-07,Premier League,20,Ipswich Town,19,-1,21,1470.8,-9.7,1.125,1.901,-0.776,14,12,17,LLDLL,1,-1.69,1591.9,1660.9,defeat,https://matchdaynightly.com/power-rankings
+2026-12-07,Championship,1,West Ham United,1,0,19,1488.3,-0.6,1.226,1.819,-0.593,19,28,9,LDLWD,5,,1351,1392.6,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,2,Wolverhampton Wanderers,3,1,22,1470.6,8.6,1.064,1.694,-0.63,19,38,1,DWWDW,11,,1352.4,1354.3,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,3,Southampton,2,-1,23,1458.9,-8.6,1.1,1.942,-0.842,19,35,5,LWDWL,7,,1362.6,1360.4,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,4,Middlesbrough,4,0,24,1428,-3.2,0.978,2,-1.022,19,36,4,DWWLD,8,,1354,1364.7,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,5,West Bromwich Albion,5,0,25,1409.7,9.5,0.845,1.858,-1.013,19,38,2,WDWWW,13,,1366.1,1317.6,win,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,6,Norwich City,6,0,26,1390.5,-1.5,1.032,2.303,-1.271,19,27,12,WWDDD,9,,1353.2,1372.3,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,7,Swansea City,10,3,27,1389.7,9.1,0.937,2.215,-1.278,19,33,6,LDLWW,7,,1362.8,1346.5,win,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,8,Sheffield United,7,-1,28,1384.6,0.6,0.916,2.192,-1.276,19,28,10,LWDDD,6,,1352.5,1376.8,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,9,Burnley,8,-1,29,1381,-2.6,0.927,2.281,-1.354,19,15,22,LDLWD,5,,1355.8,1356.2,draw_vs_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,10,Birmingham City,9,-1,30,1377.1,-6.4,0.866,2.07,-1.204,19,32,7,WLWLL,6,,1359.8,1348,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,11,Wrexham,11,0,31,1374.9,1.5,0.843,2.213,-1.37,19,26,13,DWDWD,9,,1366.1,1334.6,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,12,Millwall,14,2,32,1361.3,5.9,0.806,2.23,-1.424,19,21,17,LLLLW,3,,1360.8,1357.9,win,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,13,Stoke City,13,0,33,1360.7,4.8,0.753,2.086,-1.333,19,38,3,WWWLW,12,,1361.8,1346.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,14,Queens Park Rangers,12,-2,34,1354.1,-4.9,0.83,2.308,-1.478,19,29,8,WWDDL,8,,1362,1363.9,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,15,Portsmouth,15,0,35,1343.3,-9.5,0.735,2.208,-1.473,19,26,14,LDWLL,4,,1365.6,1346.7,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,16,Blackburn Rovers,16,0,36,1341.8,-8.3,0.723,2.262,-1.539,19,28,11,WDWWL,10,,1357.3,1381.1,lost_to_weaker,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,17,Bolton Wanderers,18,1,37,1316.1,8.3,0.745,2.86,-2.115,19,24,15,LDLWW,7,,1364.4,1369.9,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,18,Bristol City,17,-1,38,1308.4,-9.2,0.72,2.576,-1.856,19,19,19,LLDLL,1,,1364,1359.6,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,19,Derby County,19,0,39,1304.1,3.1,0.711,2.562,-1.851,19,12,24,WLLDD,5,,1376.6,1317.3,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,20,Charlton Athletic,20,0,40,1300.3,6.3,0.651,2.368,-1.717,19,23,16,WLWLW,9,,1356.7,1395.1,beat_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,21,Preston North End,21,0,41,1291.2,2.7,0.722,2.566,-1.844,19,14,23,WDWDD,9,,1363.5,1375,draw_vs_stronger,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,22,Cardiff City,22,0,42,1290.8,4.5,0.813,3.064,-2.251,19,21,18,WLLLW,6,,1359.6,1383.1,win,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,23,Watford,23,0,43,1275.8,-5.9,0.612,2.615,-2.003,19,16,20,DLLDL,2,,1368.2,1372.2,defeat,https://matchdaynightly.com/championship/power-rankings
+2026-12-07,Championship,24,Lincoln City,24,0,44,1260.7,-5.1,0.658,2.738,-2.08,19,16,21,LLLDL,1,,1365.1,1369.2,defeat,https://matchdaynightly.com/championship/power-rankings

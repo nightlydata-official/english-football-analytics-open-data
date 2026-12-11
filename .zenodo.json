@@ -1,0 +1,45 @@
+{
+ "title": "English Football Analytics Open Data (Matchday Nightly)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated weekly from <a href=\"https://matchdaynightly.com\">matchdaynightly.com</a>.</p>",
+ "creators": [
+  {
+   "name": "Matchday Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.11",
+ "keywords": [
+  "football",
+  "sports",
+  "tabular",
+  "premier league",
+  "efl championship",
+  "sports analytics",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://matchdaynightly.com/data-license",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/english-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/english-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/english-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

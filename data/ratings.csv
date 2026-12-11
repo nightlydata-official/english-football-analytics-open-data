@@ -1,0 +1,805 @@
+date,club,competition,elo,attack,defence,power,matches_played
+2026-08-13,Manchester United,Premier League,1659.3,1.62,1.288,0.332,0
+2026-08-13,Leeds United,Premier League,1584.9,1.388,1.409,-0.021,0
+2026-08-13,Arsenal,Premier League,1766.6,1.7,0.879,0.821,0
+2026-08-13,Newcastle United,Premier League,1617.2,1.576,1.367,0.208,0
+2026-08-13,Blackburn Rovers,Championship,1329.1,0.636,2.063,-1.428,0
+2026-08-13,Tottenham Hotspur,Premier League,1558.3,1.29,1.451,-0.161,0
+2026-08-13,Aston Villa,Premier League,1650.2,1.431,1.358,0.073,0
+2026-08-13,Chelsea,Premier League,1626.5,1.578,1.324,0.254,0
+2026-08-13,Coventry City,Premier League,1502.8,1.19,1.817,-0.627,0
+2026-08-13,Everton,Premier League,1583.4,1.194,1.306,-0.112,0
+2026-08-13,Liverpool,Premier League,1693.1,1.699,1.27,0.428,0
+2026-08-13,Nottingham Forest,Premier League,1595.6,1.308,1.381,-0.073,0
+2026-08-13,Southampton,Championship,1436.3,1.084,2.021,-0.937,0
+2026-08-13,West Ham United,Championship,1514,1.228,1.545,-0.317,0
+2026-08-13,Derby County,Championship,1362.4,0.833,2.166,-1.332,0
+2026-08-13,Middlesbrough,Championship,1402.7,0.877,1.912,-1.034,0
+2026-08-13,Bolton Wanderers,Championship,1313.2,0.606,2.52,-1.914,0
+2026-08-13,Crystal Palace,Premier League,1586.9,1.395,1.327,0.068,0
+2026-08-13,Charlton Athletic,Championship,1311.4,0.639,2.282,-1.643,0
+2026-08-13,West Bromwich Albion,Championship,1343.7,0.702,2.04,-1.338,0
+2026-08-13,Brighton and Hove Albion,Premier League,1621.3,1.478,1.283,0.195,0
+2026-08-13,Wolverhampton Wanderers,Championship,1448.9,1.011,1.621,-0.61,0
+2026-08-13,Ipswich Town,Premier League,1482.2,1.078,1.82,-0.742,0
+2026-08-13,Birmingham City,Championship,1341,0.717,2.141,-1.424,0
+2026-08-13,Manchester City,Premier League,1755.2,1.864,1.091,0.773,0
+2026-08-13,Norwich City,Championship,1378.1,0.894,2.137,-1.243,0
+2026-08-13,Portsmouth,Championship,1338.4,0.739,2.443,-1.704,0
+2026-08-13,Sheffield United,Championship,1381.2,0.908,2.267,-1.359,0
+2026-08-13,Queens Park Rangers,Championship,1321.1,0.782,2.651,-1.869,0
+2026-08-13,Fulham,Premier League,1592.4,1.309,1.34,-0.031,0
+2026-08-13,Sunderland,Premier League,1528.4,0.959,1.446,-0.487,0
+2026-08-13,Watford,Championship,1311,0.685,2.546,-1.861,0
+2026-08-13,Swansea City,Championship,1358.8,0.8,2.214,-1.414,0
+2026-08-13,Lincoln City,Championship,1299.3,0.743,2.308,-1.564,0
+2026-08-13,Hull City,Premier League,1413.7,0.87,2.083,-1.213,0
+2026-08-13,Burnley,Championship,1450.1,0.977,1.699,-0.722,0
+2026-08-13,Bournemouth,Premier League,1632.9,1.567,1.355,0.212,0
+2026-08-13,Brentford,Premier League,1609.9,1.536,1.377,0.159,0
+2026-08-13,Cardiff City,Championship,1298.8,0.681,2.596,-1.914,0
+2026-08-13,Millwall,Championship,1402.9,0.783,1.819,-1.036,0
+2026-08-13,Preston North End,Championship,1321.5,0.725,2.454,-1.73,0
+2026-08-13,Wrexham,Championship,1358.4,0.896,2.478,-1.582,0
+2026-08-13,Stoke City,Championship,1304.4,0.662,2.345,-1.683,0
+2026-08-13,Bristol City,Championship,1345.9,0.767,2.259,-1.492,0
+2026-08-14,Blackburn Rovers,Championship,1332.1,0.654,2.079,-1.426,1
+2026-08-14,Wolverhampton Wanderers,Championship,1445.9,1.019,1.666,-0.647,1
+2026-08-15,Derby County,Championship,1356.7,0.831,2.209,-1.379,1
+2026-08-15,Middlesbrough,Championship,1405.9,0.886,1.919,-1.033,1
+2026-08-15,Bolton Wanderers,Championship,1318.2,0.618,2.515,-1.897,1
+2026-08-15,Charlton Athletic,Championship,1317.1,0.652,2.275,-1.623,1
+2026-08-15,West Bromwich Albion,Championship,1351.4,0.718,2.026,-1.308,1
+2026-08-15,Birmingham City,Championship,1342.8,0.701,2.075,-1.374,1
+2026-08-15,Norwich City,Championship,1370.4,0.888,2.186,-1.297,1
+2026-08-15,Portsmouth,Championship,1327.2,0.732,2.535,-1.803,1
+2026-08-15,Sheffield United,Championship,1379.4,0.88,2.218,-1.338,1
+2026-08-15,Queens Park Rangers,Championship,1332.3,0.812,2.627,-1.816,1
+2026-08-15,Swansea City,Championship,1365.1,0.814,2.212,-1.398,1
+2026-08-15,Lincoln City,Championship,1291.2,0.747,2.358,-1.61,1
+2026-08-15,Millwall,Championship,1412.2,0.797,1.78,-0.984,1
+2026-08-15,Preston North End,Championship,1316.5,0.723,2.5,-1.777,1
+2026-08-15,Stoke City,Championship,1298.1,0.661,2.386,-1.725,1
+2026-08-15,Bristol City,Championship,1336.6,0.751,2.299,-1.548,1
+2026-08-16,Southampton,Championship,1429.4,1.067,2.059,-0.992,1
+2026-08-16,West Ham United,Championship,1514.1,1.246,1.573,-0.327,1
+2026-08-16,Watford,Championship,1317.9,0.698,2.506,-1.807,1
+2026-08-16,Burnley,Championship,1450,0.995,1.724,-0.729,1
+2026-08-17,Cardiff City,Championship,1298.6,0.677,2.57,-1.893,1
+2026-08-17,Wrexham,Championship,1358.6,0.887,2.464,-1.577,1
+2026-08-21,Arsenal,Premier League,1769.3,1.696,0.869,0.827,1
+2026-08-21,Coventry City,Premier League,1500.2,1.177,1.813,-0.635,1
+2026-08-22,Manchester United,Premier League,1646.1,1.584,1.302,0.282,1
+2026-08-22,Leeds United,Premier League,1592.3,1.376,1.383,-0.007,1
+2026-08-22,Blackburn Rovers,Championship,1338.2,0.669,2.078,-1.409,2
+2026-08-22,Tottenham Hotspur,Premier League,1551.4,1.271,1.506,-0.235,1
+2026-08-22,Everton,Premier League,1590.7,1.205,1.311,-0.107,1
+2026-08-22,Nottingham Forest,Premier League,1588.3,1.284,1.37,-0.085,1
+2026-08-22,Southampton,Championship,1433.7,1.092,2.072,-0.98,2
+2026-08-22,West Ham United,Championship,1504.2,1.213,1.613,-0.4,2
+2026-08-22,Derby County,Championship,1354.6,0.839,2.263,-1.424,2
+2026-08-22,Middlesbrough,Championship,1399.8,0.884,1.962,-1.078,2
+2026-08-22,Bolton Wanderers,Championship,1319.6,0.605,2.437,-1.832,2
+2026-08-22,Crystal Palace,Premier League,1579.6,1.401,1.339,0.062,1
+2026-08-22,Charlton Athletic,Championship,1327,0.668,2.216,-1.547,2
+2026-08-22,Wolverhampton Wanderers,Championship,1453.4,1.052,1.677,-0.625,2
+2026-08-22,Ipswich Town,Premier League,1487.8,1.097,1.817,-0.72,1
+2026-08-22,Birmingham City,Championship,1341.5,0.713,2.121,-1.408,2
+2026-08-22,Norwich City,Championship,1363.2,0.872,2.262,-1.39,2
+2026-08-22,Portsmouth,Championship,1337,0.76,2.509,-1.749,2
+2026-08-22,Sheffield United,Championship,1380.4,0.86,2.16,-1.3,2
+2026-08-22,Queens Park Rangers,Championship,1330.9,0.786,2.574,-1.787,2
+2026-08-22,Sunderland,Premier League,1522.8,0.957,1.472,-0.515,1
+2026-08-22,Watford,Championship,1319.8,0.696,2.465,-1.769,2
+2026-08-22,Swansea City,Championship,1364.1,0.791,2.154,-1.364,2
+2026-08-22,Lincoln City,Championship,1268.3,0.73,2.569,-1.84,2
+2026-08-22,Hull City,Premier League,1426.9,0.88,2.038,-1.158,1
+2026-08-22,Brentford,Premier League,1616.9,1.593,1.357,0.237,1
+2026-08-22,Cardiff City,Championship,1300.7,0.694,2.597,-1.903,2
+2026-08-22,Millwall,Championship,1419.4,0.826,1.75,-0.924,2
+2026-08-22,Preston North End,Championship,1309.1,0.727,2.577,-1.85,2
+2026-08-22,Wrexham,Championship,1356.8,0.872,2.453,-1.581,2
+2026-08-22,Stoke City,Championship,1293.8,0.664,2.438,-1.775,2
+2026-08-22,Bristol City,Championship,1337.9,0.767,2.335,-1.569,2
+2026-08-23,Newcastle United,Premier League,1617.3,1.593,1.407,0.185,1
+2026-08-23,Aston Villa,Premier League,1640.3,1.412,1.431,-0.02,1
+2026-08-23,Liverpool,Premier League,1693,1.749,1.284,0.465,1
+2026-08-23,West Bromwich Albion,Championship,1361.2,0.749,2.017,-1.268,2
+2026-08-23,Brighton and Hove Albion,Premier League,1631.2,1.558,1.266,0.292,1
+2026-08-23,Manchester City,Premier League,1758.2,1.882,1.091,0.791,1
+2026-08-23,Burnley,Championship,1440.2,0.991,1.799,-0.808,2
+2026-08-23,Bournemouth,Premier League,1629.9,1.568,1.368,0.2,1
+2026-08-24,Chelsea,Premier League,1633.2,1.629,1.341,0.288,1
+2026-08-24,Fulham,Premier League,1585.8,1.327,1.383,-0.057,1
+2026-08-28,Crystal Palace,Premier League,1572.3,1.395,1.379,0.016,2
+2026-08-28,Birmingham City,Championship,1348.9,0.73,2.113,-1.384,3
+2026-08-28,Manchester City,Premier League,1765.5,1.933,1.084,0.849,2
+2026-08-28,Wrexham,Championship,1349.3,0.871,2.517,-1.645,3
+2026-08-29,Newcastle United,Premier League,1626.4,1.596,1.399,0.197,2
+2026-08-29,Blackburn Rovers,Championship,1330.8,0.669,2.13,-1.462,3
+2026-08-29,Tottenham Hotspur,Premier League,1542.3,1.271,1.518,-0.247,2
+2026-08-29,Coventry City,Premier League,1491.8,1.163,1.824,-0.661,2
+2026-08-29,Everton,Premier League,1592.6,1.225,1.324,-0.099,2
+2026-08-29,Liverpool,Premier League,1690.2,1.748,1.314,0.434,2
+2026-08-29,Nottingham Forest,Premier League,1591.1,1.32,1.376,-0.056,2
+2026-08-29,Southampton,Championship,1442.2,1.187,2.096,-0.909,3
+2026-08-29,West Ham United,Championship,1502.3,1.21,1.646,-0.435,3
+2026-08-29,Derby County,Championship,1342.3,0.816,2.351,-1.534,3
+2026-08-29,Middlesbrough,Championship,1406.1,0.918,1.973,-1.056,3
+2026-08-29,Bolton Wanderers,Championship,1311.6,0.594,2.442,-1.849,3
+2026-08-29,Charlton Athletic,Championship,1331.5,0.67,2.189,-1.52,3
+2026-08-29,West Bromwich Albion,Championship,1354.9,0.754,2.093,-1.34,3
+2026-08-29,Wolverhampton Wanderers,Championship,1457.8,1.101,1.697,-0.596,3
+2026-08-29,Norwich City,Championship,1373.9,0.93,2.262,-1.332,3
+2026-08-29,Portsmouth,Championship,1332.2,0.763,2.552,-1.789,3
+2026-08-29,Sheffield United,Championship,1380.2,0.877,2.216,-1.339,3
+2026-08-29,Queens Park Rangers,Championship,1338.2,0.807,2.575,-1.768,3
+2026-08-29,Watford,Championship,1321.7,0.71,2.462,-1.752,3
+2026-08-29,Swansea City,Championship,1376.4,0.824,2.105,-1.28,3
+2026-08-29,Lincoln City,Championship,1285.7,0.729,2.451,-1.722,3
+2026-08-29,Hull City,Premier League,1435.2,0.885,2.012,-1.127,2
+2026-08-29,Burnley,Championship,1429.5,0.991,1.919,-0.929,3
+2026-08-29,Bournemouth,Premier League,1628.1,1.579,1.388,0.191,2
+2026-08-29,Cardiff City,Championship,1300.9,0.71,2.639,-1.929,3
+2026-08-29,Millwall,Championship,1410.8,0.836,1.903,-1.068,3
+2026-08-29,Preston North End,Championship,1304.5,0.714,2.567,-1.853,3
+2026-08-29,Stoke City,Championship,1289.4,0.673,2.557,-1.884,3
+2026-08-29,Bristol City,Championship,1342.6,0.78,2.345,-1.565,3
+2026-08-30,Manchester United,Premier League,1650.5,1.707,1.363,0.344,2
+2026-08-30,Leeds United,Premier League,1591.5,1.393,1.404,-0.012,2
+2026-08-30,Chelsea,Premier League,1637.9,1.705,1.375,0.33,2
+2026-08-30,Brighton and Hove Albion,Premier League,1626.5,1.599,1.327,0.272,2
+2026-08-30,Ipswich Town,Premier League,1483.3,1.143,1.948,-0.805,2
+2026-08-30,Fulham,Premier League,1579.9,1.322,1.415,-0.092,2
+2026-08-30,Sunderland,Premier League,1528.7,0.983,1.473,-0.49,2
+2026-08-30,Brentford,Premier League,1617.7,1.62,1.375,0.245,2
+2026-08-31,Arsenal,Premier League,1774.3,1.714,0.875,0.839,2
+2026-08-31,Aston Villa,Premier League,1635.3,1.411,1.436,-0.025,2
+2026-09-01,Blackburn Rovers,Championship,1331.3,0.66,2.097,-1.437,4
+2026-09-01,Southampton,Championship,1441.8,1.179,2.099,-0.92,4
+2026-09-01,West Ham United,Championship,1508.4,1.278,1.684,-0.406,4
+2026-09-01,Derby County,Championship,1352.8,0.836,2.31,-1.474,4
+2026-09-01,Bolton Wanderers,Championship,1307.8,0.615,2.537,-1.922,4
+2026-09-01,Wolverhampton Wanderers,Championship,1451.7,1.133,1.802,-0.669,4
+2026-09-01,Birmingham City,Championship,1349.3,0.739,2.121,-1.382,4
+2026-09-01,Norwich City,Championship,1367.6,0.91,2.274,-1.364,4
+2026-09-01,Portsmouth,Championship,1321.7,0.748,2.607,-1.859,4
+2026-09-01,Sheffield United,Championship,1383.9,0.909,2.29,-1.381,4
+2026-09-01,Watford,Championship,1315.8,0.699,2.488,-1.789,4
+2026-09-01,Swansea City,Championship,1382.3,0.843,2.093,-1.25,4
+2026-09-01,Lincoln City,Championship,1284.8,0.7,2.372,-1.671,4
+2026-09-01,Preston North End,Championship,1294.7,0.716,2.679,-1.963,4
+2026-09-01,Stoke City,Championship,1295.6,0.677,2.504,-1.827,4
+2026-09-01,Bristol City,Championship,1352.5,0.814,2.35,-1.536,4
+2026-09-02,Middlesbrough,Championship,1407.7,0.925,1.973,-1.048,4
+2026-09-02,Charlton Athletic,Championship,1333.1,0.679,2.201,-1.522,4
+2026-09-02,West Bromwich Albion,Championship,1353.3,0.758,2.122,-1.364,4
+2026-09-02,Queens Park Rangers,Championship,1342.4,0.821,2.593,-1.772,4
+2026-09-02,Burnley,Championship,1427.9,0.987,1.927,-0.94,4
+2026-09-02,Cardiff City,Championship,1296.7,0.715,2.684,-1.97,4
+2026-09-02,Millwall,Championship,1396.6,0.811,1.983,-1.173,4
+2026-09-02,Wrexham,Championship,1363.6,0.918,2.467,-1.549,4
+2026-09-04,Liverpool,Premier League,1695.9,1.731,1.308,0.423,3
+2026-09-04,Ipswich Town,Premier League,1477.7,1.121,1.899,-0.778,3
+2026-09-05,Leeds United,Premier League,1593.3,1.416,1.406,0.009,3
+2026-09-05,Newcastle United,Premier League,1625.2,1.581,1.406,0.176,3
+2026-09-05,Blackburn Rovers,Championship,1325.8,0.658,2.129,-1.472,5
+2026-09-05,Tottenham Hotspur,Premier League,1544.2,1.263,1.492,-0.23,3
+2026-09-05,Aston Villa,Premier League,1633.1,1.386,1.412,-0.025,3
+2026-09-05,Coventry City,Premier League,1490.4,1.176,1.802,-0.626,3
+2026-09-05,Nottingham Forest,Premier League,1589.1,1.309,1.379,-0.07,3
+2026-09-05,Southampton,Championship,1440.4,1.152,2.078,-0.926,5
+2026-09-05,West Ham United,Championship,1512.9,1.289,1.646,-0.357,5
+2026-09-05,Derby County,Championship,1348.3,0.822,2.346,-1.524,5
+2026-09-05,Middlesbrough,Championship,1413.7,0.915,1.924,-1.009,5
+2026-09-05,Bolton Wanderers,Championship,1301.4,0.606,2.666,-2.06,5
+2026-09-05,Crystal Palace,Premier League,1579.6,1.449,1.436,0.013,3
+2026-09-05,Charlton Athletic,Championship,1322.9,0.664,2.331,-1.667,5
+2026-09-05,West Bromwich Albion,Championship,1357.5,0.749,2.077,-1.328,5
+2026-09-05,Brighton and Hove Albion,Premier League,1624.7,1.601,1.349,0.252,3
+2026-09-05,Manchester City,Premier League,1767,1.915,1.099,0.816,3
+2026-09-05,Norwich City,Championship,1378.8,0.938,2.24,-1.302,5
+2026-09-05,Portsmouth,Championship,1328.3,0.758,2.556,-1.798,5
+2026-09-05,Sheffield United,Championship,1372.7,0.898,2.366,-1.468,5
+2026-09-05,Queens Park Rangers,Championship,1336.3,0.799,2.561,-1.762,5
+2026-09-05,Fulham,Premier League,1572.6,1.361,1.452,-0.091,3
+2026-09-05,Sunderland,Premier League,1531.3,0.995,1.453,-0.458,3
+2026-09-05,Watford,Championship,1311.6,0.684,2.46,-1.776,5
+2026-09-05,Swansea City,Championship,1380.8,0.811,2.03,-1.219,5
+2026-09-05,Lincoln City,Championship,1287.6,0.695,2.294,-1.599,5
+2026-09-05,Hull City,Premier League,1437.4,0.88,2,-1.12,3
+2026-09-05,Burnley,Championship,1419.6,0.97,1.963,-0.994,5
+2026-09-05,Bournemouth,Premier League,1629.2,1.593,1.381,0.212,3
+2026-09-05,Brentford,Premier League,1615.1,1.599,1.393,0.206,3
+2026-09-05,Cardiff City,Championship,1290.1,0.698,2.709,-2.011,5
+2026-09-05,Millwall,Championship,1403,0.851,1.955,-1.104,5
+2026-09-05,Preston North End,Championship,1300.1,0.728,2.671,-1.944,5
+2026-09-05,Wrexham,Championship,1365.1,0.89,2.374,-1.484,5
+2026-09-05,Stoke City,Championship,1305.8,0.716,2.448,-1.732,5
+2026-09-05,Bristol City,Championship,1360.8,0.831,2.315,-1.484,5
+2026-09-06,Manchester United,Premier League,1650.8,1.687,1.356,0.33,3
+2026-09-06,Arsenal,Premier League,1777.1,1.712,0.865,0.847,3
+2026-09-06,Chelsea,Premier League,1635.1,1.69,1.377,0.313,3
+2026-09-06,Everton,Premier League,1592.4,1.233,1.324,-0.09,3
+2026-09-06,Wolverhampton Wanderers,Championship,1451.1,1.135,1.823,-0.688,5
+2026-09-06,Birmingham City,Championship,1349.9,0.748,2.125,-1.377,5
+2026-09-08,Blackburn Rovers,Championship,1319.4,0.654,2.159,-1.505,6
+2026-09-08,Southampton,Championship,1446.2,1.18,2.076,-0.896,6
+2026-09-08,West Ham United,Championship,1516.6,1.31,1.687,-0.377,6
+2026-09-08,Bolton Wanderers,Championship,1297.7,0.62,2.702,-2.082,6
+2026-09-08,Sheffield United,Championship,1379.1,0.908,2.348,-1.439,6
+2026-09-08,Watford,Championship,1316.2,0.692,2.452,-1.76,6
+2026-09-08,Swansea City,Championship,1375,0.812,2.084,-1.272,6
+2026-09-08,Burnley,Championship,1419.8,0.959,1.946,-0.987,6
+2026-09-08,Cardiff City,Championship,1289.2,0.689,2.679,-1.99,6
+2026-09-08,Preston North End,Championship,1295.5,0.726,2.703,-1.977,6
+2026-09-08,Wrexham,Championship,1364.8,0.886,2.357,-1.471,6
+2026-09-08,Stoke City,Championship,1306.7,0.709,2.418,-1.71,6
+2026-09-09,Derby County,Championship,1341.3,0.799,2.336,-1.536,6
+2026-09-09,Charlton Athletic,Championship,1321.9,0.643,2.263,-1.619,6
+2026-09-09,West Bromwich Albion,Championship,1364.5,0.746,2.02,-1.274,6
+2026-09-09,Birmingham City,Championship,1345.6,0.748,2.147,-1.4,6
+2026-09-09,Norwich City,Championship,1383.1,0.945,2.233,-1.288,6
+2026-09-09,Queens Park Rangers,Championship,1337.3,0.777,2.483,-1.706,6
+2026-09-11,West Ham United,Championship,1522.2,1.408,1.656,-0.248,7
+2026-09-11,Wrexham,Championship,1359.3,0.871,2.539,-1.667,7
+2026-09-12,Arsenal,Premier League,1781.9,1.729,0.875,0.854,4
+2026-09-12,Blackburn Rovers,Championship,1328.8,0.68,2.151,-1.47,7
+2026-09-12,Tottenham Hotspur,Premier League,1543.9,1.24,1.477,-0.237,4
+2026-09-12,Aston Villa,Premier League,1625.2,1.37,1.44,-0.07,4
+2026-09-12,Chelsea,Premier League,1631.2,1.645,1.4,0.245,4
+2026-09-12,Everton,Premier League,1592.7,1.225,1.304,-0.08,4
+2026-09-12,Liverpool,Premier League,1692.8,1.682,1.284,0.399,4
+2026-09-12,Nottingham Forest,Premier League,1597,1.332,1.36,-0.027,4
+2026-09-12,Southampton,Championship,1452.3,1.226,2.074,-0.848,7
+2026-09-12,Derby County,Championship,1334.1,0.795,2.38,-1.586,7
+2026-09-12,Middlesbrough,Championship,1418.1,0.958,1.992,-1.034,6
+2026-09-12,Bolton Wanderers,Championship,1302.4,0.616,2.636,-2.021,7
+2026-09-12,Crystal Palace,Premier League,1570.9,1.409,1.459,-0.049,4
+2026-09-12,Charlton Athletic,Championship,1320.8,0.626,2.209,-1.583,7
+2026-09-12,West Bromwich Albion,Championship,1362.9,0.74,2.021,-1.281,7
+2026-09-12,Ipswich Town,Premier League,1486.5,1.144,1.857,-0.713,4
+2026-09-12,Birmingham City,Championship,1352.7,0.762,2.134,-1.372,7
+2026-09-12,Norwich City,Championship,1378.8,0.98,2.343,-1.362,7
+2026-09-12,Portsmouth,Championship,1329.4,0.735,2.471,-1.735,6
+2026-09-12,Queens Park Rangers,Championship,1338.9,0.779,2.467,-1.688,7
+2026-09-12,Fulham,Premier League,1575.7,1.329,1.404,-0.075,4
+2026-09-12,Sunderland,Premier League,1526.5,1.003,1.462,-0.459,4
+2026-09-12,Watford,Championship,1308.8,0.689,2.502,-1.813,7
+2026-09-12,Swansea City,Championship,1383.4,0.844,2.079,-1.235,7
+2026-09-12,Lincoln City,Championship,1300.8,0.689,2.187,-1.498,6
+2026-09-12,Hull City,Premier League,1441.3,0.894,1.945,-1.051,4
+2026-09-12,Burnley,Championship,1411.5,0.957,2.023,-1.066,7
+2026-09-12,Bournemouth,Premier League,1627.8,1.598,1.373,0.225,4
+2026-09-12,Brentford,Premier League,1616.5,1.585,1.393,0.192,4
+2026-09-12,Cardiff City,Championship,1284.5,0.675,2.672,-1.996,7
+2026-09-12,Millwall,Championship,1393.6,0.843,2.023,-1.18,6
+2026-09-12,Preston North End,Championship,1288.2,0.705,2.685,-1.98,7
+2026-09-12,Stoke City,Championship,1314.1,0.725,2.415,-1.69,7
+2026-09-12,Bristol City,Championship,1354.7,0.829,2.402,-1.573,6
+2026-09-13,Manchester United,Premier League,1645.5,1.658,1.34,0.319,4
+2026-09-13,Coventry City,Premier League,1480.6,1.162,1.864,-0.701,4
+2026-09-13,Brighton and Hove Albion,Premier League,1634.5,1.656,1.333,0.323,4
+2026-09-13,Wolverhampton Wanderers,Championship,1457.1,1.12,1.779,-0.659,6
+2026-09-13,Manchester City,Premier League,1772.2,1.882,1.075,0.807,4
+2026-09-13,Sheffield United,Championship,1373.2,0.886,2.317,-1.431,7
+2026-09-14,Leeds United,Premier League,1602.6,1.447,1.388,0.059,4
+2026-09-14,Newcastle United,Premier League,1615.9,1.567,1.442,0.125,4
+2026-09-15,Middlesbrough,Championship,1416.5,0.966,2.027,-1.061,7
+2026-09-15,Lincoln City,Championship,1314.6,0.687,2.082,-1.395,7
+2026-09-15,Millwall,Championship,1395.2,0.86,2.044,-1.185,7
+2026-09-15,Bristol City,Championship,1346.7,0.804,2.392,-1.588,7
+2026-09-18,Chelsea,Premier League,1622.4,1.616,1.432,0.184,5
+2026-09-18,Watford,Championship,1304.6,0.672,2.462,-1.791,8
+2026-09-18,Brentford,Premier League,1625.4,1.618,1.365,0.253,5
+2026-09-18,Bristol City,Championship,1350.9,0.795,2.343,-1.548,8
+2026-09-19,Arsenal,Premier League,1769.1,1.717,0.893,0.824,5
+2026-09-19,Newcastle United,Premier League,1618.2,1.549,1.463,0.086,5
+2026-09-19,Blackburn Rovers,Championship,1330,0.698,2.201,-1.502,8
+2026-09-19,Tottenham Hotspur,Premier League,1538.1,1.246,1.493,-0.247,5
+2026-09-19,Aston Villa,Premier League,1631,1.387,1.449,-0.062,5
+2026-09-19,Coventry City,Premier League,1489.5,1.163,1.825,-0.662,5
+2026-09-19,Everton,Premier League,1595.9,1.227,1.306,-0.079,5
+2026-09-19,Nottingham Forest,Premier League,1588,1.305,1.361,-0.056,5
+2026-09-19,Southampton,Championship,1445.9,1.209,2.112,-0.903,8
+2026-09-19,West Ham United,Championship,1521.2,1.414,1.687,-0.274,8
+2026-09-19,Derby County,Championship,1336.5,0.797,2.351,-1.554,8
+2026-09-19,Middlesbrough,Championship,1416.6,0.986,2.072,-1.087,8
+2026-09-19,Charlton Athletic,Championship,1312.7,0.629,2.306,-1.677,8
+2026-09-19,Brighton and Hove Albion,Premier League,1647.3,1.693,1.327,0.367,5
+2026-09-19,Ipswich Town,Premier League,1483.3,1.151,1.869,-0.718,5
+2026-09-19,Birmingham City,Championship,1352.6,0.777,2.173,-1.396,8
+2026-09-19,Portsmouth,Championship,1328.2,0.754,2.543,-1.788,7
+2026-09-19,Sheffield United,Championship,1367.3,0.883,2.359,-1.476,8
+2026-09-19,Queens Park Rangers,Championship,1336.9,0.79,2.527,-1.738,8
+2026-09-19,Swansea City,Championship,1389.4,0.86,2.077,-1.217,8
+2026-09-19,Lincoln City,Championship,1304.8,0.689,2.156,-1.467,8
+2026-09-19,Hull City,Premier League,1438.9,0.909,1.927,-1.018,5
+2026-09-19,Burnley,Championship,1409.1,0.943,2.024,-1.081,8
+2026-09-19,Cardiff City,Championship,1292.6,0.701,2.67,-1.969,8
+2026-09-19,Millwall,Championship,1396.2,0.879,2.059,-1.18,8
+2026-09-19,Preston North End,Championship,1290.2,0.724,2.728,-2.004,8
+2026-09-19,Wrexham,Championship,1365.7,0.886,2.5,-1.614,8
+2026-09-19,Stoke City,Championship,1319.9,0.736,2.4,-1.664,8
+2026-09-20,Manchester United,Premier League,1645.5,1.667,1.35,0.317,5
+2026-09-20,Leeds United,Premier League,1600.9,1.426,1.375,0.051,5
+2026-09-20,Liverpool,Premier League,1698.9,1.695,1.267,0.428,5
+2026-09-20,Bolton Wanderers,Championship,1310.8,0.658,2.703,-2.044,8
+2026-09-20,Crystal Palace,Premier League,1572.6,1.4,1.442,-0.042,5
+2026-09-20,West Bromwich Albion,Championship,1359.5,0.73,1.996,-1.266,8
+2026-09-20,Wolverhampton Wanderers,Championship,1460.5,1.107,1.755,-0.649,7
+2026-09-20,Manchester City,Premier League,1774.7,1.957,1.143,0.813,5
+2026-09-20,Norwich City,Championship,1370.4,1.006,2.507,-1.502,8
+2026-09-20,Fulham,Premier League,1575.7,1.343,1.416,-0.073,5
+2026-09-20,Sunderland,Premier League,1524,1.062,1.514,-0.452,5
+2026-09-20,Bournemouth,Premier League,1621.7,1.569,1.376,0.193,5
+2026-10-09,West Ham United,Championship,1517.4,1.364,1.693,-0.329,9
+2026-10-09,Queens Park Rangers,Championship,1340.6,0.789,2.43,-1.641,9
+2026-10-10,Manchester United,Premier League,1642.7,1.621,1.349,0.272,6
+2026-10-10,Leeds United,Premier League,1598.5,1.427,1.386,0.04,6
+2026-10-10,Arsenal,Premier League,1771.5,1.727,0.891,0.836,6
+2026-10-10,Blackburn Rovers,Championship,1334.2,0.705,2.198,-1.493,9
+2026-10-10,Tottenham Hotspur,Premier League,1540.9,1.254,1.463,-0.209,6
+2026-10-10,Aston Villa,Premier League,1629.8,1.412,1.452,-0.041,6
+2026-10-10,Chelsea,Premier League,1631.4,1.654,1.432,0.221,6
+2026-10-10,Derby County,Championship,1335.8,0.787,2.333,-1.546,9
+2026-10-10,Middlesbrough,Championship,1422.1,0.976,2.006,-1.03,9
+2026-10-10,Bolton Wanderers,Championship,1303.7,0.654,2.736,-2.082,9
+2026-10-10,Charlton Athletic,Championship,1312.1,0.628,2.302,-1.674,9
+2026-10-10,West Bromwich Albion,Championship,1352.2,0.711,1.994,-1.282,9
+2026-10-10,Brighton and Hove Albion,Premier League,1654.9,1.691,1.307,0.384,6
+2026-10-10,Wolverhampton Wanderers,Championship,1454.9,1.073,1.741,-0.668,8
+2026-10-10,Ipswich Town,Premier League,1489.6,1.156,1.864,-0.709,6
+2026-10-10,Birmingham City,Championship,1359.9,0.775,2.113,-1.338,9
+2026-10-10,Norwich City,Championship,1365.9,0.996,2.517,-1.521,9
+2026-10-10,Sheffield United,Championship,1374,0.909,2.305,-1.397,9
+2026-10-10,Fulham,Premier League,1569.3,1.337,1.419,-0.082,6
+2026-10-10,Sunderland,Premier League,1516.4,1.045,1.51,-0.464,6
+2026-10-10,Watford,Championship,1294.5,0.66,2.597,-1.937,9
+2026-10-10,Swansea City,Championship,1393.9,0.865,2.062,-1.197,9
+2026-10-10,Lincoln City,Championship,1294.4,0.665,2.254,-1.588,9
+2026-10-10,Burnley,Championship,1419.2,0.989,1.976,-0.987,9
+2026-10-10,Bournemouth,Premier League,1612.7,1.561,1.401,0.16,6
+2026-10-10,Brentford,Premier League,1626.7,1.621,1.389,0.232,6
+2026-10-10,Cardiff City,Championship,1288.4,0.703,2.706,-2.003,9
+2026-10-10,Millwall,Championship,1401.6,0.867,2.005,-1.139,9
+2026-10-10,Preston North End,Championship,1284.8,0.703,2.681,-1.978,9
+2026-10-10,Wrexham,Championship,1366.4,0.877,2.463,-1.587,9
+2026-10-10,Stoke City,Championship,1326.9,0.747,2.39,-1.643,9
+2026-10-10,Bristol City,Championship,1351.4,0.796,2.348,-1.552,9
+2026-10-11,Everton,Premier League,1594.5,1.23,1.319,-0.089,6
+2026-10-11,Liverpool,Premier League,1688.6,1.655,1.27,0.385,6
+2026-10-11,Nottingham Forest,Premier League,1580.4,1.33,1.386,-0.056,6
+2026-10-11,Southampton,Championship,1448.9,1.165,2.05,-0.885,9
+2026-10-11,Crystal Palace,Premier League,1580.2,1.428,1.472,-0.044,6
+2026-10-11,Manchester City,Premier League,1785,1.958,1.114,0.844,6
+2026-10-11,Portsmouth,Championship,1325.1,0.733,2.452,-1.72,8
+2026-10-11,Hull City,Premier League,1440.4,0.918,1.933,-1.014,6
+2026-10-12,Newcastle United,Premier League,1606,1.536,1.494,0.042,6
+2026-10-12,Coventry City,Premier League,1501.8,1.186,1.806,-0.62,6
+2026-10-13,Blackburn Rovers,Championship,1341.7,0.7,2.127,-1.427,10
+2026-10-13,Middlesbrough,Championship,1427.7,1.01,2.049,-1.039,10
+2026-10-13,Bolton Wanderers,Championship,1317.8,0.683,2.66,-1.977,10
+2026-10-13,Charlton Athletic,Championship,1315,0.641,2.303,-1.663,10
+2026-10-13,West Bromwich Albion,Championship,1359.7,0.724,1.979,-1.255,10
+2026-10-13,Wolverhampton Wanderers,Championship,1440.9,1.046,1.822,-0.776,9
+2026-10-13,Birmingham City,Championship,1366.7,0.815,2.079,-1.264,10
+2026-10-13,Watford,Championship,1285.3,0.66,2.8,-2.14,10
+2026-10-13,Swansea City,Championship,1401.2,0.862,2.003,-1.141,10
+2026-10-13,Burnley,Championship,1416.4,0.991,2.021,-1.03,10
+2026-10-13,Cardiff City,Championship,1297.6,0.756,2.7,-1.944,10
+2026-10-13,Millwall,Championship,1394.3,0.845,2.006,-1.161,10
+2026-10-13,Preston North End,Championship,1278,0.693,2.825,-2.132,10
+2026-10-13,Wrexham,Championship,1358.9,0.869,2.503,-1.634,10
+2026-10-13,Stoke City,Championship,1321.4,0.761,2.469,-1.707,10
+2026-10-13,Bristol City,Championship,1344,0.771,2.334,-1.563,10
+2026-10-14,Southampton,Championship,1454.7,1.152,1.998,-0.847,10
+2026-10-14,West Ham United,Championship,1524.9,1.489,1.676,-0.187,10
+2026-10-14,Derby County,Championship,1327.6,0.789,2.473,-1.684,10
+2026-10-14,Norwich City,Championship,1360.2,0.965,2.472,-1.507,10
+2026-10-14,Portsmouth,Championship,1330.8,0.765,2.503,-1.738,9
+2026-10-14,Sheffield United,Championship,1368.4,0.923,2.396,-1.473,10
+2026-10-14,Queens Park Rangers,Championship,1348.9,0.837,2.436,-1.599,10
+2026-10-14,Lincoln City,Championship,1283.3,0.654,2.562,-1.908,10
+2026-10-16,Wolverhampton Wanderers,Championship,1447.6,1.068,1.822,-0.754,10
+2026-10-16,Burnley,Championship,1409.6,0.994,2.069,-1.075,11
+2026-10-17,Newcastle United,Premier League,1599.2,1.502,1.494,0.008,7
+2026-10-17,Blackburn Rovers,Championship,1337.2,0.717,2.209,-1.492,11
+2026-10-17,Aston Villa,Premier League,1636.5,1.41,1.418,-0.008,7
+2026-10-17,Chelsea,Premier League,1641.2,1.67,1.407,0.263,7
+2026-10-17,Everton,Premier League,1584.6,1.213,1.337,-0.124,7
+2026-10-17,Liverpool,Premier League,1694.7,1.682,1.266,0.416,7
+2026-10-17,Southampton,Championship,1451.5,1.093,1.954,-0.861,11
+2026-10-17,West Ham United,Championship,1530,1.442,1.617,-0.175,11
+2026-10-17,Derby County,Championship,1320.3,0.763,2.453,-1.69,11
+2026-10-17,Middlesbrough,Championship,1424.6,1.01,2.096,-1.086,11
+2026-10-17,Bolton Wanderers,Championship,1321,0.669,2.53,-1.86,11
+2026-10-17,Charlton Athletic,Championship,1307,0.633,2.368,-1.735,11
+2026-10-17,West Bromwich Albion,Championship,1364.2,0.749,2.021,-1.271,11
+2026-10-17,Ipswich Town,Premier League,1488.3,1.187,1.887,-0.7,7
+2026-10-17,Birmingham City,Championship,1374.6,0.844,2.045,-1.201,11
+2026-10-17,Manchester City,Premier League,1786.3,1.992,1.15,0.841,7
+2026-10-17,Norwich City,Championship,1352.5,0.929,2.46,-1.531,11
+2026-10-17,Portsmouth,Championship,1338.5,0.759,2.403,-1.644,10
+2026-10-17,Sheffield United,Championship,1375.2,0.918,2.332,-1.414,11
+2026-10-17,Queens Park Rangers,Championship,1341,0.819,2.509,-1.691,11
+2026-10-17,Fulham,Premier League,1572.2,1.321,1.404,-0.083,7
+2026-10-17,Watford,Championship,1293.3,0.675,2.752,-2.077,11
+2026-10-17,Swansea City,Championship,1396.1,0.839,1.956,-1.117,11
+2026-10-17,Lincoln City,Championship,1287.4,0.675,2.583,-1.908,11
+2026-10-17,Hull City,Premier League,1437.5,0.912,1.917,-1.005,7
+2026-10-17,Brentford,Premier League,1620.5,1.61,1.407,0.204,7
+2026-10-17,Cardiff City,Championship,1300.7,0.774,2.705,-1.931,11
+2026-10-17,Millwall,Championship,1391.4,0.857,2.069,-1.212,11
+2026-10-17,Preston North End,Championship,1271.8,0.69,2.942,-2.252,11
+2026-10-17,Wrexham,Championship,1365.2,0.908,2.502,-1.594,11
+2026-10-17,Stoke City,Championship,1328.7,0.758,2.394,-1.636,11
+2026-10-17,Bristol City,Championship,1337.2,0.757,2.339,-1.582,11
+2026-10-18,Manchester United,Premier League,1643.2,1.612,1.348,0.264,7
+2026-10-18,Leeds United,Premier League,1598.1,1.42,1.373,0.047,7
+2026-10-18,Arsenal,Premier League,1775.5,1.711,0.884,0.826,7
+2026-10-18,Nottingham Forest,Premier League,1576.4,1.325,1.379,-0.054,7
+2026-10-18,Crystal Palace,Premier League,1572.9,1.415,1.518,-0.103,7
+2026-10-18,Brighton and Hove Albion,Premier League,1662.2,1.737,1.29,0.447,7
+2026-10-18,Sunderland,Premier League,1511.4,1.027,1.557,-0.529,7
+2026-10-18,Bournemouth,Premier League,1617.7,1.608,1.376,0.233,7
+2026-10-19,Tottenham Hotspur,Premier League,1547.2,1.257,1.46,-0.203,7
+2026-10-19,Coventry City,Premier League,1495.5,1.182,1.808,-0.626,7
+2026-10-20,Wolverhampton Wanderers,Championship,1444.8,1.038,1.81,-0.772,11
+2026-10-20,Portsmouth,Championship,1341.3,0.759,2.352,-1.592,11
+2026-10-23,Nottingham Forest,Premier League,1576.1,1.326,1.359,-0.033,8
+2026-10-23,Middlesbrough,Championship,1434.7,1.073,2.078,-1.005,12
+2026-10-23,Bolton Wanderers,Championship,1310.8,0.67,2.713,-2.043,12
+2026-10-23,Ipswich Town,Premier League,1488.7,1.163,1.877,-0.714,8
+2026-10-24,Arsenal,Premier League,1778.8,1.716,0.878,0.838,8
+2026-10-24,Blackburn Rovers,Championship,1345.1,0.726,2.153,-1.427,12
+2026-10-24,Tottenham Hotspur,Premier League,1560.1,1.258,1.412,-0.154,8
+2026-10-24,Aston Villa,Premier League,1643.9,1.408,1.405,0.003,8
+2026-10-24,Chelsea,Premier League,1628.3,1.606,1.4,0.206,8
+2026-10-24,Coventry City,Premier League,1489.6,1.157,1.775,-0.618,8
+2026-10-24,Everton,Premier League,1581.3,1.197,1.334,-0.137,8
+2026-10-24,Southampton,Championship,1459.9,1.142,1.959,-0.817,12
+2026-10-24,West Ham United,Championship,1521.6,1.448,1.693,-0.245,12
+2026-10-24,Derby County,Championship,1322.3,0.758,2.408,-1.65,12
+2026-10-24,Charlton Athletic,Championship,1297.4,0.625,2.423,-1.798,12
+2026-10-24,West Bromwich Albion,Championship,1363.8,0.745,2.023,-1.278,12
+2026-10-24,Wolverhampton Wanderers,Championship,1447.4,1.015,1.786,-0.771,12
+2026-10-24,Birmingham City,Championship,1368.5,0.811,2.014,-1.203,12
+2026-10-24,Manchester City,Premier League,1779,1.958,1.14,0.818,8
+2026-10-24,Norwich City,Championship,1362.1,0.958,2.448,-1.49,12
+2026-10-24,Portsmouth,Championship,1347,0.773,2.342,-1.569,12
+2026-10-24,Sheffield United,Championship,1373.1,0.899,2.311,-1.412,12
+2026-10-24,Queens Park Rangers,Championship,1352.5,0.88,2.436,-1.556,12
+2026-10-24,Fulham,Premier League,1578.1,1.29,1.366,-0.076,8
+2026-10-24,Watford,Championship,1290.6,0.66,2.667,-2.007,12
+2026-10-24,Swansea City,Championship,1384.6,0.825,2.132,-1.307,12
+2026-10-24,Lincoln City,Championship,1304.1,0.728,2.522,-1.794,12
+2026-10-24,Burnley,Championship,1397.6,0.975,2.179,-1.204,12
+2026-10-24,Cardiff City,Championship,1306.8,0.764,2.602,-1.839,12
+2026-10-24,Millwall,Championship,1385.7,0.846,2.088,-1.241,12
+2026-10-24,Preston North End,Championship,1272.2,0.689,2.917,-2.228,12
+2026-10-24,Wrexham,Championship,1357.2,0.882,2.525,-1.643,12
+2026-10-24,Stoke City,Championship,1327.6,0.737,2.338,-1.601,12
+2026-10-24,Bristol City,Championship,1338.2,0.737,2.268,-1.531,12
+2026-10-25,Manchester United,Premier League,1629.9,1.572,1.371,0.201,8
+2026-10-25,Leeds United,Premier League,1597.8,1.384,1.348,0.036,8
+2026-10-25,Newcastle United,Premier League,1609.3,1.497,1.472,0.025,8
+2026-10-25,Liverpool,Premier League,1701.2,1.661,1.239,0.422,8
+2026-10-25,Crystal Palace,Premier League,1562.8,1.389,1.508,-0.119,8
+2026-10-25,Brighton and Hove Albion,Premier League,1655.8,1.708,1.28,0.428,8
+2026-10-25,Sunderland,Premier League,1511.6,1.009,1.518,-0.509,8
+2026-10-25,Hull City,Premier League,1439.4,0.912,1.883,-0.971,8
+2026-10-25,Bournemouth,Premier League,1631,1.637,1.342,0.295,8
+2026-10-25,Brentford,Premier League,1618.6,1.579,1.404,0.175,8
+2026-10-30,Sheffield United,Championship,1377.6,0.879,2.237,-1.357,13
+2026-10-30,Wrexham,Championship,1352.7,0.855,2.475,-1.62,13
+2026-10-31,Manchester United,Premier League,1622.6,1.547,1.392,0.155,9
+2026-10-31,Leeds United,Premier League,1591.4,1.364,1.345,0.019,9
+2026-10-31,Blackburn Rovers,Championship,1337.3,0.716,2.281,-1.565,13
+2026-10-31,Tottenham Hotspur,Premier League,1567.4,1.301,1.387,-0.086,9
+2026-10-31,Aston Villa,Premier League,1641.7,1.415,1.429,-0.014,9
+2026-10-31,Chelsea,Premier League,1635.5,1.627,1.375,0.252,9
+2026-10-31,Coventry City,Premier League,1497.4,1.159,1.782,-0.623,9
+2026-10-31,Nottingham Forest,Premier League,1570,1.303,1.338,-0.035,9
+2026-10-31,Southampton,Championship,1465.4,1.181,1.948,-0.767,13
+2026-10-31,West Ham United,Championship,1507.4,1.41,1.767,-0.357,13
+2026-10-31,Derby County,Championship,1315.7,0.756,2.521,-1.765,13
+2026-10-31,Middlesbrough,Championship,1439.6,1.088,2.031,-0.944,13
+2026-10-31,Bolton Wanderers,Championship,1304.1,0.679,2.798,-2.119,13
+2026-10-31,Crystal Palace,Premier League,1555.5,1.366,1.562,-0.195,9
+2026-10-31,Charlton Athletic,Championship,1292.5,0.611,2.456,-1.845,13
+2026-10-31,West Bromwich Albion,Championship,1378,0.78,1.975,-1.195,13
+2026-10-31,Brighton and Hove Albion,Premier League,1664.8,1.693,1.251,0.442,9
+2026-10-31,Wolverhampton Wanderers,Championship,1452.2,1.036,1.758,-0.723,13
+2026-10-31,Ipswich Town,Premier League,1489,1.16,1.869,-0.709,9
+2026-10-31,Birmingham City,Championship,1377.7,0.837,2.004,-1.167,13
+2026-10-31,Manchester City,Premier League,1770,1.909,1.128,0.782,9
+2026-10-31,Norwich City,Championship,1365.8,0.975,2.488,-1.514,13
+2026-10-31,Portsmouth,Championship,1349,0.75,2.242,-1.492,13
+2026-10-31,Queens Park Rangers,Championship,1346.9,0.873,2.513,-1.64,13
+2026-10-31,Fulham,Premier League,1580.3,1.314,1.376,-0.061,9
+2026-10-31,Sunderland,Premier League,1503.9,1.016,1.526,-0.51,9
+2026-10-31,Watford,Championship,1287,0.67,2.709,-2.039,13
+2026-10-31,Swansea City,Championship,1392.5,0.868,2.085,-1.218,13
+2026-10-31,Lincoln City,Championship,1291.9,0.72,2.621,-1.901,13
+2026-10-31,Hull City,Premier League,1439,0.908,1.878,-0.97,9
+2026-10-31,Burnley,Championship,1395.5,0.933,2.114,-1.181,13
+2026-10-31,Bournemouth,Premier League,1637.4,1.631,1.321,0.31,9
+2026-10-31,Brentford,Premier League,1624.8,1.555,1.38,0.175,9
+2026-10-31,Cardiff City,Championship,1302,0.755,2.668,-1.913,13
+2026-10-31,Millwall,Championship,1392.4,0.885,2.08,-1.195,13
+2026-10-31,Preston North End,Championship,1266.3,0.672,2.925,-2.253,13
+2026-10-31,Stoke City,Championship,1333.5,0.737,2.276,-1.539,13
+2026-10-31,Bristol City,Championship,1345,0.757,2.289,-1.532,13
+2026-11-01,Arsenal,Premier League,1784.7,1.711,0.873,0.838,9
+2026-11-01,Liverpool,Premier League,1695.3,1.654,1.237,0.417,9
+2026-11-02,Newcastle United,Premier League,1601.7,1.482,1.5,-0.018,9
+2026-11-02,Everton,Premier League,1589,1.218,1.317,-0.1,9
+2026-11-03,Blackburn Rovers,Championship,1330,0.712,2.322,-1.611,14
+2026-11-03,Southampton,Championship,1465.1,1.173,1.947,-0.774,14
+2026-11-03,Derby County,Championship,1303.8,0.737,2.658,-1.921,14
+2026-11-03,Bolton Wanderers,Championship,1311.1,0.682,2.74,-2.058,14
+2026-11-03,Charlton Athletic,Championship,1285.5,0.6,2.473,-1.873,14
+2026-11-03,West Bromwich Albion,Championship,1378.3,0.778,1.957,-1.179,14
+2026-11-03,Birmingham City,Championship,1386.5,0.872,1.976,-1.104,14
+2026-11-03,Norwich City,Championship,1377.7,1.028,2.428,-1.4,14
+2026-11-03,Portsmouth,Championship,1357.3,0.787,2.257,-1.47,14
+2026-11-03,Sheffield United,Championship,1382.9,0.915,2.303,-1.389,14
+2026-11-03,Queens Park Rangers,Championship,1346.6,0.87,2.5,-1.63,14
+2026-11-03,Watford,Championship,1291.8,0.669,2.661,-1.991,14
+2026-11-03,Swansea City,Championship,1384.1,0.864,2.163,-1.299,14
+2026-11-03,Lincoln City,Championship,1285.5,0.703,2.619,-1.916,14
+2026-11-03,Burnley,Championship,1395.9,0.935,2.122,-1.187,14
+2026-11-03,Millwall,Championship,1383.6,0.871,2.163,-1.292,14
+2026-11-03,Preston North End,Championship,1261,0.69,3.032,-2.342,14
+2026-11-03,Stoke City,Championship,1340.8,0.755,2.277,-1.522,14
+2026-11-04,West Ham United,Championship,1505.2,1.432,1.846,-0.413,14
+2026-11-04,Middlesbrough,Championship,1430.2,1.064,2.083,-1.02,14
+2026-11-04,Wolverhampton Wanderers,Championship,1457.6,1.049,1.763,-0.714,14
+2026-11-04,Cardiff City,Championship,1304.2,0.788,2.708,-1.92,14
+2026-11-04,Wrexham,Championship,1362.1,0.877,2.421,-1.544,14
+2026-11-04,Bristol City,Championship,1339.6,0.765,2.336,-1.572,14
+2026-11-06,Coventry City,Premier League,1492.3,1.177,1.816,-0.639,10
+2026-11-06,Everton,Premier League,1594.1,1.231,1.327,-0.096,10
+2026-11-06,Derby County,Championship,1311.2,0.764,2.668,-1.904,15
+2026-11-06,Bolton Wanderers,Championship,1303.7,0.684,2.839,-2.154,15
+2026-11-07,Leeds United,Premier League,1595.8,1.384,1.344,0.04,10
+2026-11-07,Arsenal,Premier League,1785.7,1.666,0.869,0.797,10
+2026-11-07,Newcastle United,Premier League,1602.5,1.477,1.48,-0.004,10
+2026-11-07,Blackburn Rovers,Championship,1337.8,0.728,2.277,-1.549,15
+2026-11-07,Tottenham Hotspur,Premier League,1563,1.288,1.395,-0.107,10
+2026-11-07,Nottingham Forest,Premier League,1582.2,1.345,1.357,-0.012,10
+2026-11-07,Southampton,Championship,1456.9,1.13,1.963,-0.832,15
+2026-11-07,West Ham United,Championship,1497.4,1.399,1.881,-0.482,15
+2026-11-07,Middlesbrough,Championship,1429,1.029,2.045,-1.016,15
+2026-11-07,Charlton Athletic,Championship,1292,0.618,2.479,-1.861,15
+2026-11-07,West Bromwich Albion,Championship,1386.8,0.811,1.931,-1.12,15
+2026-11-07,Wolverhampton Wanderers,Championship,1457.1,1.037,1.757,-0.72,15
+2026-11-07,Birmingham City,Championship,1391.3,0.883,1.974,-1.092,15
+2026-11-07,Manchester City,Premier League,1757.7,1.938,1.165,0.773,10
+2026-11-07,Norwich City,Championship,1390.8,1.109,2.374,-1.265,15
+2026-11-07,Portsmouth,Championship,1349.8,0.783,2.307,-1.524,15
+2026-11-07,Sheffield United,Championship,1376.5,0.913,2.363,-1.45,15
+2026-11-07,Queens Park Rangers,Championship,1350.4,0.88,2.512,-1.632,15
+2026-11-07,Fulham,Premier League,1579.4,1.295,1.368,-0.074,10
+2026-11-07,Watford,Championship,1293,0.659,2.581,-1.922,15
+2026-11-07,Swansea City,Championship,1379.4,0.863,2.187,-1.324,15
+2026-11-07,Lincoln City,Championship,1280.7,0.707,2.655,-1.948,15
+2026-11-07,Hull City,Premier League,1438,0.912,1.846,-0.934,10
+2026-11-07,Burnley,Championship,1389.5,0.988,2.301,-1.314,15
+2026-11-07,Cardiff City,Championship,1310.6,0.853,2.857,-2.003,15
+2026-11-07,Millwall,Championship,1375,0.859,2.255,-1.396,15
+2026-11-07,Preston North End,Championship,1269.2,0.693,2.914,-2.22,15
+2026-11-07,Wrexham,Championship,1362.6,0.875,2.393,-1.519,15
+2026-11-07,Stoke City,Championship,1348.2,0.773,2.271,-1.498,15
+2026-11-07,Bristol City,Championship,1326.5,0.744,2.508,-1.764,15
+2026-11-08,Manchester United,Premier League,1621.7,1.649,1.487,0.162,10
+2026-11-08,Aston Villa,Premier League,1642.5,1.495,1.507,-0.012,10
+2026-11-08,Chelsea,Premier League,1628.5,1.62,1.423,0.197,10
+2026-11-08,Liverpool,Premier League,1702.5,1.71,1.265,0.444,10
+2026-11-08,Crystal Palace,Premier League,1548.3,1.397,1.612,-0.216,10
+2026-11-08,Brighton and Hove Albion,Premier League,1671.1,1.732,1.252,0.48,10
+2026-11-08,Ipswich Town,Premier League,1484.3,1.181,1.911,-0.73,10
+2026-11-08,Sunderland,Premier League,1510.9,1.051,1.518,-0.467,10
+2026-11-08,Bournemouth,Premier League,1642.1,1.666,1.343,0.323,10
+2026-11-08,Brentford,Premier League,1618.6,1.554,1.41,0.144,10
+2026-11-21,Leeds United,Premier League,1609.3,1.445,1.323,0.122,11
+2026-11-21,Arsenal,Premier League,1783.8,1.68,0.889,0.792,11
+2026-11-21,Newcastle United,Premier League,1604.4,1.512,1.494,0.018,11
+2026-11-21,Tottenham Hotspur,Premier League,1568.3,1.306,1.38,-0.074,11
+2026-11-21,Aston Villa,Premier League,1639.4,1.451,1.472,-0.02,11
+2026-11-21,Chelsea,Premier League,1615,1.586,1.477,0.108,11
+2026-11-21,Coventry City,Premier League,1498,1.206,1.835,-0.629,11
+2026-11-21,Nottingham Forest,Premier League,1576.4,1.348,1.38,-0.032,11
+2026-11-21,Southampton,Championship,1461,1.123,1.927,-0.804,16
+2026-11-21,West Ham United,Championship,1493.2,1.344,1.895,-0.551,16
+2026-11-21,Derby County,Championship,1307.2,0.752,2.659,-1.907,16
+2026-11-21,Middlesbrough,Championship,1433.9,1.029,2.006,-0.977,16
+2026-11-21,Bolton Wanderers,Championship,1303.3,0.684,2.825,-2.142,16
+2026-11-21,Crystal Palace,Premier League,1542.5,1.402,1.642,-0.24,11
+2026-11-21,Charlton Athletic,Championship,1289.5,0.62,2.47,-1.85,16
+2026-11-21,West Bromwich Albion,Championship,1387.9,0.827,1.96,-1.134,16
+2026-11-21,Wolverhampton Wanderers,Championship,1459.6,1.039,1.773,-0.733,16
+2026-11-21,Ipswich Town,Premier League,1479,1.162,1.927,-0.765,11
+2026-11-21,Birmingham City,Championship,1385.7,0.866,1.98,-1.114,16
+2026-11-21,Manchester City,Premier League,1754.1,1.924,1.167,0.757,11
+2026-11-21,Norwich City,Championship,1394.4,1.104,2.373,-1.269,16
+2026-11-21,Portsmouth,Championship,1350.2,0.78,2.306,-1.526,16
+2026-11-21,Sheffield United,Championship,1383,0.953,2.315,-1.362,16
+2026-11-21,Queens Park Rangers,Championship,1358,0.877,2.434,-1.556,16
+2026-11-21,Fulham,Premier League,1583.1,1.309,1.371,-0.062,11
+2026-11-21,Sunderland,Premier League,1514.1,1.031,1.48,-0.449,11
+2026-11-21,Watford,Championship,1286.4,0.648,2.702,-2.054,16
+2026-11-21,Swansea City,Championship,1378.3,0.882,2.244,-1.362,16
+2026-11-21,Lincoln City,Championship,1273.6,0.683,2.619,-1.936,16
+2026-11-21,Bournemouth,Premier League,1647.9,1.692,1.344,0.347,11
+2026-11-21,Cardiff City,Championship,1307,0.85,2.833,-1.983,16
+2026-11-21,Millwall,Championship,1367.4,0.832,2.249,-1.417,16
+2026-11-21,Preston North End,Championship,1273.4,0.694,2.781,-2.087,16
+2026-11-21,Wrexham,Championship,1368.4,0.869,2.338,-1.469,16
+2026-11-21,Stoke City,Championship,1353.8,0.773,2.221,-1.449,16
+2026-11-21,Bristol City,Championship,1321.6,0.731,2.511,-1.78,16
+2026-11-22,Manchester United,Premier League,1615.1,1.615,1.551,0.064,11
+2026-11-22,Blackburn Rovers,Championship,1339.8,0.746,2.302,-1.556,16
+2026-11-22,Liverpool,Premier League,1709.2,1.792,1.245,0.547,11
+2026-11-22,Brighton and Hove Albion,Premier League,1658.1,1.709,1.278,0.431,11
+2026-11-22,Hull City,Premier League,1450.9,0.938,1.835,-0.897,11
+2026-11-22,Burnley,Championship,1387.5,0.992,2.344,-1.352,16
+2026-11-23,Everton,Premier League,1585.8,1.221,1.382,-0.162,11
+2026-11-23,Brentford,Premier League,1626.8,1.611,1.391,0.22,11
+2026-11-24,Southampton,Championship,1460.8,1.111,1.915,-0.804,17
+2026-11-24,West Ham United,Championship,1486,1.301,1.901,-0.601,17
+2026-11-24,Derby County,Championship,1302.6,0.742,2.712,-1.97,17
+2026-11-24,Middlesbrough,Championship,1437.8,1.042,2.02,-0.978,17
+2026-11-24,Charlton Athletic,Championship,1298,0.661,2.44,-1.779,17
+2026-11-24,Wolverhampton Wanderers,Championship,1464.2,1.063,1.754,-0.691,17
+2026-11-24,Norwich City,Championship,1392.6,1.084,2.367,-1.283,17
+2026-11-24,Portsmouth,Championship,1357.5,0.781,2.225,-1.445,17
+2026-11-24,Sheffield United,Championship,1383.2,0.947,2.292,-1.345,17
+2026-11-24,Queens Park Rangers,Championship,1359.8,0.874,2.387,-1.513,17
+2026-11-24,Swansea City,Championship,1374.4,0.886,2.267,-1.381,17
+2026-11-24,Lincoln City,Championship,1263.3,0.672,2.821,-2.149,17
+2026-11-24,Cardiff City,Championship,1292.5,0.82,2.999,-2.179,17
+2026-11-24,Preston North End,Championship,1287.9,0.738,2.695,-1.957,17
+2026-11-24,Wrexham,Championship,1368.8,0.868,2.337,-1.469,17
+2026-11-24,Bristol City,Championship,1321.2,0.731,2.51,-1.778,17
+2026-11-25,Blackburn Rovers,Championship,1346.1,0.743,2.251,-1.508,17
+2026-11-25,Bolton Wanderers,Championship,1294.7,0.686,2.925,-2.239,17
+2026-11-25,West Bromwich Albion,Championship,1396.5,0.855,1.966,-1.11,17
+2026-11-25,Birmingham City,Championship,1396.6,0.882,1.926,-1.044,17
+2026-11-25,Watford,Championship,1280.1,0.633,2.688,-2.055,17
+2026-11-25,Burnley,Championship,1376.7,0.964,2.384,-1.42,17
+2026-11-25,Millwall,Championship,1362.4,0.829,2.277,-1.448,17
+2026-11-25,Stoke City,Championship,1358.8,0.785,2.219,-1.434,17
+2026-11-27,Chelsea,Premier League,1609.5,1.595,1.496,0.099,12
+2026-11-27,Nottingham Forest,Premier League,1581.8,1.361,1.384,-0.023,12
+2026-11-27,Southampton,Championship,1467.5,1.116,1.866,-0.75,18
+2026-11-27,Middlesbrough,Championship,1431.2,1.011,2.02,-1.009,18
+2026-11-28,Manchester United,Premier League,1602,1.598,1.591,0.007,12
+2026-11-28,Leeds United,Premier League,1614.8,1.468,1.305,0.163,12
+2026-11-28,Blackburn Rovers,Championship,1350.1,0.737,2.21,-1.473,18
+2026-11-28,Aston Villa,Premier League,1637.9,1.448,1.456,-0.008,12
+2026-11-28,Coventry City,Premier League,1492.6,1.188,1.862,-0.673,12
+2026-11-28,West Ham United,Championship,1488.9,1.252,1.841,-0.589,18
+2026-11-28,Derby County,Championship,1301,0.715,2.638,-1.923,18
+2026-11-28,Bolton Wanderers,Championship,1307.8,0.728,2.913,-2.185,18
+2026-11-28,Charlton Athletic,Championship,1294,0.644,2.405,-1.761,18
+2026-11-28,West Bromwich Albion,Championship,1400.2,0.834,1.908,-1.074,18
+2026-11-28,Wolverhampton Wanderers,Championship,1462,1.019,1.713,-0.694,18
+2026-11-28,Ipswich Town,Premier League,1480.5,1.148,1.919,-0.771,12
+2026-11-28,Birmingham City,Championship,1383.5,0.88,2.048,-1.168,18
+2026-11-28,Norwich City,Championship,1392,1.058,2.332,-1.274,18
+2026-11-28,Portsmouth,Championship,1352.8,0.752,2.171,-1.419,18
+2026-11-28,Sheffield United,Championship,1384,0.931,2.246,-1.316,18
+2026-11-28,Queens Park Rangers,Championship,1359,0.855,2.341,-1.486,18
+2026-11-28,Watford,Championship,1281.7,0.618,2.598,-1.98,18
+2026-11-28,Lincoln City,Championship,1265.8,0.652,2.676,-2.025,18
+2026-11-28,Burnley,Championship,1383.6,0.95,2.295,-1.345,18
+2026-11-28,Brentford,Premier League,1640,1.649,1.373,0.276,12
+2026-11-28,Millwall,Championship,1355.4,0.799,2.245,-1.446,18
+2026-11-28,Preston North End,Championship,1288.5,0.728,2.636,-1.908,18
+2026-11-28,Wrexham,Championship,1373.4,0.846,2.249,-1.403,18
+2026-11-28,Stoke City,Championship,1355.9,0.761,2.141,-1.379,18
+2026-11-28,Bristol City,Championship,1317.6,0.71,2.447,-1.737,18
+2026-11-29,Arsenal,Premier League,1782.1,1.677,0.885,0.792,12
+2026-11-29,Newcastle United,Premier League,1612.4,1.489,1.45,0.039,12
+2026-11-29,Tottenham Hotspur,Premier League,1577.8,1.3,1.343,-0.043,12
+2026-11-29,Everton,Premier League,1586.7,1.192,1.354,-0.162,12
+2026-11-29,Liverpool,Premier League,1708.2,1.758,1.218,0.54,12
+2026-11-29,Crystal Palace,Premier League,1533.9,1.37,1.654,-0.284,12
+2026-11-29,Brighton and Hove Albion,Premier League,1650.1,1.655,1.256,0.399,12
+2026-11-29,Manchester City,Premier League,1755.7,1.906,1.158,0.748,12
+2026-11-29,Fulham,Premier League,1577,1.287,1.36,-0.074,12
+2026-11-29,Sunderland,Premier League,1504.7,1.004,1.474,-0.47,12
+2026-11-29,Swansea City,Championship,1380.6,0.887,2.176,-1.289,18
+2026-11-29,Hull City,Premier League,1459.6,0.945,1.793,-0.848,12
+2026-11-29,Bournemouth,Premier League,1654,1.685,1.326,0.358,12
+2026-11-29,Cardiff City,Championship,1286.3,0.79,3.015,-2.225,18
+2026-12-01,Coventry City,Premier League,1499.5,1.183,1.816,-0.634,13
+2026-12-01,Ipswich Town,Premier League,1473.6,1.131,1.928,-0.798,13
+2026-12-02,Manchester United,Premier League,1597.3,1.572,1.577,-0.004,13
+2026-12-02,Leeds United,Premier League,1610.6,1.429,1.277,0.152,13
+2026-12-02,Arsenal,Premier League,1780.9,1.699,0.887,0.813,13
+2026-12-02,Newcastle United,Premier League,1617.1,1.492,1.443,0.049,13
+2026-12-02,Aston Villa,Premier League,1641.9,1.451,1.468,-0.017,13
+2026-12-02,Chelsea,Premier League,1613.1,1.567,1.469,0.098,13
+2026-12-02,Everton,Premier League,1582.7,1.202,1.359,-0.156,13
+2026-12-02,Liverpool,Premier League,1710.3,1.771,1.22,0.552,13
+2026-12-02,Nottingham Forest,Premier League,1581,1.329,1.38,-0.051,13
+2026-12-02,Crystal Palace,Premier League,1530.3,1.365,1.649,-0.284,13
+2026-12-02,Brighton and Hove Albion,Premier League,1651.3,1.63,1.234,0.396,13
+2026-12-02,Manchester City,Premier League,1759.8,1.885,1.14,0.745,13
+2026-12-02,Sunderland,Premier League,1502.6,1.007,1.487,-0.48,13
+2026-12-02,Hull City,Premier League,1460.4,0.956,1.776,-0.821,13
+2026-12-02,Bournemouth,Premier League,1652.7,1.655,1.306,0.349,13
+2026-12-02,Brentford,Premier League,1641.2,1.633,1.376,0.258,13
+2026-12-03,Tottenham Hotspur,Premier League,1576.5,1.28,1.337,-0.056,13
+2026-12-03,Fulham,Premier League,1578.2,1.28,1.339,-0.059,13
+2026-12-04,West Ham United,Championship,1488.3,1.226,1.819,-0.593,19
+2026-12-04,Sheffield United,Championship,1384.6,0.916,2.192,-1.276,19
+2026-12-05,Manchester United,Premier League,1602.3,1.587,1.581,0.006,14
+2026-12-05,Leeds United,Premier League,1613.4,1.41,1.271,0.139,14
+2026-12-05,Blackburn Rovers,Championship,1341.8,0.723,2.262,-1.539,19
+2026-12-05,Aston Villa,Premier League,1639,1.469,1.48,-0.011,14
+2026-12-05,Chelsea,Premier League,1624.5,1.608,1.43,0.178,14
+2026-12-05,Coventry City,Premier League,1494.5,1.185,1.833,-0.648,14
+2026-12-05,Liverpool,Premier League,1699,1.723,1.25,0.473,14
+2026-12-05,Nottingham Forest,Premier League,1581,1.325,1.37,-0.045,14
+2026-12-05,Southampton,Championship,1458.9,1.1,1.942,-0.842,19
+2026-12-05,Derby County,Championship,1304.1,0.711,2.562,-1.851,19
+2026-12-05,Middlesbrough,Championship,1428,0.978,2,-1.022,19
+2026-12-05,Bolton Wanderers,Championship,1316.1,0.745,2.86,-2.115,19
+2026-12-05,Crystal Palace,Premier League,1533.2,1.375,1.667,-0.292,14
+2026-12-05,Charlton Athletic,Championship,1300.3,0.651,2.368,-1.717,19
+2026-12-05,West Bromwich Albion,Championship,1409.7,0.845,1.858,-1.013,19
+2026-12-05,Brighton and Hove Albion,Premier League,1651.3,1.621,1.232,0.389,14
+2026-12-05,Wolverhampton Wanderers,Championship,1470.6,1.064,1.694,-0.63,19
+2026-12-05,Ipswich Town,Premier League,1470.8,1.125,1.901,-0.776,14
+2026-12-05,Birmingham City,Championship,1377.1,0.866,2.07,-1.204,19
+2026-12-05,Manchester City,Premier League,1759,1.898,1.15,0.748,14
+2026-12-05,Norwich City,Championship,1390.5,1.032,2.303,-1.271,19
+2026-12-05,Portsmouth,Championship,1343.3,0.735,2.208,-1.473,19
+2026-12-05,Queens Park Rangers,Championship,1354.1,0.83,2.308,-1.478,19
+2026-12-05,Watford,Championship,1275.8,0.612,2.615,-2.003,19
+2026-12-05,Swansea City,Championship,1389.7,0.937,2.215,-1.278,19
+2026-12-05,Lincoln City,Championship,1260.7,0.658,2.738,-2.08,19
+2026-12-05,Hull City,Premier League,1475.2,0.965,1.725,-0.76,14
+2026-12-05,Bournemouth,Premier League,1638,1.611,1.322,0.289,14
+2026-12-05,Brentford,Premier League,1642,1.649,1.386,0.263,14
+2026-12-05,Cardiff City,Championship,1290.8,0.813,3.064,-2.251,19
+2026-12-05,Millwall,Championship,1361.3,0.806,2.23,-1.424,19
+2026-12-05,Wrexham,Championship,1374.9,0.843,2.213,-1.37,19
+2026-12-05,Stoke City,Championship,1360.7,0.753,2.086,-1.333,19
+2026-12-05,Bristol City,Championship,1308.4,0.72,2.576,-1.856,19
+2026-12-06,Arsenal,Premier League,1778.7,1.688,0.897,0.791,14
+2026-12-06,Newcastle United,Premier League,1608.2,1.467,1.45,0.017,14
+2026-12-06,Tottenham Hotspur,Premier League,1578.8,1.297,1.329,-0.033,14
+2026-12-06,Everton,Premier League,1581.5,1.235,1.384,-0.149,14
+2026-12-06,Fulham,Premier League,1579.5,1.304,1.376,-0.072,14
+2026-12-06,Sunderland,Premier League,1511.5,1.011,1.46,-0.45,14
+2026-12-06,Burnley,Championship,1381,0.927,2.281,-1.354,19
+2026-12-06,Preston North End,Championship,1291.2,0.722,2.566,-1.844,19
+2026-12-08,Blackburn Rovers,Championship,1341.5,0.735,2.292,-1.557,20
+2026-12-08,West Ham United,Championship,1476.1,1.184,1.858,-0.674,20
+2026-12-08,Middlesbrough,Championship,1440.3,0.994,1.922,-0.928,20
+2026-12-08,Bolton Wanderers,Championship,1324.4,0.76,2.8,-2.04,20
+2026-12-08,Charlton Athletic,Championship,1294.9,0.637,2.381,-1.744,20
+2026-12-08,West Bromwich Albion,Championship,1406.8,0.828,1.859,-1.032,20
+2026-12-08,Wolverhampton Wanderers,Championship,1475.8,1.052,1.657,-0.605,20
+2026-12-08,Birmingham City,Championship,1374.4,0.888,2.163,-1.275,20
+2026-12-08,Norwich City,Championship,1390.9,1.045,2.339,-1.295,20
+2026-12-08,Sheffield United,Championship,1385.4,0.936,2.236,-1.3,20
+2026-12-08,Queens Park Rangers,Championship,1348.9,0.815,2.29,-1.475,20
+2026-12-08,Watford,Championship,1278.5,0.64,2.683,-2.043,20
+2026-12-08,Swansea City,Championship,1381.4,0.915,2.254,-1.34,20
+2026-12-08,Cardiff City,Championship,1293.8,0.812,2.995,-2.183,20
+2026-12-08,Millwall,Championship,1360.5,0.818,2.268,-1.45,20
+2026-12-08,Wrexham,Championship,1380.3,0.849,2.169,-1.32,20
+2026-12-09,Southampton,Championship,1456.5,1.075,1.93,-0.855,20
+2026-12-09,Derby County,Championship,1312.7,0.734,2.505,-1.771,20
+2026-12-09,Portsmouth,Championship,1349.6,0.732,2.154,-1.422,20
+2026-12-09,Lincoln City,Championship,1271.8,0.673,2.66,-1.988,20
+2026-12-09,Burnley,Championship,1383.4,0.923,2.232,-1.31,20
+2026-12-09,Preston North End,Championship,1284.9,0.704,2.554,-1.851,20
+2026-12-09,Stoke City,Championship,1351,0.737,2.133,-1.396,20
+2026-12-09,Bristol City,Championship,1299.9,0.703,2.656,-1.953,20

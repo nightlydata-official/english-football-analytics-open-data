@@ -1,0 +1,103 @@
+who,name,club,competition,kind,stat,milestone,value,target,to_go,status,reached_on,significance,counted_from_season,whole_career,url
+player,Callum Wilson,Brentford,Premier League,career,goals,100 Premier League goals,97,100,3,upcoming,,82,2010,false,https://matchdaynightly.com/milestones
+manager,Mauricio Pochettino,Manchester United,Premier League,career,p,300 Premier League matches as a manager,298,300,2,upcoming,,74,2010,false,https://matchdaynightly.com/milestones
+club,Southampton,Southampton,Championship,streak,home_unbeaten,20 home unbeaten,20,,,active,2026-12-09,72,1993,false,https://matchdaynightly.com/milestones
+manager,Unai Emery,Aston Villa,Premier League,career,p,200 Premier League matches as a manager,201,200,0,reached,2026-12-02,70,2010,false,https://matchdaynightly.com/milestones
+player,Virgil van Dijk,Liverpool,Premier League,club,apps,300 Premier League appearances for the club,298,300,2,upcoming,,64,2010,false,https://matchdaynightly.com/milestones
+player,Kai Havertz,Arsenal,Premier League,career,goals,50 Premier League goals,47,50,3,upcoming,,62,2010,true,https://matchdaynightly.com/milestones
+player,Yoane Wissa,Newcastle United,Premier League,career,goals,50 Premier League goals,47,50,3,upcoming,,62,2010,true,https://matchdaynightly.com/milestones
+player,James Maddison,Tottenham Hotspur,Premier League,career,assists,50 Premier League assists,48,50,2,upcoming,,61,2010,true,https://matchdaynightly.com/milestones
+player,Jefferson Lerma,Crystal Palace,Premier League,career,apps,200 Premier League appearances,202,200,0,reached,2026-11-29,60,2010,true,https://matchdaynightly.com/milestones
+player,Max Dowman,Arsenal,Premier League,record,youngest_scorer_all,Youngest Premier League goalscorer in our data (since 2010/11),5917,,,active,2026-03-14,60,2010,false,https://matchdaynightly.com/milestones
+player,James Milner,Brighton and Hove Albion,Premier League,record,oldest_scorer_all,Oldest Premier League goalscorer in our data (since 2010/11),14484,,,active,2025-08-31,60,2010,false,https://matchdaynightly.com/milestones
+player,Ethan Nwaneri,Arsenal,Premier League,record,youngest_player_all,Youngest Premier League player in our data (since 2010/11),5660,,,active,2022-09-18,60,2010,false,https://matchdaynightly.com/milestones
+player,Mark Schwarzer,Chelsea,Premier League,record,oldest_player_all,Oldest Premier League player in our data (since 2010/11),15178,,,active,2014-04-27,60,2010,false,https://matchdaynightly.com/milestones
+manager,Oliver Glasner,Nottingham Forest,Premier League,career,p,100 Premier League matches as a manager,100,100,0,reached,2026-12-05,55,2010,false,https://matchdaynightly.com/milestones
+club,Aston Villa,Aston Villa,Premier League,streak,unbeaten,10 unbeaten,10,15,5,active,2026-12-05,55,1993,false,https://matchdaynightly.com/milestones
+club,Leeds United,Leeds United,Premier League,streak,home_unbeaten,11 home unbeaten,11,17,6,active,2026-12-05,55,1993,false,https://matchdaynightly.com/milestones
+manager,Daniel Farke,Leeds United,Premier League,career,p,100 Premier League matches as a manager,101,100,0,reached,2026-12-02,55,2010,false,https://matchdaynightly.com/milestones
+manager,Gary O'Neil,Ipswich Town,Premier League,career,p,100 Premier League matches as a manager,101,100,0,reached,2026-12-01,55,2010,false,https://matchdaynightly.com/milestones
+club,Sheffield United,Sheffield United,Championship,streak,scoring,13 scoring,13,18,5,active,2026-12-08,52,1993,false,https://matchdaynightly.com/milestones
+player,Joe Willock,Newcastle United,Premier League,career,apps,200 Premier League appearances,197,200,3,upcoming,,52,2010,true,https://matchdaynightly.com/milestones
+player,Martin Dúbravka,Tottenham Hotspur,Premier League,career,apps,200 Premier League appearances,197,200,3,upcoming,,52,2010,false,https://matchdaynightly.com/milestones
+club,Fulham,Fulham,Premier League,streak,scoring,10 scoring,10,16,6,active,2026-12-06,50,1993,false,https://matchdaynightly.com/milestones
+club,Arsenal,Arsenal,Premier League,streak,unbeaten,9 unbeaten,9,50,41,active,2026-12-06,50,1993,false,https://matchdaynightly.com/milestones
+player,Rodrigo Muniz,Fulham,Premier League,streak,involvement_streak,5 consecutive appearances with a goal or an assist,5,,,active,2026-12-06,50,2026,true,https://matchdaynightly.com/milestones
+club,West Bromwich Albion,West Bromwich Albion,Championship,streak,unbeaten,11 unbeaten,11,18,7,active,2026-12-08,48,1993,false,https://matchdaynightly.com/milestones
+club,Wolverhampton Wanderers,Wolverhampton Wanderers,Championship,streak,unbeaten,11 unbeaten,11,22,11,active,2026-12-08,48,1993,false,https://matchdaynightly.com/milestones
+club,Middlesbrough,Middlesbrough,Championship,streak,home_unbeaten,12 home unbeaten,12,23,11,active,2026-12-05,48,1993,false,https://matchdaynightly.com/milestones
+player,Jamie Vardy,Burnley,Championship,record,oldest_scorer_all,Oldest Championship goalscorer in our data (since 2026/27),14523,,,active,2026-10-16,48,2026,false,https://matchdaynightly.com/milestones
+player,Ryan Kavuma-McQueen,Portsmouth,Championship,record,youngest_scorer_all,Youngest Championship goalscorer in our data (since 2026/27),6442,,,active,2026-08-22,48,2026,false,https://matchdaynightly.com/milestones
+club,Arsenal,Arsenal,Premier League,streak,scoring,9 scoring,9,56,47,active,2026-12-06,45,1993,false,https://matchdaynightly.com/milestones
+club,Crystal Palace,Crystal Palace,Premier League,streak,winless,8 winless,8,16,8,active,2026-12-05,45,1993,false,https://matchdaynightly.com/milestones
+club,Ipswich Town,Ipswich Town,Premier League,streak,winless,8 winless,8,16,8,active,2026-12-05,45,1993,false,https://matchdaynightly.com/milestones
+club,Newcastle United,Newcastle United,Premier League,career,hw,300 Premier League home wins,300,300,0,reached,2026-12-02,45,1993,false,https://matchdaynightly.com/milestones
+club,Arsenal,Arsenal,Premier League,streak,home_unbeaten,9 home unbeaten,9,33,24,active,2026-11-29,45,1993,false,https://matchdaynightly.com/milestones
+player,Boubacar Kamara,Aston Villa,Premier League,career,apps,100 Premier League appearances,101,100,0,reached,2026-11-28,45,2010,true,https://matchdaynightly.com/milestones
+player,Sasa Lukic,Ipswich Town,Premier League,career,apps,100 Premier League appearances,102,100,0,reached,2026-11-28,45,2010,true,https://matchdaynightly.com/milestones
+player,Beto,Everton,Premier League,career,apps,100 Premier League appearances,99,100,1,upcoming,,45,2010,true,https://matchdaynightly.com/milestones
+player,Matz Sels,Nottingham Forest,Premier League,career,apps,100 Premier League appearances,99,100,1,upcoming,,45,2010,false,https://matchdaynightly.com/milestones
+player,Morgan Rogers,Chelsea,Premier League,career,apps,100 Premier League appearances,99,100,1,upcoming,,45,2010,true,https://matchdaynightly.com/milestones
+player,Taiwo Awoniyi,Coventry City,Premier League,career,apps,100 Premier League appearances,99,100,1,upcoming,,45,2010,true,https://matchdaynightly.com/milestones
+player,Wesley Fofana,Chelsea,Premier League,career,apps,100 Premier League appearances,99,100,1,upcoming,,45,2010,true,https://matchdaynightly.com/milestones
+club,West Bromwich Albion,West Bromwich Albion,Championship,streak,scoring,11 scoring,11,31,20,active,2026-12-08,44,1993,false,https://matchdaynightly.com/milestones
+player,Tyrone Mings,Aston Villa,Premier League,career,apps,200 Premier League appearances,195,200,5,upcoming,,44,2010,false,https://matchdaynightly.com/milestones
+player,Jarrad Branthwaite,Everton,Premier League,career,apps,100 Premier League appearances,98,100,2,upcoming,,41,2010,true,https://matchdaynightly.com/milestones
+player,Jérémy Doku,Manchester City,Premier League,career,apps,100 Premier League appearances,98,100,2,upcoming,,41,2010,true,https://matchdaynightly.com/milestones
+player,Lewis Hall,Newcastle United,Premier League,career,apps,100 Premier League appearances,98,100,2,upcoming,,41,2010,true,https://matchdaynightly.com/milestones
+club,Norwich City,Norwich City,Championship,streak,unbeaten,9 unbeaten,9,17,8,active,2026-12-08,40,1993,false,https://matchdaynightly.com/milestones
+player,Erling Haaland,Manchester City,Premier League,streak,scoring_streak,3 consecutive appearances with a goal,3,,,active,2026-12-05,40,2026,true,https://matchdaynightly.com/milestones
+player,Oliver McBurnie,Hull City,Premier League,streak,scoring_streak,3 consecutive appearances with a goal,3,,,active,2026-12-02,40,2026,true,https://matchdaynightly.com/milestones
+player,Dean Henderson,Crystal Palace,Premier League,club,apps,100 Premier League appearances for the club,102,100,0,reached,2026-11-29,40,2010,true,https://matchdaynightly.com/milestones
+player,Erling Haaland,Manchester City,Premier League,season,goals,10 Premier League goals this season,12,10,0,reached,2026-11-29,40,2026,true,https://matchdaynightly.com/milestones
+player,Jefferson Lerma,Crystal Palace,Premier League,club,apps,100 Premier League appearances for the club,102,100,0,reached,2026-11-29,40,2010,true,https://matchdaynightly.com/milestones
+player,Boubacar Kamara,Aston Villa,Premier League,club,apps,100 Premier League appearances for the club,101,100,0,reached,2026-11-28,40,2010,true,https://matchdaynightly.com/milestones
+player,Bart Verbruggen,Brighton and Hove Albion,Premier League,season,clean_sheets,10 Premier League clean sheets this season,9,10,1,upcoming,,40,2026,true,https://matchdaynightly.com/milestones
+player,Beto,Everton,Premier League,club,apps,100 Premier League appearances for the club,99,100,1,upcoming,,40,2010,true,https://matchdaynightly.com/milestones
+player,Matz Sels,Nottingham Forest,Premier League,club,apps,100 Premier League appearances for the club,99,100,1,upcoming,,40,2010,false,https://matchdaynightly.com/milestones
+player,Timothy Castagne,Fulham,Premier League,club,apps,100 Premier League appearances for the club,99,100,1,upcoming,,40,2010,true,https://matchdaynightly.com/milestones
+club,Watford,Watford,Championship,career,gf,"1,500 Championship goals",1497,1500,3,upcoming,,38,1993,false,https://matchdaynightly.com/milestones
+player,Jayden Bogle,Leeds United,Premier League,career,apps,100 Premier League appearances,97,100,3,upcoming,,37,2010,true,https://matchdaynightly.com/milestones
+player,Josko Gvardiol,Manchester City,Premier League,career,apps,100 Premier League appearances,97,100,3,upcoming,,37,2010,true,https://matchdaynightly.com/milestones
+player,Justin Kluivert,Bournemouth,Premier League,career,apps,100 Premier League appearances,97,100,3,upcoming,,37,2010,true,https://matchdaynightly.com/milestones
+player,Mohammed Kudus,Tottenham Hotspur,Premier League,career,apps,100 Premier League appearances,97,100,3,upcoming,,37,2010,true,https://matchdaynightly.com/milestones
+club,Bolton Wanderers,Bolton Wanderers,Championship,streak,scoring,9 scoring,9,25,16,active,2026-12-08,36,1993,false,https://matchdaynightly.com/milestones
+club,Norwich City,Norwich City,Championship,streak,scoring,9 scoring,9,30,21,active,2026-12-08,36,1993,false,https://matchdaynightly.com/milestones
+player,Jarrad Branthwaite,Everton,Premier League,club,apps,100 Premier League appearances for the club,98,100,2,upcoming,,36,2010,true,https://matchdaynightly.com/milestones
+player,Jérémy Doku,Manchester City,Premier League,club,apps,100 Premier League appearances for the club,98,100,2,upcoming,,36,2010,true,https://matchdaynightly.com/milestones
+club,Fulham,Fulham,Premier League,streak,away_unbeaten,5 away unbeaten,5,9,4,active,2026-12-06,35,1993,false,https://matchdaynightly.com/milestones
+club,Fulham,Fulham,Premier League,streak,winless,6 winless,6,13,7,active,2026-12-06,35,1993,false,https://matchdaynightly.com/milestones
+club,Arsenal,Arsenal,Premier League,streak,away_unbeaten,5 away unbeaten,5,28,23,active,2026-12-06,35,1993,false,https://matchdaynightly.com/milestones
+club,Brighton and Hove Albion,Brighton and Hove Albion,Premier League,streak,not_scoring,4 not scoring,4,7,3,active,2026-12-05,35,1993,false,https://matchdaynightly.com/milestones
+club,Hull City,Hull City,Premier League,streak,home_unbeaten,7 home unbeaten,7,9,2,active,2026-12-02,35,1993,false,https://matchdaynightly.com/milestones
+player,Brian Madjo,Aston Villa,Premier League,record,youngest_scorer_season,Youngest Premier League goalscorer of 2026/27,6533,,,active,2026-12-02,35,2026,true,https://matchdaynightly.com/milestones
+player,Jordan Henderson,Chelsea,Premier League,record,oldest_player_season,Oldest Premier League player of 2026/27,13317,,,active,2026-12-02,35,2026,true,https://matchdaynightly.com/milestones
+club,Aston Villa,Aston Villa,Premier League,streak,away_unbeaten,5 away unbeaten,5,13,8,active,2026-11-28,35,1993,false,https://matchdaynightly.com/milestones
+player,Jordan Henderson,Chelsea,Premier League,record,oldest_scorer_season,Oldest Premier League goalscorer of 2026/27,13264,,,active,2026-10-10,35,2026,true,https://matchdaynightly.com/milestones
+player,Mahdi Nicoll-Jazuli,Chelsea,Premier League,record,youngest_player_season,Youngest Premier League player of 2026/27,6099,,,active,2026-09-18,35,2026,true,https://matchdaynightly.com/milestones
+club,Stoke City,Stoke City,Championship,career,hw,200 Championship home wins,198,200,2,upcoming,,33,1993,false,https://matchdaynightly.com/milestones
+player,Carlos Baleba,Manchester United,Premier League,career,apps,100 Premier League appearances,96,100,4,upcoming,,33,2010,true,https://matchdaynightly.com/milestones
+club,Bristol City,Bristol City,Championship,streak,winless,7 winless,7,13,6,active,2026-12-09,32,1993,false,https://matchdaynightly.com/milestones
+club,Wrexham,Wrexham,Championship,streak,unbeaten,7 unbeaten,7,10,3,active,2026-12-08,32,1993,false,https://matchdaynightly.com/milestones
+club,Swansea City,Swansea City,Championship,streak,scoring,8 scoring,8,14,6,active,2026-12-08,32,1993,false,https://matchdaynightly.com/milestones
+club,West Bromwich Albion,West Bromwich Albion,Championship,streak,away_unbeaten,6 away unbeaten,6,15,9,active,2026-12-05,32,1993,false,https://matchdaynightly.com/milestones
+player,August Priske,Birmingham City,Championship,season,goals,10 Championship goals this season,9,10,1,upcoming,,32,2026,true,https://matchdaynightly.com/milestones
+player,Joachim Andersen,Fulham,Premier League,club,apps,100 Premier League appearances for the club,97,100,3,upcoming,,32,2010,true,https://matchdaynightly.com/milestones
+player,Josko Gvardiol,Manchester City,Premier League,club,apps,100 Premier League appearances for the club,97,100,3,upcoming,,32,2010,true,https://matchdaynightly.com/milestones
+player,Justin Kluivert,Bournemouth,Premier League,club,apps,100 Premier League appearances for the club,97,100,3,upcoming,,32,2010,true,https://matchdaynightly.com/milestones
+club,Aston Villa,Aston Villa,Premier League,streak,home_unbeaten,6 home unbeaten,6,20,14,active,2026-12-05,30,1993,false,https://matchdaynightly.com/milestones
+player,Daniel Muñoz,Nottingham Forest,Premier League,career,apps,100 Premier League appearances,95,100,5,upcoming,,29,2010,true,https://matchdaynightly.com/milestones
+club,Wrexham,Wrexham,Championship,streak,scoring,7 scoring,7,11,4,active,2026-12-08,28,1993,false,https://matchdaynightly.com/milestones
+club,Watford,Watford,Championship,streak,winless,6 winless,6,12,6,active,2026-12-08,28,1993,false,https://matchdaynightly.com/milestones
+club,Wolverhampton Wanderers,Wolverhampton Wanderers,Championship,streak,away_unbeaten,5 away unbeaten,5,11,6,active,2026-12-08,28,1993,false,https://matchdaynightly.com/milestones
+club,Blackburn Rovers,Blackburn Rovers,Championship,streak,scoring,7 scoring,7,16,9,active,2026-12-08,28,1993,false,https://matchdaynightly.com/milestones
+club,Norwich City,Norwich City,Championship,streak,away_unbeaten,5 away unbeaten,5,14,9,active,2026-12-08,28,1993,false,https://matchdaynightly.com/milestones
+club,Wolverhampton Wanderers,Wolverhampton Wanderers,Championship,streak,home_wins,5 home wins,5,7,2,active,2026-12-05,28,1993,false,https://matchdaynightly.com/milestones
+player,Jamie Vardy,Burnley,Championship,record,oldest_scorer_season,Oldest Championship goalscorer of 2026/27,14523,,,active,2026-10-16,28,2026,true,https://matchdaynightly.com/milestones
+player,Ryan Kavuma-McQueen,Portsmouth,Championship,record,youngest_scorer_season,Youngest Championship goalscorer of 2026/27,6442,,,active,2026-08-22,28,2026,true,https://matchdaynightly.com/milestones
+club,Bristol City,Bristol City,Championship,streak,losses,3 losses,3,9,6,active,2026-12-09,24,1993,false,https://matchdaynightly.com/milestones
+club,Bolton Wanderers,Bolton Wanderers,Championship,streak,wins,3 wins,3,8,5,active,2026-12-08,24,1993,false,https://matchdaynightly.com/milestones
+club,Sheffield United,Sheffield United,Championship,streak,unbeaten,5 unbeaten,5,15,10,active,2026-12-08,24,1993,false,https://matchdaynightly.com/milestones
+club,Stoke City,Stoke City,Championship,streak,home_wins,4 home wins,4,9,5,active,2026-12-05,24,1993,false,https://matchdaynightly.com/milestones
+club,Wolverhampton Wanderers,Wolverhampton Wanderers,Championship,streak,home_unbeaten,6 home unbeaten,6,17,11,active,2026-12-05,24,1993,false,https://matchdaynightly.com/milestones
+club,Sheffield United,Sheffield United,Championship,streak,home_unbeaten,6 home unbeaten,6,19,13,active,2026-12-04,24,1993,false,https://matchdaynightly.com/milestones
