@@ -6,8 +6,8 @@ abstract: "Weekly Premier League and EFL Championship analytics: club ratings (E
 authors:
   - name: "Matchday Nightly"
     website: "https://matchdaynightly.com"
-version: "2026.12.11"
-date-released: "2026-12-11"
+version: "2026.12.14"
+date-released: "2026-12-14"
 doi: "10.5281/zenodo.25090613"
 license: CC-BY-4.0
 url: "https://matchdaynightly.com/data-license"

@@ -15,7 +15,7 @@ Manchester United,West Ham United,60,34,15,11,109,55,1993-09-01,2026-02-10,1993
 Manchester United,Derby County,14,8,4,2,29,13,1996-09-04,2008-03-15,1996
 Manchester United,Middlesbrough,28,17,6,5,49,31,1995-10-28,2017-03-19,1995
 Manchester United,Bolton Wanderers,26,18,5,3,62,15,1995-09-16,2012-01-14,1995
-Manchester United,Crystal Palace,32,19,7,6,49,25,1994-11-19,2026-03-01,1994
+Manchester United,Crystal Palace,33,19,7,7,50,27,1994-11-19,2026-12-13,1994
 Manchester United,Charlton Athletic,16,14,2,0,41,8,1998-09-09,2007-02-10,1998
 Manchester United,West Bromwich Albion,26,16,6,4,51,21,2002-08-17,2021-02-14,2002
 Manchester United,Brighton and Hove Albion,18,10,0,8,31,26,2017-11-25,2026-05-24,2017
@@ -45,7 +45,7 @@ Leeds United,Aston Villa,36,10,13,13,34,37,1994-02-06,2026-02-21,1993
 Leeds United,Chelsea,31,11,9,11,42,34,1993-11-06,2026-11-21,1993
 Leeds United,Coventry City,31,17,8,6,54,29,1993-09-25,2026-11-28,1993
 Leeds United,Everton,30,8,13,9,29,37,1993-11-23,2026-01-26,1993
-Leeds United,Liverpool,30,7,6,17,31,68,1993-08-28,2026-01-01,1993
+Leeds United,Liverpool,31,7,7,17,31,68,1993-08-28,2026-12-12,1993
 Leeds United,Nottingham Forest,35,11,11,13,46,50,1994-11-26,2026-08-22,1994
 Leeds United,Southampton,36,16,8,12,45,34,1993-09-11,2024-05-04,1993
 Leeds United,West Ham United,32,17,8,7,50,34,1993-08-17,2026-05-24,1993
@@ -109,7 +109,7 @@ Arsenal,Watford,16,13,1,2,36,14,1999-09-25,2022-03-06,1999
 Arsenal,Swansea City,14,7,1,6,24,19,2011-09-10,2018-01-30,2011
 Arsenal,Hull City,11,9,1,1,26,8,2008-09-27,2026-11-07,2008
 Arsenal,Burnley,20,15,4,1,38,9,2009-12-16,2026-05-18,2009
-Arsenal,Bournemouth,18,12,2,4,41,19,2015-12-28,2026-04-11,2015
+Arsenal,Bournemouth,19,13,2,4,45,20,2015-12-28,2026-12-13,2015
 Arsenal,Brentford,11,6,4,1,17,9,2021-08-13,2026-12-02,2021
 Arsenal,Cardiff City,4,4,0,0,10,3,2013-11-30,2019-01-29,2013
 Arsenal,Stoke City,20,12,3,5,37,17,2008-11-01,2018-04-01,2008
@@ -131,7 +131,7 @@ Newcastle United,Charlton Athletic,16,4,8,4,16,15,1998-08-15,2007-03-18,1998
 Newcastle United,West Bromwich Albion,26,12,9,5,43,30,2002-10-05,2021-03-07,2002
 Newcastle United,Brighton and Hove Albion,21,6,8,7,20,22,2016-08-27,2026-11-29,2016
 Newcastle United,Wolverhampton Wanderers,24,9,12,3,34,23,2003-11-29,2026-01-18,2003
-Newcastle United,Ipswich Town,14,8,4,2,28,11,1993-08-31,2025-04-26,1993
+Newcastle United,Ipswich Town,15,9,4,2,31,11,1993-08-31,2026-12-12,1993
 Newcastle United,Birmingham City,14,8,5,1,20,8,2002-09-28,2017-03-18,2002
 Newcastle United,Manchester City,52,9,10,33,49,109,1994-01-01,2026-02-21,1993
 Newcastle United,Norwich City,20,9,6,5,37,26,1994-01-04,2022-04-23,1993
@@ -159,7 +159,7 @@ Blackburn Rovers,Liverpool,34,6,12,16,36,55,1993-09-12,2012-04-10,1993
 Blackburn Rovers,Nottingham Forest,30,13,9,8,53,34,1994-10-29,2022-02-09,1994
 Blackburn Rovers,Southampton,24,10,5,9,29,35,1993-11-20,2026-04-14,1993
 Blackburn Rovers,West Ham United,29,9,7,13,44,44,1993-09-18,2026-11-07,1993
-Blackburn Rovers,Derby County,32,13,7,12,40,36,1996-09-09,2026-02-28,1996
+Blackburn Rovers,Derby County,33,13,7,13,40,37,1996-09-09,2026-12-12,1996
 Blackburn Rovers,Middlesbrough,47,18,17,12,42,39,1995-09-30,2026-08-22,1995
 Blackburn Rovers,Bolton Wanderers,41,15,11,15,56,48,1995-08-26,2026-12-05,1995
 Blackburn Rovers,Crystal Palace,12,6,4,2,16,12,1994-12-31,2013-04-27,1994
@@ -223,7 +223,7 @@ Tottenham Hotspur,Brentford,11,5,4,2,17,13,2021-12-02,2026-08-22,2021
 Tottenham Hotspur,Cardiff City,4,4,0,0,6,0,2013-09-22,2019-01-01,2013
 Tottenham Hotspur,Stoke City,20,12,3,5,41,21,2008-10-19,2018-04-07,2008
 Aston Villa,Chelsea,60,16,14,30,60,101,1993-10-23,2026-03-04,1993
-Aston Villa,Coventry City,16,11,3,2,27,14,1993-09-11,2001-05-05,1993
+Aston Villa,Coventry City,17,12,3,2,33,14,1993-09-11,2026-12-13,1993
 Aston Villa,Everton,61,27,21,13,89,69,1993-08-31,2026-12-02,1993
 Aston Villa,Liverpool,60,12,13,35,61,108,1993-11-28,2026-05-15,1993
 Aston Villa,Nottingham Forest,23,10,8,5,39,30,1994-10-22,2026-09-12,1994
@@ -273,7 +273,7 @@ Chelsea,Brighton and Hove Albion,19,10,4,5,35,28,2017-12-26,2026-08-30,2017
 Chelsea,Wolverhampton Wanderers,24,14,4,6,56,24,2003-09-20,2026-02-07,2003
 Chelsea,Ipswich Town,10,3,5,2,15,12,1993-08-21,2025-04-13,1993
 Chelsea,Birmingham City,14,8,5,1,20,6,2002-11-09,2011-04-20,2002
-Chelsea,Manchester City,56,26,10,20,75,64,1993-11-22,2026-04-12,1993
+Chelsea,Manchester City,57,26,11,20,78,67,1993-11-22,2026-12-12,1993
 Chelsea,Norwich City,18,13,3,2,39,14,1993-10-16,2022-03-10,1993
 Chelsea,Portsmouth,14,13,1,0,32,3,2003-12-28,2010-03-24,2003
 Chelsea,Sheffield United,10,6,2,2,20,12,1993-11-27,2024-04-07,1993
@@ -332,7 +332,7 @@ Everton,Bolton Wanderers,26,13,6,7,39,30,1995-10-14,2012-01-04,1995
 Everton,Crystal Palace,33,17,11,5,56,33,1994-10-22,2026-08-22,1994
 Everton,Charlton Athletic,16,7,3,6,21,18,1998-11-28,2007-04-15,1998
 Everton,West Bromwich Albion,26,14,6,6,35,26,2002-11-23,2021-03-04,2002
-Everton,Brighton and Hove Albion,18,8,5,5,29,22,2017-10-15,2026-01-31,2017
+Everton,Brighton and Hove Albion,19,8,5,6,30,24,2017-10-15,2026-12-13,2017
 Everton,Wolverhampton Wanderers,24,8,8,8,31,30,2003-11-22,2026-01-07,2003
 Everton,Ipswich Town,11,5,3,3,13,10,1993-10-30,2026-09-19,1993
 Everton,Birmingham City,14,5,8,1,16,12,2002-08-28,2011-03-09,2002
@@ -397,7 +397,7 @@ Nottingham Forest,Portsmouth,16,7,1,8,19,19,1993-10-02,2012-04-28,1993
 Nottingham Forest,Sheffield United,30,12,11,7,36,24,1997-09-13,2024-05-04,1997
 Nottingham Forest,Queens Park Rangers,34,14,13,7,57,34,1994-10-02,2022-03-16,1994
 Nottingham Forest,Fulham,24,6,4,14,27,42,1999-12-15,2026-03-15,1999
-Nottingham Forest,Sunderland,14,4,3,7,17,20,1993-11-27,2026-04-24,1993
+Nottingham Forest,Sunderland,15,4,4,7,19,22,1993-11-27,2026-12-13,1993
 Nottingham Forest,Watford,28,8,10,10,30,38,1994-01-03,2021-03-06,1993
 Nottingham Forest,Swansea City,14,7,3,4,23,15,2008-08-16,2022-04-30,2008
 Nottingham Forest,Hull City,17,6,4,7,20,18,2010-09-18,2026-12-02,2010
@@ -434,7 +434,7 @@ Southampton,Hull City,18,9,4,5,28,21,2005-10-15,2026-01-17,2005
 Southampton,Burnley,25,7,10,8,30,31,2005-12-03,2026-12-09,2005
 Southampton,Bournemouth,14,5,4,5,17,18,2015-11-01,2025-02-15,2015
 Southampton,Brentford,6,1,0,5,5,17,2022-01-11,2025-01-04,2021
-Southampton,Cardiff City,16,5,2,9,18,19,2005-12-31,2024-04-20,2005
+Southampton,Cardiff City,17,5,2,10,19,23,2005-12-31,2026-12-12,2005
 Southampton,Millwall,9,6,1,2,17,8,2005-10-22,2026-08-29,2005
 Southampton,Preston North End,13,4,4,5,18,20,2005-10-01,2026-11-07,2005
 Southampton,Wrexham,3,2,0,1,8,4,2025-08-09,2026-09-19,2025
@@ -469,7 +469,7 @@ West Ham United,Millwall,7,1,4,2,7,10,2003-09-28,2026-09-19,2003
 West Ham United,Preston North End,5,1,1,3,6,8,2003-08-09,2026-11-21,2003
 West Ham United,Wrexham,1,1,0,0,6,0,2026-09-11,2026-09-11,2026
 West Ham United,Stoke City,23,9,8,6,26,18,2003-12-09,2026-11-28,2003
-West Ham United,Bristol City,2,0,2,0,1,1,2011-11-01,2012-04-17,2011
+West Ham United,Bristol City,3,1,2,0,3,1,2011-11-01,2026-12-12,2011
 Derby County,Middlesbrough,45,12,10,23,50,74,1993-08-21,2026-12-05,1993
 Derby County,Bolton Wanderers,23,13,6,4,43,18,1993-10-30,2026-11-06,1993
 Derby County,Crystal Palace,24,8,7,9,27,28,1993-10-23,2013-03-01,1993
@@ -522,7 +522,7 @@ Middlesbrough,Bournemouth,10,2,5,3,8,14,2013-09-21,2022-04-15,2013
 Middlesbrough,Brentford,12,5,3,4,18,15,2014-09-20,2021-02-06,2014
 Middlesbrough,Cardiff City,27,13,4,10,38,27,2009-12-13,2026-10-17,2009
 Middlesbrough,Millwall,33,14,9,10,52,33,1993-10-24,2026-09-15,1993
-Middlesbrough,Preston North End,24,9,8,7,39,28,2009-10-24,2026-01-24,2009
+Middlesbrough,Preston North End,25,10,8,7,42,29,2009-10-24,2026-12-12,2009
 Middlesbrough,Wrexham,3,0,2,1,3,5,2025-10-25,2026-11-04,2025
 Middlesbrough,Stoke City,27,12,7,8,34,28,1993-09-14,2026-10-13,1993
 Middlesbrough,Bristol City,33,9,7,17,36,43,1993-11-06,2026-11-21,1993
@@ -550,6 +550,7 @@ Bolton Wanderers,Brentford,8,1,3,4,7,13,2014-10-25,2019-04-27,2014
 Bolton Wanderers,Cardiff City,9,5,1,3,15,9,2012-11-03,2026-09-12,2012
 Bolton Wanderers,Millwall,15,7,4,4,19,15,1993-10-16,2026-09-05,1993
 Bolton Wanderers,Preston North End,9,3,3,3,11,10,2000-08-26,2026-08-15,2000
+Bolton Wanderers,Wrexham,1,1,0,0,1,0,2026-12-11,2026-12-11,2026
 Bolton Wanderers,Stoke City,17,6,6,5,25,20,1993-08-21,2026-10-10,1993
 Bolton Wanderers,Bristol City,15,5,3,7,16,26,1993-10-02,2026-10-31,1993
 Crystal Palace,Charlton Athletic,16,5,4,7,12,14,1993-09-26,2013-02-02,1993
@@ -589,7 +590,7 @@ Charlton Athletic,Queens Park Rangers,19,7,6,6,22,20,1996-11-16,2026-09-09,1996
 Charlton Athletic,Fulham,20,3,9,8,18,27,1999-08-28,2020-01-22,1999
 Charlton Athletic,Sunderland,16,4,9,3,19,18,1993-08-21,2005-12-10,1993
 Charlton Athletic,Watford,21,8,7,6,30,31,1993-09-04,2026-10-17,1993
-Charlton Athletic,Swansea City,6,1,2,3,6,8,2008-08-09,2026-05-02,2008
+Charlton Athletic,Swansea City,7,1,3,3,7,9,2008-08-09,2026-12-12,2008
 Charlton Athletic,Lincoln City,1,1,0,0,4,0,2026-11-24,2026-11-24,2026
 Charlton Athletic,Hull City,10,4,4,2,11,14,2007-10-02,2026-04-25,2007
 Charlton Athletic,Burnley,13,1,2,10,7,27,1994-10-22,2026-10-13,1994
@@ -622,7 +623,7 @@ West Bromwich Albion,Cardiff City,21,6,12,3,27,20,2003-11-25,2026-12-08,2003
 West Bromwich Albion,Millwall,25,6,11,8,23,24,1993-10-09,2026-11-07,1993
 West Bromwich Albion,Preston North End,27,16,4,7,46,25,2000-11-25,2026-10-24,2000
 West Bromwich Albion,Wrexham,3,2,1,0,7,5,2025-08-16,2026-10-13,2025
-West Bromwich Albion,Stoke City,48,13,13,22,39,60,1993-08-28,2026-02-07,1993
+West Bromwich Albion,Stoke City,49,13,13,23,39,61,1993-08-28,2026-12-12,1993
 West Bromwich Albion,Bristol City,25,13,5,7,44,24,1993-12-27,2026-11-28,1993
 Brighton and Hove Albion,Wolverhampton Wanderers,30,11,14,5,48,26,2002-11-11,2026-05-09,2002
 Brighton and Hove Albion,Ipswich Town,20,6,8,6,24,23,2002-12-10,2025-01-16,2002
@@ -662,7 +663,7 @@ Wolverhampton Wanderers,Burnley,37,18,8,11,47,36,1994-09-17,2026-10-16,1994
 Wolverhampton Wanderers,Bournemouth,14,5,2,7,13,16,2014-12-06,2026-01-31,2014
 Wolverhampton Wanderers,Brentford,18,7,4,7,25,29,2014-11-29,2026-03-16,2014
 Wolverhampton Wanderers,Cardiff City,23,10,3,10,35,34,2004-09-25,2026-10-31,2004
-Wolverhampton Wanderers,Millwall,20,8,6,6,28,21,1993-08-25,2017-12-26,1993
+Wolverhampton Wanderers,Millwall,21,8,7,6,29,22,1993-08-25,2026-12-12,1993
 Wolverhampton Wanderers,Preston North End,23,9,6,8,33,30,2000-12-26,2026-08-22,2000
 Wolverhampton Wanderers,Wrexham,1,0,1,0,1,1,2026-11-07,2026-11-07,2026
 Wolverhampton Wanderers,Stoke City,27,7,11,9,31,34,1993-10-23,2026-08-29,1993
@@ -689,7 +690,7 @@ Ipswich Town,Stoke City,24,6,9,9,26,31,1995-08-30,2026-03-10,1995
 Ipswich Town,Bristol City,26,12,7,7,41,26,1998-09-19,2026-01-20,1998
 Birmingham City,Manchester City,22,6,4,12,17,31,1996-09-21,2011-02-02,1996
 Birmingham City,Norwich City,37,11,9,17,43,47,1995-08-26,2026-09-09,1995
-Birmingham City,Portsmouth,30,13,11,6,42,30,1993-11-20,2026-05-02,1993
+Birmingham City,Portsmouth,31,14,11,6,43,30,1993-11-20,2026-12-12,1993
 Birmingham City,Sheffield United,27,9,10,8,28,31,1995-12-26,2026-08-15,1995
 Birmingham City,Queens Park Rangers,37,14,11,12,38,38,1996-09-28,2026-10-17,1996
 Birmingham City,Fulham,30,9,10,11,32,39,1999-08-07,2022-01-18,1999
@@ -730,6 +731,7 @@ Norwich City,Fulham,18,1,5,12,13,35,1999-10-02,2018-03-30,1999
 Norwich City,Sunderland,26,11,6,9,24,26,1995-08-19,2025-04-08,1995
 Norwich City,Watford,39,14,4,21,64,61,1995-11-26,2026-10-31,1995
 Norwich City,Swansea City,25,10,4,11,37,38,2008-11-15,2026-10-10,2008
+Norwich City,Lincoln City,1,0,1,0,2,2,2026-12-13,2026-12-13,2026
 Norwich City,Hull City,22,8,7,7,31,28,2005-09-27,2026-05-02,2005
 Norwich City,Burnley,27,8,4,15,32,44,2000-11-21,2026-08-29,2000
 Norwich City,Bournemouth,8,3,2,3,8,10,2014-08-30,2021-04-17,2014
@@ -762,7 +764,7 @@ Sheffield United,Watford,37,16,9,12,44,37,1994-08-13,2026-11-21,1994
 Sheffield United,Swansea City,17,8,4,5,21,15,2008-12-13,2026-08-22,2008
 Sheffield United,Lincoln City,1,1,0,0,3,0,2026-10-10,2026-10-10,2026
 Sheffield United,Hull City,18,12,2,4,30,15,2006-01-03,2026-04-11,2005
-Sheffield United,Burnley,30,13,4,13,46,47,1994-11-20,2025-04-21,1994
+Sheffield United,Burnley,31,14,4,13,49,47,1994-11-20,2026-12-12,1994
 Sheffield United,Bournemouth,6,1,3,2,7,9,2019-08-10,2024-03-09,2019
 Sheffield United,Brentford,6,4,1,1,8,5,2017-08-05,2024-04-13,2017
 Sheffield United,Cardiff City,23,10,7,6,36,27,2003-09-20,2026-08-29,2003
@@ -773,7 +775,7 @@ Sheffield United,Stoke City,29,12,11,6,42,31,1994-11-02,2026-09-19,1994
 Sheffield United,Bristol City,27,15,3,9,42,31,1994-11-05,2026-10-17,1994
 Queens Park Rangers,Fulham,18,2,3,13,14,39,1999-09-18,2022-04-02,1999
 Queens Park Rangers,Sunderland,22,5,8,9,24,31,1997-12-06,2025-05-03,1997
-Queens Park Rangers,Watford,28,10,6,12,35,44,1998-09-12,2026-04-03,1998
+Queens Park Rangers,Watford,29,11,6,12,38,46,1998-09-12,2026-12-12,1998
 Queens Park Rangers,Swansea City,29,9,9,11,30,34,2008-10-21,2026-10-24,2008
 Queens Park Rangers,Lincoln City,1,1,0,0,2,1,2026-11-07,2026-11-07,2026
 Queens Park Rangers,Hull City,28,10,8,10,40,41,2005-08-06,2026-02-21,2005
@@ -792,7 +794,7 @@ Fulham,Swansea City,10,5,0,5,16,14,2011-12-10,2022-03-08,2011
 Fulham,Hull City,15,6,2,7,15,22,2008-08-16,2026-10-17,2008
 Fulham,Burnley,14,5,3,6,25,24,2000-09-12,2026-03-21,2000
 Fulham,Bournemouth,15,2,4,9,14,29,2014-12-26,2026-11-29,2014
-Fulham,Brentford,19,6,5,8,24,32,2014-11-21,2026-04-18,2014
+Fulham,Brentford,20,6,5,9,24,34,2014-11-21,2026-12-12,2014
 Fulham,Cardiff City,18,7,6,5,27,23,2013-09-28,2022-02-26,2013
 Fulham,Millwall,8,5,2,1,14,3,2014-08-16,2022-02-08,2014
 Fulham,Preston North End,12,6,4,2,20,12,2000-10-24,2022-04-19,2000

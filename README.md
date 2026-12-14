@@ -3,7 +3,7 @@
 
 Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated every week from the live data on [matchdaynightly.com](https://matchdaynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-11** · season 2026/27 · 17 tables · License: **CC BY 4.0**
+Last update: **2026-12-14** · season 2026/27 · 17 tables · License: **CC BY 4.0**
 
 It is football: the Premier League (20 clubs, 38 matchweeks) and the EFL Championship (24 clubs, 46 matchweeks).
 
@@ -61,14 +61,14 @@ Live JSON: https://matchdaynightly.com/api/open?part=matches
 ### ratings
 Our club ratings day by day through the season: Elo, attack and defence (goals scored and conceded against an average Premier League side on neutral ground) and power.
 
-- `data/ratings.csv` (804 rows, 8 columns)
+- `data/ratings.csv` (846 rows, 8 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=ratings
 
 ### power-rankings
 Our weekly power rankings, every Monday of the season: rank, movement, Elo and its weekly change, attack, defence, league position, form, luck, strength of schedule played and to come, and the main reason for the move.
 
-- `data/power-rankings.csv` (792 rows, 22 columns)
+- `data/power-rankings.csv` (836 rows, 22 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=power-rankings
 
@@ -97,14 +97,14 @@ Live JSON: https://matchdaynightly.com/api/open?part=season-simulation
 ### season-simulation-history
 The same season simulation for every match day of the season: how each club's title, top-four, promotion and relegation probabilities moved.
 
-- `data/season-simulation-history.csv` (2188 rows, 24 columns)
+- `data/season-simulation-history.csv` (2320 rows, 24 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=season-simulation-history
 
 ### fixture-difficulty
 Every remaining match of every club as our model sees it: win, draw and loss probability, expected goals for and against, clean-sheet probability and a 1 to 5 difficulty rating (overall, for attackers, for defenders).
 
-- `data/fixture-difficulty.csv` (1104 rows, 17 columns)
+- `data/fixture-difficulty.csv` (1062 rows, 17 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=fixture-difficulty
 
@@ -118,14 +118,14 @@ Live JSON: https://matchdaynightly.com/api/open?part=form
 ### table-history
 The table after every match of every club: position, points, goals for and against, and cumulative expected points where we can compute them.
 
-- `data/table-history.csv` (760 rows, 8 columns)
+- `data/table-history.csv` (802 rows, 8 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=table-history
 
 ### head-to-head
 The league head-to-head record of every pair of this season's clubs, since 1993/94: matches, wins, draws, goals, first and last meeting.
 
-- `data/head-to-head.csv` (883 rows, 11 columns)
+- `data/head-to-head.csv` (885 rows, 11 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=head-to-head
 
@@ -139,14 +139,14 @@ Live JSON: https://matchdaynightly.com/api/open?part=milestones
 ### referees
 Referee records computed from the match records: matches, yellow and red cards, penalties awarded, per-match rates and home/draw/away results, by competition and season (season 0 = every season we hold).
 
-- `data/referees.csv` (759 rows, 20 columns)
+- `data/referees.csv` (760 rows, 20 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=referees
 
 ### fantasy-expected-points
 Our Fantasy Premier League projections for the coming gameweeks: expected points and ceiling, expected minutes, chance of playing, model expected goals and assists, clean-sheet probability.
 
-- `data/fantasy-expected-points.csv` (3395 rows, 15 columns)
+- `data/fantasy-expected-points.csv` (3415 rows, 15 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=fantasy-expected-points
 

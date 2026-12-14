@@ -1,6 +1,6 @@
 # Data dictionary: English Football Analytics Open Data (Matchday Nightly)
 
-Version 2026.12.11. Machine-readable copy: `datapackage.json`. Probabilities are between 0 and 1. Empty cell = not available or not applicable.
+Version 2026.12.14. Machine-readable copy: `datapackage.json`. Probabilities are between 0 and 1. Empty cell = not available or not applicable.
 
 ## clubs
 

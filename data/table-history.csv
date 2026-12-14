@@ -13,6 +13,7 @@ Premier League,Manchester United,11,19,8,14,23,13.11
 Premier League,Manchester United,12,19,8,14,27,14.5
 Premier League,Manchester United,13,19,8,15,29,15.54
 Premier League,Manchester United,14,18,11,18,30,17.56
+Premier League,Manchester United,15,19,11,19,32,19.45
 Premier League,Leeds United,1,6,3,1,0,1.1
 Premier League,Leeds United,2,7,4,2,1,2.34
 Premier League,Leeds United,3,8,5,3,2,3.91
@@ -27,6 +28,7 @@ Premier League,Leeds United,11,6,17,14,9,16.64
 Premier League,Leeds United,12,6,20,17,9,19.25
 Premier League,Leeds United,13,7,20,17,11,20.12
 Premier League,Leeds United,14,5,23,19,12,22.05
+Premier League,Leeds United,15,6,24,19,12,22.81
 Premier League,Arsenal,1,1,3,3,0,2.55
 Premier League,Arsenal,2,2,6,4,0,4.49
 Premier League,Arsenal,3,2,9,6,1,6.97
@@ -41,6 +43,7 @@ Premier League,Arsenal,11,1,28,17,7,20.87
 Premier League,Arsenal,12,1,29,19,9,22.84
 Premier League,Arsenal,13,1,30,20,10,25.04
 Premier League,Arsenal,14,1,31,21,11,25.99
+Premier League,Arsenal,15,1,34,25,12,28.42
 Premier League,Newcastle United,1,10,1,2,2,0.7
 Premier League,Newcastle United,2,3,4,4,2,1.72
 Premier League,Newcastle United,3,7,5,6,4,2.58
@@ -55,6 +58,7 @@ Premier League,Newcastle United,11,12,13,15,18,12.07
 Premier League,Newcastle United,12,12,16,16,18,12.96
 Premier League,Newcastle United,13,9,19,18,19,14.7
 Premier League,Newcastle United,14,12,19,18,20,16.25
+Premier League,Newcastle United,15,9,22,21,20,17.7
 Premier League,Tottenham Hotspur,1,19,0,0,3,0.12
 Premier League,Tottenham Hotspur,2,20,0,0,5,1.78
 Premier League,Tottenham Hotspur,3,17,1,0,5,3.24
@@ -83,6 +87,7 @@ Premier League,Aston Villa,11,11,14,14,17,13.68
 Premier League,Aston Villa,12,11,15,16,19,15.93
 Premier League,Aston Villa,13,12,18,18,20,17.09
 Premier League,Aston Villa,14,12,19,21,23,19.36
+Premier League,Aston Villa,15,8,22,27,23,21.93
 Premier League,Chelsea,1,6,3,3,2,1.94
 Premier League,Chelsea,2,3,6,7,5,4.15
 Premier League,Chelsea,3,4,6,8,7,4.5
@@ -97,6 +102,7 @@ Premier League,Chelsea,11,8,16,20,20,13.35
 Premier League,Chelsea,12,8,16,22,23,14.6
 Premier League,Chelsea,13,8,19,24,24,16.4
 Premier League,Chelsea,14,7,22,27,24,18.96
+Premier League,Chelsea,15,7,23,30,27,19.6
 Premier League,Coventry City,1,20,0,0,3,0.28
 Premier League,Coventry City,2,18,0,0,4,2.08
 Premier League,Coventry City,3,20,0,0,5,3.02
@@ -111,6 +117,7 @@ Premier League,Coventry City,11,13,12,13,21,11.72
 Premier League,Coventry City,12,16,12,13,24,11.99
 Premier League,Coventry City,13,14,15,15,24,14.02
 Premier League,Coventry City,14,14,15,16,27,14.81
+Premier League,Coventry City,15,15,15,16,33,15.13
 Premier League,Everton,1,3,3,2,0,0.86
 Premier League,Everton,2,4,4,3,1,2.07
 Premier League,Everton,3,8,5,5,3,3.67
@@ -125,6 +132,7 @@ Premier League,Everton,11,9,16,12,14,13.65
 Premier League,Everton,12,10,17,13,15,14.39
 Premier League,Everton,13,13,17,14,17,16.02
 Premier League,Everton,14,13,18,16,19,17.95
+Premier League,Everton,15,13,18,17,21,18.61
 Premier League,Liverpool,1,9,1,2,2,2.14
 Premier League,Liverpool,2,11,2,4,4,3.23
 Premier League,Liverpool,3,5,5,6,4,4.48
@@ -139,6 +147,7 @@ Premier League,Liverpool,11,4,21,18,10,18.23
 Premier League,Liverpool,12,4,22,19,11,20.24
 Premier League,Liverpool,13,3,25,21,12,22.74
 Premier League,Liverpool,14,3,25,21,15,23.05
+Premier League,Liverpool,15,3,26,21,15,25.1
 Premier League,Nottingham Forest,1,16,0,0,1,1.46
 Premier League,Nottingham Forest,2,12,1,2,3,3.18
 Premier League,Nottingham Forest,3,16,2,2,3,4.42
@@ -153,6 +162,7 @@ Premier League,Nottingham Forest,11,17,9,9,15,17.47
 Premier League,Nottingham Forest,12,14,12,12,17,18.96
 Premier League,Nottingham Forest,13,15,13,13,18,19.8
 Premier League,Nottingham Forest,14,15,14,13,18,21.24
+Premier League,Nottingham Forest,15,14,15,15,20,22.73
 Premier League,Crystal Palace,1,18,0,0,2,1.93
 Premier League,Crystal Palace,2,20,0,1,6,2.39
 Premier League,Crystal Palace,3,13,3,4,8,3.23
@@ -167,6 +177,7 @@ Premier League,Crystal Palace,11,20,7,12,27,11.08
 Premier League,Crystal Palace,12,20,7,14,30,12.34
 Premier League,Crystal Palace,13,20,7,15,32,13.3
 Premier League,Crystal Palace,14,20,8,18,35,13.83
+Premier League,Crystal Palace,15,20,11,20,36,14.76
 Premier League,Brighton and Hove Albion,1,1,3,4,0,2.89
 Premier League,Brighton and Hove Albion,2,8,3,7,4,3.52
 Premier League,Brighton and Hove Albion,3,9,4,8,5,4.76
@@ -181,6 +192,7 @@ Premier League,Brighton and Hove Albion,11,2,22,26,9,18.6
 Premier League,Brighton and Hove Albion,12,3,22,26,10,20.47
 Premier League,Brighton and Hove Albion,13,4,23,26,10,21.66
 Premier League,Brighton and Hove Albion,14,4,24,26,10,22.98
+Premier League,Brighton and Hove Albion,15,3,27,28,11,25.1
 Premier League,Ipswich Town,1,5,3,2,1,2.16
 Premier League,Ipswich Town,2,12,3,4,6,2.56
 Premier League,Ipswich Town,3,13,3,4,8,3.93
@@ -195,6 +207,7 @@ Premier League,Ipswich Town,11,16,11,15,22,11.61
 Premier League,Ipswich Town,12,15,12,17,24,12.17
 Premier League,Ipswich Town,13,16,12,17,26,12.94
 Premier League,Ipswich Town,14,17,12,18,28,13.69
+Premier League,Ipswich Town,15,18,12,18,31,14.94
 Premier League,Manchester City,1,7,3,2,1,2.39
 Premier League,Manchester City,2,1,6,6,2,4.75
 Premier League,Manchester City,3,1,9,7,2,6.6
@@ -209,6 +222,7 @@ Premier League,Manchester City,11,3,22,22,14,20.73
 Premier League,Manchester City,12,2,23,24,16,21.54
 Premier League,Manchester City,13,2,26,26,16,23.33
 Premier League,Manchester City,14,2,27,27,17,24.82
+Premier League,Manchester City,15,2,28,30,20,27.03
 Premier League,Fulham,1,12,0,2,3,0.86
 Premier League,Fulham,2,16,0,2,4,1.58
 Premier League,Fulham,3,19,0,4,7,3.58
@@ -223,6 +237,7 @@ Premier League,Fulham,11,15,11,11,13,14.62
 Premier League,Fulham,12,17,11,12,15,15.86
 Premier League,Fulham,13,16,12,13,16,17.49
 Premier League,Fulham,14,16,13,15,18,18.38
+Premier League,Fulham,15,16,13,15,20,19.96
 Premier League,Sunderland,1,15,0,1,2,0.62
 Premier League,Sunderland,2,11,3,2,2,2.7
 Premier League,Sunderland,3,11,4,3,3,4.41
@@ -237,6 +252,7 @@ Premier League,Sunderland,11,18,9,8,17,14.98
 Premier League,Sunderland,12,18,9,8,19,15.83
 Premier League,Sunderland,13,18,9,9,21,16.19
 Premier League,Sunderland,14,18,12,10,21,17.36
+Premier League,Sunderland,15,17,13,12,23,18.67
 Premier League,Hull City,1,4,3,2,0,0.85
 Premier League,Hull City,2,2,6,3,0,1.76
 Premier League,Hull City,3,2,7,3,0,2.26
@@ -265,6 +281,7 @@ Premier League,Bournemouth,11,4,18,18,14,19.11
 Premier League,Bournemouth,12,5,21,20,15,20.65
 Premier League,Bournemouth,13,5,22,20,15,22.21
 Premier League,Bournemouth,14,8,22,20,17,24.04
+Premier League,Bournemouth,15,10,22,21,21,24.5
 Premier League,Brentford,1,2,3,3,0,2.82
 Premier League,Brentford,2,4,4,4,1,4.35
 Premier League,Brentford,3,5,5,5,2,5.39
@@ -279,6 +296,7 @@ Premier League,Brentford,11,6,17,20,11,15.49
 Premier League,Brentford,12,5,20,24,11,16.92
 Premier League,Brentford,13,6,21,25,12,17.56
 Premier League,Brentford,14,6,22,26,13,18.89
+Premier League,Brentford,15,4,25,28,13,20.11
 Championship,Blackburn Rovers,1,1,1,2,2,
 Championship,Blackburn Rovers,2,5,4,4,3,
 Championship,Blackburn Rovers,3,11,4,5,5,
@@ -299,6 +317,7 @@ Championship,Blackburn Rovers,17,12,25,25,25,
 Championship,Blackburn Rovers,18,8,28,26,25,
 Championship,Blackburn Rovers,19,11,28,27,28,
 Championship,Blackburn Rovers,20,11,29,29,30,
+Championship,Blackburn Rovers,21,14,29,29,31,
 Championship,Southampton,1,17,0,1,2,
 Championship,Southampton,2,9,3,4,3,
 Championship,Southampton,3,5,6,9,4,
@@ -319,6 +338,7 @@ Championship,Southampton,17,3,32,32,16,
 Championship,Southampton,18,1,35,34,16,
 Championship,Southampton,19,5,35,35,20,
 Championship,Southampton,20,5,36,36,21,
+Championship,Southampton,21,6,36,37,25,
 Championship,West Ham United,1,10,1,2,2,
 Championship,West Ham United,2,18,1,3,4,
 Championship,West Ham United,3,19,2,4,5,
@@ -339,6 +359,7 @@ Championship,West Ham United,17,12,24,38,25,
 Championship,West Ham United,18,9,27,39,25,
 Championship,West Ham United,19,9,28,40,26,
 Championship,West Ham United,20,12,28,40,28,
+Championship,West Ham United,21,10,31,42,28,
 Championship,Derby County,1,18,0,1,2,
 Championship,Derby County,2,19,1,3,4,
 Championship,Derby County,3,21,1,3,7,
@@ -359,6 +380,7 @@ Championship,Derby County,17,24,10,14,35,
 Championship,Derby County,18,24,11,14,35,
 Championship,Derby County,19,24,12,15,36,
 Championship,Derby County,20,23,15,18,36,
+Championship,Derby County,21,21,18,19,36,
 Championship,Middlesbrough,1,3,3,2,1,
 Championship,Middlesbrough,2,12,3,3,3,
 Championship,Middlesbrough,3,6,6,6,4,
@@ -379,6 +401,7 @@ Championship,Middlesbrough,17,1,35,34,20,
 Championship,Middlesbrough,18,2,35,34,22,
 Championship,Middlesbrough,19,4,36,35,23,
 Championship,Middlesbrough,20,2,39,37,23,
+Championship,Middlesbrough,21,1,42,40,24,
 Championship,Bolton Wanderers,1,4,3,2,1,
 Championship,Bolton Wanderers,2,7,4,2,1,
 Championship,Bolton Wanderers,3,12,4,2,2,
@@ -399,6 +422,7 @@ Championship,Bolton Wanderers,17,19,18,22,33,
 Championship,Bolton Wanderers,18,15,21,26,35,
 Championship,Bolton Wanderers,19,15,24,29,36,
 Championship,Bolton Wanderers,20,14,27,31,37,
+Championship,Bolton Wanderers,21,8,30,32,37,
 Championship,Charlton Athletic,1,5,3,2,1,
 Championship,Charlton Athletic,2,2,6,4,2,
 Championship,Charlton Athletic,3,1,9,5,2,
@@ -419,6 +443,7 @@ Championship,Charlton Athletic,17,15,20,18,25,
 Championship,Charlton Athletic,18,16,20,18,26,
 Championship,Charlton Athletic,19,16,23,20,27,
 Championship,Charlton Athletic,20,16,23,20,29,
+Championship,Charlton Athletic,21,17,24,21,30,
 Championship,West Bromwich Albion,1,6,3,2,1,
 Championship,West Bromwich Albion,2,2,6,5,2,
 Championship,West Bromwich Albion,3,7,6,6,5,
@@ -439,6 +464,7 @@ Championship,West Bromwich Albion,17,6,32,28,18,
 Championship,West Bromwich Albion,18,4,35,29,18,
 Championship,West Bromwich Albion,19,2,38,31,18,
 Championship,West Bromwich Albion,20,3,39,32,19,
+Championship,West Bromwich Albion,21,4,39,32,20,
 Championship,Wolverhampton Wanderers,1,2,1,2,2,
 Championship,Wolverhampton Wanderers,2,3,4,5,3,
 Championship,Wolverhampton Wanderers,3,2,7,9,4,
@@ -459,6 +485,7 @@ Championship,Wolverhampton Wanderers,17,2,34,31,19,
 Championship,Wolverhampton Wanderers,18,3,35,31,19,
 Championship,Wolverhampton Wanderers,19,1,38,35,20,
 Championship,Wolverhampton Wanderers,20,1,41,36,20,
+Championship,Wolverhampton Wanderers,21,2,42,37,21,
 Championship,Birmingham City,1,10,1,0,0,
 Championship,Birmingham City,2,14,2,2,2,
 Championship,Birmingham City,3,4,5,4,3,
@@ -479,6 +506,7 @@ Championship,Birmingham City,17,5,32,30,15,
 Championship,Birmingham City,18,6,32,32,19,
 Championship,Birmingham City,19,7,32,33,21,
 Championship,Birmingham City,20,6,33,36,24,
+Championship,Birmingham City,21,5,36,37,24,
 Championship,Norwich City,1,19,0,1,2,
 Championship,Norwich City,2,24,0,1,5,
 Championship,Norwich City,3,16,3,5,6,
@@ -499,6 +527,7 @@ Championship,Norwich City,17,11,25,35,26,
 Championship,Norwich City,18,12,26,36,27,
 Championship,Norwich City,19,12,27,37,28,
 Championship,Norwich City,20,13,28,39,30,
+Championship,Norwich City,21,12,29,41,32,
 Championship,Portsmouth,1,23,0,1,3,
 Championship,Portsmouth,2,11,3,4,4,
 Championship,Portsmouth,3,17,3,5,6,
@@ -519,6 +548,7 @@ Championship,Portsmouth,17,10,26,22,19,
 Championship,Portsmouth,18,13,26,22,20,
 Championship,Portsmouth,19,14,26,22,22,
 Championship,Portsmouth,20,11,29,23,22,
+Championship,Portsmouth,21,13,29,23,23,
 Championship,Sheffield United,1,11,1,0,0,
 Championship,Sheffield United,2,16,2,0,0,
 Championship,Sheffield United,3,15,3,2,2,
@@ -539,6 +569,7 @@ Championship,Sheffield United,17,9,26,26,20,
 Championship,Sheffield United,18,10,27,27,21,
 Championship,Sheffield United,19,10,28,28,22,
 Championship,Sheffield United,20,8,29,30,24,
+Championship,Sheffield United,21,8,32,33,24,
 Championship,Queens Park Rangers,1,1,3,3,1,
 Championship,Queens Park Rangers,2,4,4,3,1,
 Championship,Queens Park Rangers,3,4,7,5,2,
@@ -559,6 +590,7 @@ Championship,Queens Park Rangers,17,7,28,26,19,
 Championship,Queens Park Rangers,18,7,29,27,20,
 Championship,Queens Park Rangers,19,8,29,27,21,
 Championship,Queens Park Rangers,20,9,29,27,22,
+Championship,Queens Park Rangers,21,9,32,30,24,
 Championship,Watford,1,7,3,2,1,
 Championship,Watford,2,6,4,3,2,
 Championship,Watford,3,10,5,4,3,
@@ -579,6 +611,7 @@ Championship,Watford,17,20,15,13,28,
 Championship,Watford,18,20,16,13,28,
 Championship,Watford,19,20,16,14,30,
 Championship,Watford,20,20,17,17,33,
+Championship,Watford,21,22,17,19,36,
 Championship,Swansea City,1,7,3,2,1,
 Championship,Swansea City,2,8,4,2,1,
 Championship,Swansea City,3,3,7,5,1,
@@ -599,6 +632,7 @@ Championship,Swansea City,17,8,27,25,22,
 Championship,Swansea City,18,7,30,28,22,
 Championship,Swansea City,19,6,33,32,24,
 Championship,Swansea City,20,7,33,33,26,
+Championship,Swansea City,21,7,34,34,27,
 Championship,Lincoln City,1,20,0,1,2,
 Championship,Lincoln City,2,21,0,2,5,
 Championship,Lincoln City,3,18,3,3,5,
@@ -619,6 +653,7 @@ Championship,Lincoln City,17,21,15,15,31,
 Championship,Lincoln City,18,21,16,15,31,
 Championship,Lincoln City,19,21,16,17,34,
 Championship,Lincoln City,20,19,19,19,34,
+Championship,Lincoln City,21,19,20,21,36,
 Championship,Burnley,1,12,1,2,2,
 Championship,Burnley,2,19,1,3,5,
 Championship,Burnley,3,22,1,4,9,
@@ -639,6 +674,7 @@ Championship,Burnley,17,23,11,24,35,
 Championship,Burnley,18,22,14,25,35,
 Championship,Burnley,19,22,15,26,36,
 Championship,Burnley,20,22,16,27,37,
+Championship,Burnley,21,23,16,27,40,
 Championship,Cardiff City,1,14,1,1,1,
 Championship,Cardiff City,2,13,2,3,3,
 Championship,Cardiff City,3,14,3,5,5,
@@ -659,6 +695,7 @@ Championship,Cardiff City,17,17,18,28,33,
 Championship,Cardiff City,18,19,18,28,36,
 Championship,Cardiff City,19,18,21,31,38,
 Championship,Cardiff City,20,18,22,32,39,
+Championship,Cardiff City,21,16,25,36,40,
 Championship,Millwall,1,2,3,2,0,
 Championship,Millwall,2,1,6,5,0,
 Championship,Millwall,3,8,6,6,5,
@@ -679,6 +716,7 @@ Championship,Millwall,17,18,18,24,30,
 Championship,Millwall,18,19,18,24,31,
 Championship,Millwall,19,17,21,26,32,
 Championship,Millwall,20,17,22,28,34,
+Championship,Millwall,21,18,23,29,35,
 Championship,Preston North End,1,21,0,1,2,
 Championship,Preston North End,2,22,0,2,5,
 Championship,Preston North End,3,23,0,2,6,
@@ -699,6 +737,7 @@ Championship,Preston North End,17,22,12,18,31,
 Championship,Preston North End,18,23,13,19,32,
 Championship,Preston North End,19,23,14,20,33,
 Championship,Preston North End,20,24,14,20,34,
+Championship,Preston North End,21,24,14,21,37,
 Championship,Wrexham,1,13,1,1,1,
 Championship,Wrexham,2,15,2,2,2,
 Championship,Wrexham,3,16,2,3,4,
@@ -719,6 +758,7 @@ Championship,Wrexham,17,14,22,20,21,
 Championship,Wrexham,18,14,25,21,21,
 Championship,Wrexham,19,13,26,22,22,
 Championship,Wrexham,20,10,29,24,22,
+Championship,Wrexham,21,11,29,24,23,
 Championship,Stoke City,1,22,0,1,2,
 Championship,Stoke City,2,23,0,2,5,
 Championship,Stoke City,3,24,0,3,9,
@@ -739,6 +779,7 @@ Championship,Stoke City,17,2,35,27,19,
 Championship,Stoke City,18,5,35,27,20,
 Championship,Stoke City,19,3,38,28,20,
 Championship,Stoke City,20,4,38,28,22,
+Championship,Stoke City,21,3,41,29,22,
 Championship,Bristol City,1,24,0,0,2,
 Championship,Bristol City,2,20,1,2,4,
 Championship,Bristol City,3,13,4,4,5,
@@ -759,3 +800,4 @@ Championship,Bristol City,17,16,19,17,27,
 Championship,Bristol City,18,17,19,17,28,
 Championship,Bristol City,19,19,19,19,32,
 Championship,Bristol City,20,20,19,19,35,
+Championship,Bristol City,21,20,19,19,37,
