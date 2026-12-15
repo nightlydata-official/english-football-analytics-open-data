@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "English Football Analytics Open Data (Matchday Nightly)"
-abstract: "Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated weekly from https://matchdaynightly.com."
+abstract: "Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence) and their history since 1993/94, match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points and their record, our shot-model expected goals, player percentiles and similarity, milestones, form, tables, final tables since 1993/94, results, goals and cards, squads, managers, grounds, attendances and match weather. Updated weekly from https://matchdaynightly.com."
 authors:
   - name: "Matchday Nightly"
     website: "https://matchdaynightly.com"
-version: "2026.12.14"
-date-released: "2026-12-14"
+version: "2026.12.15"
+date-released: "2026-12-15"
 doi: "10.5281/zenodo.25090613"
 license: CC-BY-4.0
 url: "https://matchdaynightly.com/data-license"

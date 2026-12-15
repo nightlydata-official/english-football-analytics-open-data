@@ -1,7 +1,7 @@
 {
  "title": "English Football Analytics Open Data (Matchday Nightly)",
  "upload_type": "dataset",
- "description": "<p>Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated weekly from <a href=\"https://matchdaynightly.com\">matchdaynightly.com</a>.</p>",
+ "description": "<p>Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence) and their history since 1993/94, match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points and their record, our shot-model expected goals, player percentiles and similarity, milestones, form, tables, final tables since 1993/94, results, goals and cards, squads, managers, grounds, attendances and match weather. Updated weekly from <a href=\"https://matchdaynightly.com\">matchdaynightly.com</a>.</p>",
  "creators": [
   {
    "name": "Matchday Nightly",
@@ -10,7 +10,7 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "2026.12.14",
+ "version": "2026.12.15",
  "keywords": [
   "football",
   "sports",

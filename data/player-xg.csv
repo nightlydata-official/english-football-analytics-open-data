@@ -1,0 +1,921 @@
+competition,season,player,club,matches_with_a_shot,model_xg,model_xg_non_penalty,goals,penalty_goals,goals_minus_model_xg,url
+Championship,2026,Jack Moylan,Cardiff City,21,9.14,5.82,15,4,5.86,https://matchdaynightly.com/players/jack-moylan
+Premier League,2026,Erling Haaland,Manchester City,15,8.53,7.7,13,1,4.47,https://matchdaynightly.com/players/erling-haaland
+Championship,2026,Will Lankshear,Middlesbrough,17,8.33,8.33,16,0,7.67,https://matchdaynightly.com/players/will-lankshear
+Championship,2026,Jarrod Bowen,West Ham United,17,7.85,6.19,7,1,-0.85,https://matchdaynightly.com/players/jarrod-bowen
+Premier League,2026,Thierno Barry,Everton,14,7.53,7.53,7,0,-0.53,https://matchdaynightly.com/players/thierno-barry
+Championship,2026,Yousef Salech,Cardiff City,17,7.42,6.59,7,0,-0.42,https://matchdaynightly.com/players/yousef-salech
+Championship,2026,August Priske,Birmingham City,15,6.19,5.36,9,1,2.81,https://matchdaynightly.com/players/august-priske
+Championship,2026,Isaac Price,West Bromwich Albion,15,5.91,2.59,7,3,1.09,https://matchdaynightly.com/players/isaac-price
+Premier League,2026,Alexander Isak,Liverpool,14,5.75,5.75,7,0,1.25,https://matchdaynightly.com/players/alexander-isak
+Championship,2026,Cyle Larin,Southampton,16,5.68,5.68,9,0,3.32,https://matchdaynightly.com/players/cyle-larin
+Championship,2026,Jimmy-Jay Morgan,West Bromwich Albion,18,5.62,5.62,6,0,0.38,https://matchdaynightly.com/players/jimmy-jay-morgan
+Premier League,2026,Igor Thiago,Brentford,12,5.58,4.75,3,0,-2.58,https://matchdaynightly.com/players/igor-thiago
+Championship,2026,Aune Heggebø,West Bromwich Albion,14,5.57,4.74,7,1,1.43,https://matchdaynightly.com/players/aune-heggebo
+Premier League,2026,Oliver McBurnie,Hull City,10,5.51,3.02,7,3,1.49,https://matchdaynightly.com/players/oliver-mcburnie
+Premier League,2026,Dominic Calvert-Lewin,Leeds United,12,5.5,4.67,7,1,1.5,https://matchdaynightly.com/players/dominic-calvert-lewin
+Championship,2026,Todd Cantwell,Blackburn Rovers,17,5.32,2.83,5,2,-0.32,https://matchdaynightly.com/players/todd-cantwell
+Championship,2026,Rúben Rodrigues,Bolton Wanderers,15,5.31,3.65,5,2,-0.31,https://matchdaynightly.com/players/ruben-rodrigues
+Championship,2026,Patrick Bamford,Sheffield United,11,5.25,5.25,7,0,1.75,https://matchdaynightly.com/players/patrick-bamford
+Championship,2026,Kyrell Lisbie,Millwall,12,5.18,5.18,3,0,-2.18,https://matchdaynightly.com/players/kyrell-lisbie
+Championship,2026,Sam Dalby,Bolton Wanderers,15,5.01,5.01,7,0,1.99,https://matchdaynightly.com/players/sam-dalby
+Premier League,2026,Nicolas Jackson,Aston Villa,12,4.96,4.96,9,0,4.04,https://matchdaynightly.com/players/nicolas-jackson
+Championship,2026,Reeco Hackett,Lincoln City,12,4.73,3.07,6,2,1.27,https://matchdaynightly.com/players/reeco-hackett
+Championship,2026,Joseph Opoku,Swansea City,16,4.72,4.72,5,0,0.28,https://matchdaynightly.com/players/joseph-opoku
+Championship,2026,Joël Piroe,West Ham United,16,4.72,4.72,4,0,-0.72,https://matchdaynightly.com/players/joel-piroe
+Premier League,2026,Bruno Fernandes,Manchester United,14,4.66,3,5,2,0.34,https://matchdaynightly.com/players/bruno-fernandes
+Championship,2026,Lyndon Dykes,Millwall,15,4.66,3.83,4,1,-0.66,https://matchdaynightly.com/players/lyndon-dykes
+Premier League,2026,Jean-Philippe Mateta,Crystal Palace,6,4.62,4.62,5,0,0.38,https://matchdaynightly.com/players/jean-philippe-mateta
+Championship,2026,Finn Azaz,Southampton,20,4.53,4.53,5,0,0.47,https://matchdaynightly.com/players/finn-azaz
+Championship,2026,Ollie Tanner,Cardiff City,16,4.44,4.44,3,0,-1.44,https://matchdaynightly.com/players/ollie-tanner
+Championship,2026,Adam Armstrong,Wolverhampton Wanderers,16,4.44,4.44,8,0,3.56,https://matchdaynightly.com/players/adam-armstrong
+Championship,2026,Lewis Dobbin,Southampton,10,4.43,4.43,3,0,-1.43,https://matchdaynightly.com/players/lewis-dobbin
+Premier League,2026,Morgan Gibbs-White,Nottingham Forest,12,4.38,2.72,3,2,-1.38,https://matchdaynightly.com/players/morgan-gibbs-white
+Championship,2026,Fer López,Wolverhampton Wanderers,20,4.37,4.37,8,0,3.63,https://matchdaynightly.com/players/fer-lopez
+Premier League,2026,Evanilson,Bournemouth,13,4.32,4.32,6,0,1.68,https://matchdaynightly.com/players/evanilson
+Championship,2026,Jay Stansfield,Birmingham City,20,4.32,4.32,4,0,-0.32,https://matchdaynightly.com/players/jay-stansfield
+Championship,2026,Andri Gudjohnsen,Blackburn Rovers,17,4.28,4.28,11,0,6.72,https://matchdaynightly.com/players/andri-gudjohnsen
+Championship,2026,Valentín Castellanos,West Ham United,15,4.26,3.43,1,0,-3.26,https://matchdaynightly.com/players/valentin-castellanos
+Premier League,2026,Bryan Mbeumo,Manchester United,14,4.2,4.2,5,0,0.8,https://matchdaynightly.com/players/bryan-mbeumo
+Championship,2026,Scott Twine,Bristol City,13,4.12,3.29,5,1,0.88,https://matchdaynightly.com/players/scott-twine
+Premier League,2026,Liam Delap,Nottingham Forest,13,4.12,4.12,4,0,-0.12,https://matchdaynightly.com/players/liam-delap
+Championship,2026,Lorent Tolaj,Bristol City,13,4.11,4.11,2,0,-2.11,https://matchdaynightly.com/players/lorent-tolaj
+Championship,2026,Iker Bravo,Watford,16,4.08,3.25,2,0,-2.08,https://matchdaynightly.com/players/iker-bravo
+Championship,2026,Mathias Kvistgaarden,Norwich City,15,4.01,2.35,6,1,1.99,https://matchdaynightly.com/players/mathias-kvistgaarden
+Premier League,2026,Pascal Groß,Brighton and Hove Albion,12,3.96,2.3,5,2,1.04,https://matchdaynightly.com/players/pascal-gross
+Premier League,2026,Enzo Le Fée,Sunderland,10,3.94,0.62,3,3,-0.94,https://matchdaynightly.com/players/enzo-le-fee
+Championship,2026,Largie Ramazani,Burnley,18,3.88,3.88,5,0,1.12,https://matchdaynightly.com/players/largie-ramazani
+Championship,2026,Dom Ballard,Bristol City,18,3.88,3.88,4,0,0.12,https://matchdaynightly.com/players/dom-ballard
+Premier League,2026,Harvey Barnes,Newcastle United,15,3.85,3.02,6,1,2.15,https://matchdaynightly.com/players/harvey-barnes
+Premier League,2026,Jack Rudoni,Coventry City,14,3.81,2.15,4,2,0.19,https://matchdaynightly.com/players/jack-rudoni
+Championship,2026,Josh Coburn,Millwall,7,3.8,2.97,4,1,0.2,https://matchdaynightly.com/players/josh-coburn
+Championship,2026,Karlan Grant,Charlton Athletic,15,3.78,3.78,4,0,0.22,https://matchdaynightly.com/players/karlan-grant
+Championship,2026,Marezi,Portsmouth,8,3.76,2.1,3,2,-0.76,https://matchdaynightly.com/players/marezi
+Championship,2026,Kieffer Moore,Wrexham,20,3.75,3.75,5,0,1.25,https://matchdaynightly.com/players/kieffer-moore
+Championship,2026,Ross Stewart,Swansea City,8,3.73,2.07,2,1,-1.73,https://matchdaynightly.com/players/ross-stewart
+Championship,2026,Amario Cozier-Duberry,Middlesbrough,16,3.72,3.72,4,0,0.28,https://matchdaynightly.com/players/amario-cozier-duberry
+Championship,2026,Andre Brooks,Norwich City,18,3.68,3.68,3,0,-0.68,https://matchdaynightly.com/players/andre-brooks
+Championship,2026,Zan Vipotnik,Swansea City,15,3.68,2.02,5,2,1.32,https://matchdaynightly.com/players/zan-vipotnik
+Championship,2026,George Hirst,Stoke City,13,3.67,3.67,5,0,1.33,https://matchdaynightly.com/players/george-hirst
+Championship,2026,Mateus Mané,Wolverhampton Wanderers,17,3.64,3.64,2,0,-1.64,https://matchdaynightly.com/players/mateus-mane
+Championship,2026,Callum Lang,Preston North End,12,3.61,3.61,4,0,0.39,https://matchdaynightly.com/players/callum-lang
+Premier League,2026,Charalampos Kostoulas,Brighton and Hove Albion,12,3.59,3.59,4,0,0.41,https://matchdaynightly.com/players/charalampos-kostoulas
+Championship,2026,Konstantinos Mavropanos,West Ham United,14,3.55,3.55,7,0,3.45,https://matchdaynightly.com/players/konstantinos-mavropanos
+Championship,2026,Kuryu Matsuki,Southampton,15,3.54,3.54,4,0,0.46,https://matchdaynightly.com/players/kuryu-matsuki
+Premier League,2026,Bukayo Saka,Arsenal,6,3.54,2.71,3,1,-0.54,https://matchdaynightly.com/players/bukayo-saka
+Premier League,2026,Martin Ødegaard,Arsenal,10,3.5,2.67,5,1,1.5,https://matchdaynightly.com/players/martin-odegaard
+Premier League,2026,Cole Palmer,Chelsea,13,3.47,2.64,4,1,0.53,https://matchdaynightly.com/players/cole-palmer
+Premier League,2026,Justin Kluivert,Bournemouth,11,3.42,3.42,3,0,-0.42,https://matchdaynightly.com/players/justin-kluivert
+Championship,2026,Rumarn Burrell,Queens Park Rangers,10,3.38,3.38,3,0,-0.38,https://matchdaynightly.com/players/rumarn-burrell
+Premier League,2026,Wilson Isidor,Sunderland,9,3.29,3.29,3,0,-0.29,https://matchdaynightly.com/players/wilson-isidor
+Premier League,2026,Florian Wirtz,Liverpool,15,3.29,3.29,3,0,-0.29,https://matchdaynightly.com/players/florian-wirtz
+Championship,2026,Adrian Segecic,Portsmouth,16,3.28,3.28,2,0,-1.28,https://matchdaynightly.com/players/adrian-segecic
+Championship,2026,Carlton Morris,Derby County,16,3.23,3.23,1,0,-2.23,https://matchdaynightly.com/players/carlton-morris
+Championship,2026,Ben House,Lincoln City,15,3.17,3.17,2,0,-1.17,https://matchdaynightly.com/players/ben-house
+Premier League,2026,Yoane Wissa,Newcastle United,9,3.17,2.34,1,0,-2.17,https://matchdaynightly.com/players/yoane-wissa
+Premier League,2026,Brian Brobbey,Sunderland,7,3.15,3.15,3,0,-0.15,https://matchdaynightly.com/players/brian-brobbey
+Championship,2026,Mohamadou Kanté,West Ham United,15,3.1,3.1,3,0,-0.1,https://matchdaynightly.com/players/mohamadou-kante
+Championship,2026,Ben Brereton,Sheffield United,12,3.05,2.22,4,1,0.95,https://matchdaynightly.com/players/ben-brereton
+Championship,2026,Eom Ji-Sung,Swansea City,10,3.05,3.05,5,0,1.95,https://matchdaynightly.com/players/eom-ji-sung
+Premier League,2026,Dominic Solanke,Tottenham Hotspur,11,3.04,3.04,2,0,-1.04,https://matchdaynightly.com/players/dominic-solanke
+Championship,2026,Justin Devenny,Stoke City,13,3.03,2.2,2,1,-1.03,https://matchdaynightly.com/players/justin-devenny
+Championship,2026,Bobby Clark,Derby County,16,3.01,3.01,4,0,0.99,https://matchdaynightly.com/players/bobby-clark
+Premier League,2026,Dan Ndoye,Nottingham Forest,10,3,3,3,0,0,https://matchdaynightly.com/players/dan-ndoye
+Premier League,2026,Rayan,Bournemouth,14,3,3,1,0,-2,https://matchdaynightly.com/players/rayan
+Championship,2026,Richard Kone,Queens Park Rangers,6,2.97,2.14,5,1,2.03,https://matchdaynightly.com/players/richard-kone
+Championship,2026,Felix Myhre,West Bromwich Albion,12,2.93,2.93,4,0,1.07,https://matchdaynightly.com/players/felix-myhre
+Premier League,2026,Kevin Schade,Brentford,11,2.93,2.93,4,0,1.07,https://matchdaynightly.com/players/kevin-schade
+Championship,2026,Gaizka Larrazabal,Bolton Wanderers,12,2.92,2.92,2,0,-0.92,https://matchdaynightly.com/players/gaizka-larrazabal
+Championship,2026,Anthony Musaba,Norwich City,18,2.9,2.9,5,0,2.1,https://matchdaynightly.com/players/anthony-musaba
+Championship,2026,Thomas Cannon,Sheffield United,13,2.88,2.05,3,1,0.12,https://matchdaynightly.com/players/thomas-cannon
+Premier League,2026,Dominik Szoboszlai,Liverpool,12,2.87,2.04,3,1,0.13,https://matchdaynightly.com/players/dominik-szoboszlai
+Championship,2026,Alfie Devine,Preston North End,17,2.86,2.03,3,1,0.14,https://matchdaynightly.com/players/alfie-devine
+Premier League,2026,Marcus Tavernier,Bournemouth,11,2.85,2.85,6,0,3.15,https://matchdaynightly.com/players/marcus-tavernier
+Championship,2026,Rubin Colwill,Cardiff City,11,2.85,2.85,2,0,-0.85,https://matchdaynightly.com/players/rubin-colwill
+Premier League,2026,Gonzalo García,Fulham,11,2.85,2.85,1,0,-1.85,https://matchdaynightly.com/players/gonzalo-garcia
+Championship,2026,Demarai Gray,Birmingham City,12,2.85,1.19,3,1,0.15,https://matchdaynightly.com/players/demarai-gray
+Championship,2026,Sydie Peck,Sheffield United,16,2.84,2.84,6,0,3.16,https://matchdaynightly.com/players/sydie-peck
+Championship,2026,Kyle Joseph,Middlesbrough,14,2.81,2.81,1,0,-1.81,https://matchdaynightly.com/players/kyle-joseph
+Premier League,2026,Morgan Rogers,Chelsea,15,2.8,2.8,6,0,3.2,https://matchdaynightly.com/players/morgan-rogers
+Championship,2026,Harvey Vale,Queens Park Rangers,12,2.8,2.8,3,0,0.2,https://matchdaynightly.com/players/harvey-vale
+Championship,2026,Taïryk Arconte,Millwall,11,2.79,2.79,3,0,0.21,https://matchdaynightly.com/players/tairyk-arconte
+Championship,2026,Oladapo Afolayan,Blackburn Rovers,14,2.75,2.75,5,0,2.25,https://matchdaynightly.com/players/oladapo-afolayan
+Championship,2026,Ben Cabango,Swansea City,8,2.74,2.74,1,0,-1.74,https://matchdaynightly.com/players/ben-cabango
+Championship,2026,Raúl Jiménez,Wolverhampton Wanderers,6,2.73,1.07,3,2,0.27,https://matchdaynightly.com/players/raul-jimenez
+Premier League,2026,Kai Havertz,Arsenal,11,2.73,1.9,5,1,2.27,https://matchdaynightly.com/players/kai-havertz
+Championship,2026,Tyreece Campbell,Charlton Athletic,17,2.73,2.73,5,0,2.27,https://matchdaynightly.com/players/tyreece-campbell
+Premier League,2026,Joe Willock,Newcastle United,12,2.71,2.71,2,0,-0.71,https://matchdaynightly.com/players/joe-willock
+Premier League,2026,Kiernan Dewsbury-Hall,Everton,14,2.7,2.7,4,0,1.3,https://matchdaynightly.com/players/kiernan-dewsbury-hall
+Championship,2026,Luca Kjerrumgaard,Watford,9,2.69,2.69,4,0,1.31,https://matchdaynightly.com/players/luca-kjerrumgaard
+Premier League,2026,Diego Gómez,Brighton and Hove Albion,14,2.66,2.66,2,0,-0.66,https://matchdaynightly.com/players/diego-gomez
+Championship,2026,Sam Szmodics,Derby County,13,2.65,2.65,5,0,2.35,https://matchdaynightly.com/players/sam-szmodics
+Championship,2026,Nicolas Madsen,Queens Park Rangers,8,2.62,0.96,3,2,0.38,https://matchdaynightly.com/players/nicolas-madsen
+Premier League,2026,Jaidon Anthony,Brentford,12,2.62,2.62,2,0,-0.62,https://matchdaynightly.com/players/jaidon-anthony
+Premier League,2026,Yasin Ayari,Brighton and Hove Albion,12,2.61,2.61,3,0,0.39,https://matchdaynightly.com/players/yasin-ayari
+Championship,2026,Divine Mukasa,West Ham United,15,2.61,2.61,5,0,2.39,https://matchdaynightly.com/players/divine-mukasa
+Premier League,2026,Johan Manzambi,Aston Villa,11,2.61,2.61,3,0,0.39,https://matchdaynightly.com/players/johan-manzambi
+Championship,2026,Marcus Edwards,Burnley,6,2.61,1.78,2,0,-0.61,https://matchdaynightly.com/players/marcus-edwards
+Championship,2026,Zeki Amdouni,Burnley,13,2.58,2.58,4,0,1.42,https://matchdaynightly.com/players/zeki-amdouni
+Premier League,2026,Mohamed Belloumi,Hull City,14,2.58,2.58,4,0,1.42,https://matchdaynightly.com/players/mohamed-belloumi
+Championship,2026,Ilias Chair,Queens Park Rangers,11,2.57,2.57,4,0,1.43,https://matchdaynightly.com/players/ilias-chair
+Championship,2026,Rafiki Saïd,Wolverhampton Wanderers,14,2.53,2.53,1,0,-1.53,https://matchdaynightly.com/players/rafiki-said
+Premier League,2026,Emersonn,Ipswich Town,11,2.53,2.53,3,0,0.47,https://matchdaynightly.com/players/emersonn
+Championship,2026,Liam Millar,Birmingham City,11,2.49,2.49,5,0,2.51,https://matchdaynightly.com/players/liam-millar
+Championship,2026,Sebastian Berhalter,Middlesbrough,17,2.48,2.48,3,0,0.52,https://matchdaynightly.com/players/sebastian-berhalter
+Premier League,2026,John McGinn,Aston Villa,10,2.45,0.79,2,1,-0.45,https://matchdaynightly.com/players/john-mcginn
+Premier League,2026,Jayden Bogle,Leeds United,11,2.45,2.45,2,0,-0.45,https://matchdaynightly.com/players/jayden-bogle
+Championship,2026,Tomás Soucek,West Ham United,10,2.44,2.44,4,0,1.56,https://matchdaynightly.com/players/tomas-soucek
+Championship,2026,Chris Willock,Cardiff City,8,2.43,1.61,1,0,-1.43,https://matchdaynightly.com/players/chris-willock
+Premier League,2026,Rodrigo Muniz,Fulham,9,2.43,1.6,4,1,1.57,https://matchdaynightly.com/players/rodrigo-muniz
+Championship,2026,Abu Kamara,Portsmouth,14,2.42,2.42,0,0,-2.42,https://matchdaynightly.com/players/abu-kamara
+Premier League,2026,João Pedro,Chelsea,6,2.42,2.42,5,0,2.58,https://matchdaynightly.com/players/joao-pedro
+Premier League,2026,Julio Enciso,Ipswich Town,13,2.39,2.39,2,0,-0.39,https://matchdaynightly.com/players/julio-enciso
+Championship,2026,Léo Scienza,Southampton,10,2.36,1.53,2,1,-0.36,https://matchdaynightly.com/players/leo-scienza
+Championship,2026,Ryan Kavuma-McQueen,Portsmouth,13,2.35,2.35,2,0,-0.35,https://matchdaynightly.com/players/ryan-kavuma-mcqueen
+Championship,2026,Andréas Hountondji,Burnley,9,2.35,2.35,2,0,-0.35,https://matchdaynightly.com/players/andreas-hountondji
+Championship,2026,Camiel Neghli,Millwall,16,2.35,2.35,3,0,0.65,https://matchdaynightly.com/players/camiel-neghli
+Premier League,2026,Igor Jesus,Nottingham Forest,7,2.34,2.34,2,0,-0.34,https://matchdaynightly.com/players/igor-jesus
+Championship,2026,Callum Doyle,Wrexham,13,2.34,2.34,2,0,-0.34,https://matchdaynightly.com/players/callum-doyle
+Championship,2026,Dom Jefferies,Lincoln City,11,2.34,2.34,2,0,-0.34,https://matchdaynightly.com/players/dom-jefferies
+Championship,2026,Jordan Ayew,Sheffield United,9,2.34,2.34,4,0,1.66,https://matchdaynightly.com/players/jordan-ayew
+Premier League,2026,Iliman Ndiaye,Manchester City,9,2.33,2.33,1,0,-1.33,https://matchdaynightly.com/players/iliman-ndiaye
+Championship,2026,Jovon Makama,Norwich City,11,2.33,2.33,3,0,0.67,https://matchdaynightly.com/players/jovon-makama
+Premier League,2026,Brandon Thomas-Asante,Coventry City,11,2.33,2.33,2,0,-0.33,https://matchdaynightly.com/players/brandon-thomas-asante
+Championship,2026,Phil Neumann,Birmingham City,11,2.33,2.33,2,0,-0.33,https://matchdaynightly.com/players/phil-neumann
+Championship,2026,Cian Ashford,Cardiff City,16,2.31,2.31,2,0,-0.31,https://matchdaynightly.com/players/cian-ashford
+Championship,2026,Delano Burgzorg,Preston North End,11,2.31,1.48,1,1,-1.31,https://matchdaynightly.com/players/delano-burgzorg
+Championship,2026,Aidan Morris,Middlesbrough,15,2.3,2.3,2,0,-0.3,https://matchdaynightly.com/players/aidan-morris
+Premier League,2026,Jack Hinshelwood,Brighton and Hove Albion,6,2.29,2.29,3,0,0.71,https://matchdaynightly.com/players/jack-hinshelwood
+Championship,2026,Adam Idah,Swansea City,12,2.28,2.28,4,0,1.72,https://matchdaynightly.com/players/adam-idah
+Championship,2026,Jayson Molumby,West Bromwich Albion,12,2.26,2.26,1,0,-1.26,https://matchdaynightly.com/players/jayson-molumby
+Championship,2026,Carlos Vicente,Birmingham City,12,2.25,2.25,2,0,-0.25,https://matchdaynightly.com/players/carlos-vicente
+Championship,2026,Myron Boadu,Watford,6,2.25,2.25,2,0,-0.25,https://matchdaynightly.com/players/myron-boadu
+Championship,2026,Joel Colwill,Cardiff City,11,2.24,2.24,1,0,-1.24,https://matchdaynightly.com/players/joel-colwill
+Championship,2026,Luke Cundle,Millwall,6,2.22,2.22,3,0,0.78,https://matchdaynightly.com/players/luke-cundle
+Premier League,2026,Josh King,Fulham,10,2.2,2.2,2,0,-0.2,https://matchdaynightly.com/players/josh-king
+Premier League,2026,Enzo Fernández,Manchester City,11,2.2,2.2,3,0,0.8,https://matchdaynightly.com/players/enzo-fernandez
+Championship,2026,Caleb Taylor,Millwall,14,2.2,2.2,2,0,-0.2,https://matchdaynightly.com/players/caleb-taylor
+Championship,2026,Samuel Iling-Junior,Bolton Wanderers,14,2.19,2.19,3,0,0.81,https://matchdaynightly.com/players/samuel-iling-junior
+Premier League,2026,Maxim De Cuyper,Brighton and Hove Albion,12,2.15,2.15,2,0,-0.15,https://matchdaynightly.com/players/maxim-de-cuyper
+Premier League,2026,Bradley Barcola,Liverpool,11,2.14,2.14,1,0,-1.14,https://matchdaynightly.com/players/bradley-barcola
+Championship,2026,Matty Godden,Charlton Athletic,8,2.14,2.14,2,0,-0.14,https://matchdaynightly.com/players/matty-godden
+Premier League,2026,Matheus Cunha,Manchester United,12,2.13,2.13,3,0,0.87,https://matchdaynightly.com/players/matheus-cunha
+Championship,2026,Zian Flemming,Burnley,2,2.13,1.3,2,1,-0.13,https://matchdaynightly.com/players/zian-flemming
+Premier League,2026,Keane Lewis-Potter,Brentford,13,2.11,2.11,5,0,2.89,https://matchdaynightly.com/players/keane-lewis-potter
+Championship,2026,Oliver Rathbone,Wrexham,10,2.1,2.1,2,0,-0.1,https://matchdaynightly.com/players/oliver-rathbone
+Premier League,2026,Zian Flemming,Ipswich Town,9,2.1,1.27,2,1,-0.1,https://matchdaynightly.com/players/zian-flemming
+Championship,2026,Callum O'Hare,Wrexham,7,2.07,2.07,0,0,-2.07,https://matchdaynightly.com/players/callum-o-hare
+Championship,2026,Tomoki Iwata,Birmingham City,15,2.07,2.07,0,0,-2.07,https://matchdaynightly.com/players/tomoki-iwata
+Premier League,2026,Luka Vuskovic,Brighton and Hove Albion,10,2.04,2.04,1,0,-1.04,https://matchdaynightly.com/players/luka-vuskovic
+Championship,2026,Kwame Poku,Queens Park Rangers,12,2.04,2.04,1,0,-1.04,https://matchdaynightly.com/players/kwame-poku
+Championship,2026,Deji Elerewe,Lincoln City,13,2.03,2.03,0,0,-2.03,https://matchdaynightly.com/players/deji-elerewe
+Championship,2026,Mohamed Touré,Norwich City,6,2.01,2.01,5,0,2.99,https://matchdaynightly.com/players/mohamed-toure
+Championship,2026,Jusef Erabi,Preston North End,9,2,2,1,0,-1,https://matchdaynightly.com/players/jusef-erabi
+Championship,2026,Lewis O'Brien,Wrexham,9,2,2,2,0,0,https://matchdaynightly.com/players/lewis-o-brien
+Premier League,2026,Gabriel Magalhães,Arsenal,8,2,2,2,0,0,https://matchdaynightly.com/players/gabriel-magalhaes
+Championship,2026,Mikkel Ladefoged,Lincoln City,7,1.99,1.99,3,0,1.01,https://matchdaynightly.com/players/mikkel-ladefoged
+Premier League,2026,Ao Tanaka,Leeds United,10,1.98,1.98,0,0,-1.98,https://matchdaynightly.com/players/ao-tanaka
+Championship,2026,Pablo,West Ham United,9,1.94,1.94,2,0,0.06,https://matchdaynightly.com/players/pablo
+Championship,2026,Moussa Yeo,Swansea City,8,1.93,1.93,4,0,2.07,https://matchdaynightly.com/players/moussa-yeo
+Premier League,2026,Emmanuel Emegha,Chelsea,4,1.91,1.91,4,0,2.09,https://matchdaynightly.com/players/emmanuel-emegha
+Championship,2026,Jayden Fevrier,Blackburn Rovers,13,1.9,1.9,0,0,-1.9,https://matchdaynightly.com/players/jayden-fevrier
+Premier League,2026,Phil Foden,Manchester City,8,1.9,1.9,1,0,-0.9,https://matchdaynightly.com/players/phil-foden
+Championship,2026,Marshall Munetsi,Wolverhampton Wanderers,13,1.87,1.87,2,0,0.13,https://matchdaynightly.com/players/marshall-munetsi
+Championship,2026,Jake Cooper,Millwall,11,1.86,1.86,2,0,0.14,https://matchdaynightly.com/players/jake-cooper
+Championship,2026,Japhet Tanganga,Sheffield United,11,1.86,1.86,3,0,1.14,https://matchdaynightly.com/players/japhet-tanganga
+Premier League,2026,Rayan Cherki,Manchester City,10,1.86,1.86,5,0,3.14,https://matchdaynightly.com/players/rayan-cherki
+Championship,2026,Paul Smyth,Queens Park Rangers,14,1.85,1.85,3,0,1.15,https://matchdaynightly.com/players/paul-smyth
+Premier League,2026,James Maddison,Tottenham Hotspur,6,1.84,1.84,3,0,1.16,https://matchdaynightly.com/players/james-maddison
+Premier League,2026,Dango Ouattara,Brentford,10,1.83,1.83,2,0,0.17,https://matchdaynightly.com/players/dango-ouattara
+Championship,2026,Ivan Mesík,Charlton Athletic,9,1.82,1.82,2,0,0.18,https://matchdaynightly.com/players/ivan-mesik
+Premier League,2026,Jørgen Strand Larsen,Crystal Palace,9,1.82,1.82,3,0,1.18,https://matchdaynightly.com/players/jorgen-strand-larsen
+Championship,2026,Ben Wilmot,Stoke City,9,1.81,1.81,3,0,1.19,https://matchdaynightly.com/players/ben-wilmot
+Premier League,2026,Pedro Neto,Chelsea,14,1.8,1.8,3,0,1.2,https://matchdaynightly.com/players/pedro-neto
+Championship,2026,Jimmy Dunne,Queens Park Rangers,10,1.8,1.8,3,0,1.2,https://matchdaynightly.com/players/jimmy-dunne
+Championship,2026,Divin Mubama,Southampton,8,1.79,1.79,2,0,0.21,https://matchdaynightly.com/players/divin-mubama
+Championship,2026,Theo Bair,Bolton Wanderers,9,1.79,1.79,2,0,0.21,https://matchdaynightly.com/players/theo-bair
+Championship,2026,Ryan Manning,Southampton,12,1.78,0.95,2,1,0.22,https://matchdaynightly.com/players/ryan-manning
+Championship,2026,Róbert Bozeník,Stoke City,7,1.77,1.77,1,0,-0.77,https://matchdaynightly.com/players/robert-bozenik
+Championship,2026,Mohammed Fuseini,Derby County,10,1.76,1.76,1,0,-0.76,https://matchdaynightly.com/players/mohammed-fuseini
+Premier League,2026,Patrick Dorgu,Manchester United,6,1.76,1.76,1,0,-0.76,https://matchdaynightly.com/players/patrick-dorgu
+Premier League,2026,Oscar Bobb,Fulham,8,1.74,1.74,1,0,-0.74,https://matchdaynightly.com/players/oscar-bobb
+Premier League,2026,Levi Colwill,Chelsea,4,1.74,1.74,2,0,0.26,https://matchdaynightly.com/players/levi-colwill
+Championship,2026,Freddie Draper,Lincoln City,16,1.73,1.73,4,0,2.27,https://matchdaynightly.com/players/freddie-draper
+Championship,2026,Manor Solomon,West Ham United,15,1.72,1.72,2,0,0.28,https://matchdaynightly.com/players/manor-solomon
+Championship,2026,Charlie Kelman,Charlton Athletic,8,1.72,1.72,1,0,-0.72,https://matchdaynightly.com/players/charlie-kelman
+Premier League,2026,Yéremy Pino,Crystal Palace,12,1.72,1.72,3,0,1.28,https://matchdaynightly.com/players/yeremy-pino
+Premier League,2026,Noni Madueke,Arsenal,10,1.71,1.71,2,0,0.29,https://matchdaynightly.com/players/noni-madueke
+Championship,2026,Maximilian Kilman,West Ham United,9,1.71,1.71,2,0,0.29,https://matchdaynightly.com/players/maximilian-kilman
+Premier League,2026,Jan Paul van Hecke,Tottenham Hotspur,9,1.7,1.7,2,0,0.3,https://matchdaynightly.com/players/jan-paul-van-hecke
+Championship,2026,Pelle Mattsson,Norwich City,7,1.69,1.69,0,0,-1.69,https://matchdaynightly.com/players/pelle-mattsson
+Championship,2026,Callum Styles,West Bromwich Albion,15,1.68,1.68,3,0,1.32,https://matchdaynightly.com/players/callum-styles
+Premier League,2026,António Silva,Bournemouth,8,1.68,1.68,0,0,-1.68,https://matchdaynightly.com/players/antonio-silva
+Championship,2026,Thierry Gale,Bolton Wanderers,14,1.67,1.67,3,0,1.33,https://matchdaynightly.com/players/thierry-gale
+Championship,2026,Hayden Carter,Blackburn Rovers,5,1.66,1.66,0,0,-1.66,https://matchdaynightly.com/players/hayden-carter
+Premier League,2026,Omar Marmoush,Tottenham Hotspur,11,1.66,1.66,1,0,-0.66,https://matchdaynightly.com/players/omar-marmoush
+Premier League,2026,Víctor Muñoz,Liverpool,10,1.65,1.65,3,0,1.35,https://matchdaynightly.com/players/victor-munoz
+Championship,2026,Max Bird,Birmingham City,7,1.65,1.65,2,0,0.35,https://matchdaynightly.com/players/max-bird
+Premier League,2026,Alex Iwobi,Fulham,10,1.65,1.65,1,0,-0.65,https://matchdaynightly.com/players/alex-iwobi
+Premier League,2026,Murillo,Nottingham Forest,11,1.65,1.65,0,0,-1.65,https://matchdaynightly.com/players/murillo
+Championship,2026,Adilson Malanda,Middlesbrough,12,1.65,1.65,2,0,0.35,https://matchdaynightly.com/players/adilson-malanda
+Championship,2026,Lars-Jørgen Salvesen,Derby County,8,1.64,1.64,2,0,0.36,https://matchdaynightly.com/players/lars-jorgen-salvesen
+Championship,2026,David Strelec,Middlesbrough,4,1.63,1.63,1,0,-0.63,https://matchdaynightly.com/players/david-strelec
+Championship,2026,Edoardo Bove,Watford,5,1.62,1.62,2,0,0.38,https://matchdaynightly.com/players/edoardo-bove
+Championship,2026,Tommy Doyle,Wolverhampton Wanderers,14,1.62,1.62,0,0,-1.62,https://matchdaynightly.com/players/tommy-doyle
+Championship,2026,Jacob Wright,Norwich City,17,1.61,1.61,2,0,0.39,https://matchdaynightly.com/players/jacob-wright
+Championship,2026,Callum Brittain,Middlesbrough,17,1.6,1.6,1,0,-0.6,https://matchdaynightly.com/players/callum-brittain
+Championship,2026,Rodrigo Gomes,Wolverhampton Wanderers,13,1.59,1.59,2,0,0.41,https://matchdaynightly.com/players/rodrigo-gomes
+Championship,2026,André,Wolverhampton Wanderers,11,1.59,1.59,0,0,-1.59,https://matchdaynightly.com/players/andre
+Championship,2026,Ladislav Krejcí,Wolverhampton Wanderers,12,1.59,1.59,3,0,1.41,https://matchdaynightly.com/players/ladislav-krejci
+Premier League,2026,Anthony Elanga,Newcastle United,6,1.58,1.58,2,0,0.42,https://matchdaynightly.com/players/anthony-elanga
+Premier League,2026,César Palacios,Fulham,6,1.58,1.58,1,0,-0.58,https://matchdaynightly.com/players/cesar-palacios
+Premier League,2026,Mason Mount,Manchester United,6,1.58,1.58,0,0,-1.58,https://matchdaynightly.com/players/mason-mount
+Championship,2026,Rob Street,Lincoln City,11,1.58,1.58,1,0,-0.58,https://matchdaynightly.com/players/rob-street
+Championship,2026,Ousmane Diakité,West Bromwich Albion,13,1.58,1.58,0,0,-1.58,https://matchdaynightly.com/players/ousmane-diakite
+Premier League,2026,Trai Hume,Sunderland,9,1.57,0.74,1,1,-0.57,https://matchdaynightly.com/players/trai-hume
+Premier League,2026,James McAtee,Nottingham Forest,10,1.56,1.56,0,0,-1.56,https://matchdaynightly.com/players/james-mcatee
+Premier League,2026,Eddie Nketiah,Crystal Palace,5,1.56,0.73,1,1,-0.56,https://matchdaynightly.com/players/eddie-nketiah
+Premier League,2026,Viktor Gyökeres,Arsenal,7,1.55,1.55,0,0,-1.55,https://matchdaynightly.com/players/viktor-gyokeres
+Championship,2026,Moussa Baradji,Blackburn Rovers,7,1.55,1.55,1,0,-0.55,https://matchdaynightly.com/players/moussa-baradji
+Championship,2026,Aaron Ramsey,Burnley,12,1.55,1.55,1,0,-0.55,https://matchdaynightly.com/players/aaron-ramsey
+Premier League,2026,Kristoffer Ajer,Brentford,6,1.55,1.55,2,0,0.45,https://matchdaynightly.com/players/kristoffer-ajer
+Championship,2026,Ethan Galbraith,Stoke City,16,1.54,1.54,4,0,2.46,https://matchdaynightly.com/players/ethan-galbraith
+Premier League,2026,Taiwo Awoniyi,Coventry City,7,1.54,1.54,2,0,0.46,https://matchdaynightly.com/players/taiwo-awoniyi
+Premier League,2026,Alysson,Aston Villa,8,1.54,1.54,6,0,4.46,https://matchdaynightly.com/players/alysson
+Championship,2026,Ebou Adams,Portsmouth,10,1.53,1.53,2,0,0.47,https://matchdaynightly.com/players/ebou-adams
+Premier League,2026,Emiliano Buendía,Aston Villa,10,1.53,1.53,1,0,-0.53,https://matchdaynightly.com/players/emiliano-buendia
+Championship,2026,Tommy Conway,Middlesbrough,11,1.51,1.51,1,0,-0.51,https://matchdaynightly.com/players/tommy-conway
+Premier League,2026,Mohammed Kudus,Tottenham Hotspur,11,1.5,1.5,1,0,-0.5,https://matchdaynightly.com/players/mohammed-kudus
+Championship,2026,Sam Smith,Wrexham,7,1.5,1.5,1,0,-0.5,https://matchdaynightly.com/players/sam-smith
+Championship,2026,James Ward-Prowse,Southampton,12,1.49,1.49,1,0,-0.49,https://matchdaynightly.com/players/james-ward-prowse
+Premier League,2026,Noah Okafor,Leeds United,11,1.48,1.48,4,0,2.52,https://matchdaynightly.com/players/noah-okafor
+Championship,2026,Hector Kyprianou,Watford,11,1.47,1.47,1,0,-0.47,https://matchdaynightly.com/players/hector-kyprianou
+Championship,2026,Riley McGree,Middlesbrough,13,1.46,1.46,0,0,-1.46,https://matchdaynightly.com/players/riley-mcgree
+Premier League,2026,Alex Scott,Bournemouth,8,1.45,1.45,1,0,-0.45,https://matchdaynightly.com/players/alex-scott
+Championship,2026,Edvin Austbø,West Ham United,11,1.44,1.44,2,0,0.56,https://matchdaynightly.com/players/edvin-austbo
+Premier League,2026,Luca Williams-Barnett,Tottenham Hotspur,4,1.43,1.43,1,0,-0.43,https://matchdaynightly.com/players/luca-williams-barnett
+Premier League,2026,Amad Diallo,Manchester United,8,1.43,1.43,0,0,-1.43,https://matchdaynightly.com/players/amad-diallo
+Premier League,2026,Eberechi Eze,Arsenal,7,1.42,1.42,2,0,0.58,https://matchdaynightly.com/players/eberechi-eze
+Championship,2026,Johnny Kenny,Preston North End,6,1.41,1.41,2,0,0.59,https://matchdaynightly.com/players/johnny-kenny
+Championship,2026,Ronnie Edwards,Queens Park Rangers,13,1.4,1.4,0,0,-1.4,https://matchdaynightly.com/players/ronnie-edwards
+Championship,2026,Melker Widell,Swansea City,15,1.4,1.4,1,0,-0.4,https://matchdaynightly.com/players/melker-widell
+Championship,2026,Billy Koumetio,Charlton Athletic,8,1.39,1.39,0,0,-1.39,https://matchdaynightly.com/players/billy-koumetio
+Championship,2026,Mamadou Doumbia,Watford,11,1.39,1.39,1,0,-0.39,https://matchdaynightly.com/players/mamadou-doumbia
+Championship,2026,Josh Sheehan,Bolton Wanderers,13,1.38,1.38,2,0,0.62,https://matchdaynightly.com/players/josh-sheehan
+Championship,2026,Stephen Eustaquio,Swansea City,6,1.37,1.37,2,0,0.63,https://matchdaynightly.com/players/stephen-eustaquio
+Championship,2026,Andrew Hughes,Preston North End,8,1.36,1.36,2,0,0.64,https://matchdaynightly.com/players/andrew-hughes
+Premier League,2026,Jack Clarke,Ipswich Town,8,1.35,0.52,2,1,0.65,https://matchdaynightly.com/players/jack-clarke
+Premier League,2026,Leon Goretzka,Aston Villa,6,1.34,1.34,1,0,-0.34,https://matchdaynightly.com/players/leon-goretzka
+Championship,2026,Kayne Ramsay,Charlton Athletic,3,1.34,1.34,1,0,-0.34,https://matchdaynightly.com/players/kayne-ramsay
+Championship,2026,Edo Kayembe,Watford,16,1.33,1.33,2,0,0.67,https://matchdaynightly.com/players/edo-kayembe
+Premier League,2026,Ronald Araujo,Liverpool,6,1.32,1.32,0,0,-1.32,https://matchdaynightly.com/players/ronald-araujo
+Championship,2026,Miles Leaburn,Charlton Athletic,12,1.32,1.32,1,0,-0.32,https://matchdaynightly.com/players/miles-leaburn
+Championship,2026,Sean Neave,Wolverhampton Wanderers,4,1.32,1.32,2,0,0.68,https://matchdaynightly.com/players/sean-neave
+Championship,2026,Yu Hirakawa,Bristol City,12,1.3,1.3,1,0,-0.3,https://matchdaynightly.com/players/yu-hirakawa
+Premier League,2026,Nordi Mukiele,Sunderland,7,1.3,1.3,0,0,-1.3,https://matchdaynightly.com/players/nordi-mukiele
+Championship,2026,Koki Saito,Queens Park Rangers,7,1.3,1.3,1,0,-0.3,https://matchdaynightly.com/players/koki-saito
+Championship,2026,Jeremy Sarmiento,Middlesbrough,8,1.3,1.3,1,0,-0.3,https://matchdaynightly.com/players/jeremy-sarmiento
+Premier League,2026,Bruno Guimarães,Arsenal,9,1.29,1.29,3,0,1.71,https://matchdaynightly.com/players/bruno-guimaraes
+Premier League,2026,Shea Charles,Fulham,7,1.28,1.28,0,0,-1.28,https://matchdaynightly.com/players/shea-charles
+Premier League,2026,Rio Ngumoha,Liverpool,7,1.28,1.28,1,0,-0.28,https://matchdaynightly.com/players/rio-ngumoha
+Premier League,2026,Leif Davis,Ipswich Town,8,1.26,1.26,3,0,1.74,https://matchdaynightly.com/players/leif-davis
+Championship,2026,Ryoya Morishita,Blackburn Rovers,12,1.24,1.24,2,0,0.76,https://matchdaynightly.com/players/ryoya-morishita
+Premier League,2026,Daichi Kamada,Crystal Palace,7,1.24,1.24,1,0,-0.24,https://matchdaynightly.com/players/daichi-kamada
+Championship,2026,Terry Devlin,Portsmouth,14,1.24,1.24,4,0,2.76,https://matchdaynightly.com/players/terry-devlin
+Championship,2026,Jhon Solís,Birmingham City,10,1.23,1.23,0,0,-1.23,https://matchdaynightly.com/players/jhon-solis
+Premier League,2026,Alexis Mac Allister,Liverpool,10,1.22,1.22,1,0,-0.22,https://matchdaynightly.com/players/alexis-mac-allister
+Championship,2026,Nathaniel Phillips,West Bromwich Albion,6,1.22,1.22,0,0,-1.22,https://matchdaynightly.com/players/nathaniel-phillips
+Premier League,2026,Joshua Zirkzee,Manchester United,9,1.22,1.22,1,0,-0.22,https://matchdaynightly.com/players/joshua-zirkzee
+Premier League,2026,Marcus Rashford,Manchester United,4,1.21,1.21,0,0,-1.21,https://matchdaynightly.com/players/marcus-rashford
+Premier League,2026,Georginio Rutter,Brighton and Hove Albion,9,1.21,1.21,0,0,-1.21,https://matchdaynightly.com/players/georginio-rutter
+Championship,2026,Rhian Brewster,Derby County,9,1.21,1.21,2,0,0.79,https://matchdaynightly.com/players/rhian-brewster
+Championship,2026,Jason Knight,Bristol City,12,1.2,1.2,1,0,-0.2,https://matchdaynightly.com/players/jason-knight
+Premier League,2026,Luke O'Nien,Sunderland,4,1.2,1.2,1,0,-0.2,https://matchdaynightly.com/players/luke-o-nien
+Premier League,2026,Jérémy Jacquet,Liverpool,6,1.2,1.2,0,0,-1.2,https://matchdaynightly.com/players/jeremy-jacquet
+Championship,2026,Rabby Nzingoula,West Bromwich Albion,14,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/rabby-nzingoula
+Premier League,2026,Roméo Lavia,Chelsea,5,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/romeo-lavia
+Premier League,2026,Sandro Tonali,Tottenham Hotspur,11,1.19,1.19,0,0,-1.19,https://matchdaynightly.com/players/sandro-tonali
+Championship,2026,Myles Peart-Harris,Middlesbrough,4,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/myles-peart-harris
+Premier League,2026,Chemsdine Talbi,Sunderland,7,1.19,1.19,0,0,-1.19,https://matchdaynightly.com/players/chemsdine-talbi
+Premier League,2026,Cody Gakpo,Liverpool,7,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/cody-gakpo
+Premier League,2026,Riccardo Calafiori,Arsenal,7,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/riccardo-calafiori
+Championship,2026,Ruairi McConville,Norwich City,11,1.19,1.19,2,0,0.81,https://matchdaynightly.com/players/ruairi-mcconville
+Premier League,2026,Semi Ajayi,Hull City,6,1.19,1.19,1,0,-0.19,https://matchdaynightly.com/players/semi-ajayi
+Championship,2026,Amin Nabizada,Watford,10,1.17,1.17,3,0,1.83,https://matchdaynightly.com/players/amin-nabizada
+Championship,2026,Andrew Moran,Preston North End,6,1.17,1.17,1,0,-0.17,https://matchdaynightly.com/players/andrew-moran
+Championship,2026,Max Conway,Bolton Wanderers,10,1.17,1.17,0,0,-1.17,https://matchdaynightly.com/players/max-conway
+Championship,2026,Chiedozie Ogbene,Lincoln City,6,1.17,1.17,0,0,-1.17,https://matchdaynightly.com/players/chiedozie-ogbene
+Championship,2026,Christoph Klarer,Birmingham City,6,1.16,1.16,1,0,-0.16,https://matchdaynightly.com/players/christoph-klarer
+Premier League,2026,Pedro Porro,Tottenham Hotspur,8,1.16,1.16,0,0,-1.16,https://matchdaynightly.com/players/pedro-porro
+Championship,2026,Jordan James,Wolverhampton Wanderers,10,1.15,1.15,2,0,0.85,https://matchdaynightly.com/players/jordan-james
+Premier League,2026,Chris Wood,Nottingham Forest,6,1.15,1.15,0,0,-1.15,https://matchdaynightly.com/players/chris-wood
+Championship,2026,Liam Lindsay,Preston North End,4,1.15,1.15,1,0,-0.15,https://matchdaynightly.com/players/liam-lindsay
+Championship,2026,Jonathan Varane,Queens Park Rangers,10,1.14,1.14,1,0,-0.14,https://matchdaynightly.com/players/jonathan-varane
+Championship,2026,Colby Bishop,Portsmouth,4,1.14,1.14,1,0,-0.14,https://matchdaynightly.com/players/colby-bishop
+Championship,2026,Rocco Vata,Watford,10,1.13,1.13,0,0,-1.13,https://matchdaynightly.com/players/rocco-vata
+Championship,2026,Harrison Burrows,Sheffield United,9,1.13,1.13,0,0,-1.13,https://matchdaynightly.com/players/harrison-burrows
+Championship,2026,Thierry Small,Preston North End,7,1.13,1.13,2,0,0.87,https://matchdaynightly.com/players/thierry-small
+Championship,2026,Léo Leroy,Preston North End,7,1.13,1.13,1,0,-0.13,https://matchdaynightly.com/players/leo-leroy
+Championship,2026,Harry Darling,Norwich City,10,1.12,1.12,2,0,0.88,https://matchdaynightly.com/players/harry-darling
+Championship,2026,Krystian Bielik,Cardiff City,5,1.12,1.12,0,0,-1.12,https://matchdaynightly.com/players/krystian-bielik
+Premier League,2026,Fábio Carvalho,Brentford,2,1.11,1.11,2,0,0.89,https://matchdaynightly.com/players/fabio-carvalho
+Premier League,2026,Ryan Christie,Bournemouth,7,1.11,1.11,0,0,-1.11,https://matchdaynightly.com/players/ryan-christie
+Championship,2026,Liam Kitching,Sheffield United,9,1.11,1.11,0,0,-1.11,https://matchdaynightly.com/players/liam-kitching
+Championship,2026,Benjamin Whiteman,Wrexham,12,1.11,1.11,1,0,-0.11,https://matchdaynightly.com/players/benjamin-whiteman
+Championship,2026,Joe Worrall,Wrexham,7,1.11,1.11,2,0,0.89,https://matchdaynightly.com/players/joe-worrall
+Premier League,2026,Youri Tielemans,Manchester United,10,1.11,1.11,1,0,-0.11,https://matchdaynightly.com/players/youri-tielemans
+Championship,2026,Keven Schlotterbeck,Southampton,12,1.1,1.1,2,0,0.9,https://matchdaynightly.com/players/keven-schlotterbeck
+Premier League,2026,Harry Maguire,Manchester United,9,1.1,1.1,0,0,-1.1,https://matchdaynightly.com/players/harry-maguire
+Premier League,2026,Joe Gelhardt,Hull City,3,1.09,1.09,1,0,-0.09,https://matchdaynightly.com/players/joe-gelhardt
+Premier League,2026,Jérémy Doku,Manchester City,9,1.09,1.09,1,0,-0.09,https://matchdaynightly.com/players/jeremy-doku
+Championship,2026,Neto Borges,Middlesbrough,10,1.08,1.08,1,0,-0.08,https://matchdaynightly.com/players/neto-borges
+Premier League,2026,Mohamed-Ali Cho,Hull City,8,1.08,1.08,1,0,-0.08,https://matchdaynightly.com/players/mohamed-ali-cho
+Premier League,2026,Antoine Semenyo,Manchester City,8,1.06,1.06,2,0,0.94,https://matchdaynightly.com/players/antoine-semenyo
+Championship,2026,Mark Sykes,Millwall,13,1.06,1.06,3,0,1.94,https://matchdaynightly.com/players/mark-sykes
+Premier League,2026,Abdul Fatawu Issahaku,Ipswich Town,9,1.06,1.06,0,0,-1.06,https://matchdaynightly.com/players/abdul-fatawu-issahaku
+Championship,2026,Gibson Yah,Bristol City,7,1.06,1.06,0,0,-1.06,https://matchdaynightly.com/players/gibson-yah
+Championship,2026,Jack McGlynn,Stoke City,15,1.05,1.05,5,0,3.95,https://matchdaynightly.com/players/jack-mcglynn
+Championship,2026,Alfie Lloyd,Queens Park Rangers,6,1.05,1.05,1,0,-0.05,https://matchdaynightly.com/players/alfie-lloyd
+Championship,2026,Atsuki Ito,Bolton Wanderers,9,1.05,1.05,3,0,1.95,https://matchdaynightly.com/players/atsuki-ito
+Premier League,2026,Conor Gallagher,Tottenham Hotspur,6,1.05,1.05,1,0,-0.05,https://matchdaynightly.com/players/conor-gallagher
+Championship,2026,Patrick Roberts,Birmingham City,8,1.05,1.05,0,0,-1.05,https://matchdaynightly.com/players/patrick-roberts
+Championship,2026,Romelle Donovan,Sheffield United,9,1.04,1.04,1,0,-0.04,https://matchdaynightly.com/players/romelle-donovan
+Championship,2026,Jenson Metcalfe,Millwall,10,1.04,1.04,1,0,-0.04,https://matchdaynightly.com/players/jenson-metcalfe
+Premier League,2026,Anton Stach,Leeds United,9,1.03,1.03,1,0,-0.03,https://matchdaynightly.com/players/anton-stach
+Championship,2026,Paris Maghoma,Norwich City,10,1.02,1.02,5,0,3.98,https://matchdaynightly.com/players/paris-maghoma
+Premier League,2026,Josko Gvardiol,Manchester City,8,1.01,1.01,1,0,-0.01,https://matchdaynightly.com/players/josko-gvardiol
+Premier League,2026,Jarrad Branthwaite,Everton,8,1.01,1.01,0,0,-1.01,https://matchdaynightly.com/players/jarrad-branthwaite
+Championship,2026,Samuel Edozie,Southampton,5,1.01,1.01,1,0,-0.01,https://matchdaynightly.com/players/samuel-edozie
+Premier League,2026,Malick Thiaw,Newcastle United,3,1,1,1,0,0,https://matchdaynightly.com/players/malick-thiaw
+Championship,2026,Jamie Vardy,Burnley,6,1,1,1,0,0,https://matchdaynightly.com/players/jamie-vardy
+Championship,2026,Othmane Maamma,Watford,8,1,1,0,0,-1,https://matchdaynightly.com/players/othmane-maamma
+Premier League,2026,Mikel Merino,Arsenal,5,0.99,0.99,0,0,-0.99,https://matchdaynightly.com/players/mikel-merino
+Premier League,2026,João Gomes,Aston Villa,4,0.99,0.99,2,0,1.01,https://matchdaynightly.com/players/joao-gomes
+Championship,2026,Adam Reach,Lincoln City,12,0.99,0.99,1,0,0.01,https://matchdaynightly.com/players/adam-reach
+Championship,2026,Ryan Hedges,Derby County,6,0.98,0.98,0,0,-0.98,https://matchdaynightly.com/players/ryan-hedges
+Championship,2026,Ronald,Swansea City,8,0.98,0.98,2,0,1.02,https://matchdaynightly.com/players/ronald
+Championship,2026,Branimir Mlacic,Watford,6,0.98,0.98,0,0,-0.98,https://matchdaynightly.com/players/branimir-mlacic
+Championship,2026,Nasser Djiga,Wolverhampton Wanderers,7,0.98,0.98,0,0,-0.98,https://matchdaynightly.com/players/nasser-djiga
+Premier League,2026,Sander Berge,Fulham,9,0.97,0.97,0,0,-0.97,https://matchdaynightly.com/players/sander-berge
+Premier League,2026,Lewis Hall,Newcastle United,8,0.97,0.97,1,0,0.03,https://matchdaynightly.com/players/lewis-hall
+Premier League,2026,Michael Kayode,Brentford,6,0.97,0.97,1,0,0.03,https://matchdaynightly.com/players/michael-kayode
+Championship,2026,Josh Laurent,Burnley,12,0.97,0.97,1,0,0.03,https://matchdaynightly.com/players/josh-laurent
+Championship,2026,Kareem Tunde,West Bromwich Albion,9,0.97,0.97,0,0,-0.97,https://matchdaynightly.com/players/kareem-tunde
+Premier League,2026,Junior Kroupi,Bournemouth,4,0.96,0.96,0,0,-0.96,https://matchdaynightly.com/players/junior-kroupi
+Championship,2026,Xavier Simons,Bolton Wanderers,8,0.95,0.95,1,0,0.05,https://matchdaynightly.com/players/xavier-simons
+Championship,2026,Ashley Phillips,Middlesbrough,8,0.95,0.95,2,0,1.05,https://matchdaynightly.com/players/ashley-phillips
+Premier League,2026,Christos Tzolis,Arsenal,4,0.94,0.94,0,0,-0.94,https://matchdaynightly.com/players/christos-tzolis
+Championship,2026,Tyrese Shade,Portsmouth,11,0.93,0.93,1,0,0.07,https://matchdaynightly.com/players/tyrese-shade
+Championship,2026,Ethan Laird,Birmingham City,7,0.93,0.93,1,0,0.07,https://matchdaynightly.com/players/ethan-laird
+Championship,2026,Marko Stamenic,Swansea City,10,0.93,0.93,0,0,-0.93,https://matchdaynightly.com/players/marko-stamenic
+Championship,2026,Paik Seung-Ho,Birmingham City,3,0.92,0.92,1,0,0.08,https://matchdaynightly.com/players/paik-seung-ho
+Premier League,2026,James Justin,Leeds United,8,0.92,0.92,1,0,0.08,https://matchdaynightly.com/players/james-justin
+Premier League,2026,Elliot Anderson,Manchester City,9,0.92,0.92,1,0,0.08,https://matchdaynightly.com/players/elliot-anderson
+Premier League,2026,Malick Yalcouyé,Brighton and Hove Albion,4,0.92,0.92,2,0,1.08,https://matchdaynightly.com/players/malick-yalcouye
+Championship,2026,Henrik Meister,Derby County,6,0.91,0.91,0,0,-0.91,https://matchdaynightly.com/players/henrik-meister
+Premier League,2026,Neco Williams,Nottingham Forest,9,0.91,0.91,1,0,0.09,https://matchdaynightly.com/players/neco-williams
+Championship,2026,Kyliane Dong,Bolton Wanderers,9,0.91,0.91,0,0,-0.91,https://matchdaynightly.com/players/kyliane-dong
+Premier League,2026,Mamadou Sangaré,Brentford,8,0.9,0.9,0,0,-0.9,https://matchdaynightly.com/players/mamadou-sangare
+Championship,2026,Ben Johnson,Stoke City,11,0.9,0.9,1,0,0.1,https://matchdaynightly.com/players/ben-johnson
+Championship,2026,Anis Ben Slimane,Norwich City,8,0.89,0.89,0,0,-0.89,https://matchdaynightly.com/players/anis-ben-slimane
+Championship,2026,Leo Castledine,Middlesbrough,5,0.89,0.89,1,0,0.11,https://matchdaynightly.com/players/leo-castledine
+Championship,2026,Tyrese Campbell,Sheffield United,5,0.89,0.89,0,0,-0.89,https://matchdaynightly.com/players/tyrese-campbell
+Championship,2026,Tyler Bindon,Charlton Athletic,4,0.89,0.89,1,0,0.11,https://matchdaynightly.com/players/tyler-bindon
+Premier League,2026,Rúben Dias,Manchester City,4,0.88,0.88,0,0,-0.88,https://matchdaynightly.com/players/ruben-dias
+Championship,2026,Hugo Bueno,Wolverhampton Wanderers,9,0.88,0.88,0,0,-0.88,https://matchdaynightly.com/players/hugo-bueno
+Premier League,2026,Tatsuhiro Sakamoto,Coventry City,9,0.87,0.87,2,0,1.13,https://matchdaynightly.com/players/tatsuhiro-sakamoto
+Championship,2026,Tahith Chong,Sheffield United,7,0.87,0.87,1,0,0.13,https://matchdaynightly.com/players/tahith-chong
+Championship,2026,Chris Forino,Bolton Wanderers,9,0.87,0.87,1,0,0.13,https://matchdaynightly.com/players/chris-forino
+Championship,2026,Romain Esse,Millwall,6,0.87,0.87,0,0,-0.87,https://matchdaynightly.com/players/romain-esse
+Championship,2026,Jacob Bruun Larsen,Burnley,6,0.86,0.86,2,0,1.14,https://matchdaynightly.com/players/jacob-bruun-larsen
+Championship,2026,Joe Rankin-Costello,Charlton Athletic,5,0.86,0.86,1,0,0.14,https://matchdaynightly.com/players/joe-rankin-costello
+Premier League,2026,Ezri Konsa,Arsenal,3,0.86,0.86,1,0,0.14,https://matchdaynightly.com/players/ezri-konsa
+Championship,2026,Kenny McLean,Norwich City,11,0.85,0.85,1,0,0.15,https://matchdaynightly.com/players/kenny-mclean
+Championship,2026,Mattie Pollock,Watford,6,0.85,0.85,0,0,-0.85,https://matchdaynightly.com/players/mattie-pollock
+Premier League,2026,Noah Sadiki,Sunderland,7,0.85,0.85,0,0,-0.85,https://matchdaynightly.com/players/noah-sadiki
+Championship,2026,Alex Robertson,Cardiff City,16,0.84,0.84,1,0,0.16,https://matchdaynightly.com/players/alex-robertson
+Championship,2026,Harvey Knibbs,Charlton Athletic,6,0.84,0.84,0,0,-0.84,https://matchdaynightly.com/players/harvey-knibbs
+Premier League,2026,David Affengruber,Fulham,4,0.84,0.84,0,0,-0.84,https://matchdaynightly.com/players/david-affengruber
+Championship,2026,James Bree,Southampton,7,0.84,0.84,2,0,1.16,https://matchdaynightly.com/players/james-bree
+Premier League,2026,Brian Madjo,Aston Villa,2,0.84,0.84,2,0,1.16,https://matchdaynightly.com/players/brian-madjo
+Premier League,2026,Yann Gboho,Coventry City,6,0.83,0.83,1,0,0.17,https://matchdaynightly.com/players/yann-gboho
+Championship,2026,Jed Wallace,Bristol City,10,0.83,0.83,1,0,0.17,https://matchdaynightly.com/players/jed-wallace
+Championship,2026,Stanley Mills,Preston North End,9,0.83,0.83,0,0,-0.83,https://matchdaynightly.com/players/stanley-mills
+Championship,2026,Micah Mbick,Charlton Athletic,3,0.83,0.83,0,0,-0.83,https://matchdaynightly.com/players/micah-mbick
+Premier League,2026,Hugo Larsson,Fulham,5,0.82,0.82,1,0,0.18,https://matchdaynightly.com/players/hugo-larsson
+Championship,2026,Harry Whitwell,West Bromwich Albion,8,0.82,0.82,1,0,0.18,https://matchdaynightly.com/players/harry-whitwell
+Premier League,2026,Lukas Nmecha,Leeds United,6,0.82,0.82,0,0,-0.82,https://matchdaynightly.com/players/lukas-nmecha
+Premier League,2026,Tarik Muharemovic,Leeds United,7,0.82,0.82,0,0,-0.82,https://matchdaynightly.com/players/tarik-muharemovic
+Championship,2026,Million Manhoef,Stoke City,5,0.81,0.81,0,0,-0.81,https://matchdaynightly.com/players/million-manhoef
+Premier League,2026,Harrison Armstrong,Everton,10,0.81,0.81,0,0,-0.81,https://matchdaynightly.com/players/harrison-armstrong
+Championship,2026,Conor Shaughnessy,Portsmouth,4,0.8,0.8,1,0,0.2,https://matchdaynightly.com/players/conor-shaughnessy
+Premier League,2026,Jefferson Lerma,Crystal Palace,5,0.8,0.8,1,0,0.2,https://matchdaynightly.com/players/jefferson-lerma
+Premier League,2026,Micky van de Ven,Tottenham Hotspur,6,0.8,0.8,0,0,-0.8,https://matchdaynightly.com/players/micky-van-de-ven
+Premier League,2026,Xaver Schlager,Nottingham Forest,10,0.8,0.8,0,0,-0.8,https://matchdaynightly.com/players/xaver-schlager
+Premier League,2026,Sávio,Tottenham Hotspur,5,0.8,0.8,0,0,-0.8,https://matchdaynightly.com/players/savio
+Championship,2026,Bosun Lawal,Stoke City,9,0.79,0.79,0,0,-0.79,https://matchdaynightly.com/players/bosun-lawal
+Premier League,2026,Pau Torres,Aston Villa,6,0.79,0.79,0,0,-0.79,https://matchdaynightly.com/players/pau-torres
+Championship,2026,Sean McLoughlin,Blackburn Rovers,8,0.79,0.79,1,0,0.21,https://matchdaynightly.com/players/sean-mcloughlin
+Premier League,2026,Axel Disasi,Crystal Palace,2,0.79,0.79,0,0,-0.79,https://matchdaynightly.com/players/axel-disasi
+Premier League,2026,Nilson Angulo,Sunderland,4,0.78,0.78,1,0,0.22,https://matchdaynightly.com/players/nilson-angulo
+Championship,2026,Arne Engels,West Ham United,12,0.77,0.77,1,0,0.23,https://matchdaynightly.com/players/arne-engels
+Premier League,2026,Matias Fernandez-Pardo,Newcastle United,4,0.77,0.77,2,0,1.23,https://matchdaynightly.com/players/matias-fernandez-pardo
+Championship,2026,Oscar Fraulo,Derby County,6,0.77,0.77,1,0,0.23,https://matchdaynightly.com/players/oscar-fraulo
+Championship,2026,Anel Ahmedhodzic,Burnley,4,0.77,0.77,0,0,-0.77,https://matchdaynightly.com/players/anel-ahmedhodzic
+Championship,2026,Jordan Storey,Preston North End,6,0.77,0.77,0,0,-0.77,https://matchdaynightly.com/players/jordan-storey
+Championship,2026,George Thomason,Wrexham,6,0.77,0.77,3,0,2.23,https://matchdaynightly.com/players/george-thomason
+Championship,2026,Lloyd Jones,Charlton Athletic,4,0.77,0.77,2,0,1.23,https://matchdaynightly.com/players/lloyd-jones
+Championship,2026,John McAtee,Bolton Wanderers,3,0.76,0.76,0,0,-0.76,https://matchdaynightly.com/players/john-mcatee
+Championship,2026,Ben Chrisene,Norwich City,7,0.76,0.76,1,0,0.24,https://matchdaynightly.com/players/ben-chrisene
+Premier League,2026,Sorba Thomas,Hull City,6,0.76,0.76,1,0,0.24,https://matchdaynightly.com/players/sorba-thomas
+Championship,2026,Lamine Cissé,Stoke City,5,0.76,0.76,1,0,0.24,https://matchdaynightly.com/players/lamine-cisse
+Premier League,2026,Jurriën Timber,Arsenal,3,0.76,0.76,1,0,0.24,https://matchdaynightly.com/players/jurrien-timber
+Championship,2026,Elijah Just,Swansea City,12,0.76,0.76,1,0,0.24,https://matchdaynightly.com/players/elijah-just
+Championship,2026,Regan Poole,Portsmouth,4,0.75,0.75,0,0,-0.75,https://matchdaynightly.com/players/regan-poole
+Premier League,2026,Mathys Tel,Tottenham Hotspur,7,0.75,0.75,1,0,0.25,https://matchdaynightly.com/players/mathys-tel
+Premier League,2026,Ethan Ampadu,Leeds United,6,0.75,0.75,0,0,-0.75,https://matchdaynightly.com/players/ethan-ampadu
+Premier League,2026,Amine Adli,Bournemouth,5,0.74,0.74,1,0,0.26,https://matchdaynightly.com/players/amine-adli
+Premier League,2026,Callum Wilson,Brentford,6,0.74,0.74,2,0,1.26,https://matchdaynightly.com/players/callum-wilson
+Championship,2026,Sam Field,Norwich City,8,0.73,0.73,1,0,0.27,https://matchdaynightly.com/players/sam-field
+Championship,2026,Sonny Carey,Charlton Athletic,7,0.73,0.73,0,0,-0.73,https://matchdaynightly.com/players/sonny-carey
+Championship,2026,Martín Payero,Watford,10,0.73,0.73,0,0,-0.73,https://matchdaynightly.com/players/martin-payero
+Premier League,2026,Ian Maatsen,Aston Villa,9,0.73,0.73,0,0,-0.73,https://matchdaynightly.com/players/ian-maatsen
+Championship,2026,George Campbell,West Bromwich Albion,6,0.73,0.73,0,0,-0.73,https://matchdaynightly.com/players/george-campbell
+Premier League,2026,Virgil van Dijk,Liverpool,7,0.72,0.72,0,0,-0.72,https://matchdaynightly.com/players/virgil-van-dijk
+Premier League,2026,Anan Khalaili,Crystal Palace,6,0.72,0.72,1,0,0.28,https://matchdaynightly.com/players/anan-khalaili
+Championship,2026,Alan Mwamba,Charlton Athletic,3,0.72,0.72,0,0,-0.72,https://matchdaynightly.com/players/alan-mwamba
+Championship,2026,Zach Abbott,Southampton,3,0.72,0.72,0,0,-0.72,https://matchdaynightly.com/players/zach-abbott
+Premier League,2026,Ephron Mason-Clark,Coventry City,4,0.72,0.72,0,0,-0.72,https://matchdaynightly.com/players/ephron-mason-clark
+Championship,2026,Sam McCallum,Sheffield United,7,0.71,0.71,0,0,-0.71,https://matchdaynightly.com/players/sam-mccallum
+Premier League,2026,Tyler Dibling,Everton,4,0.71,0.71,1,0,0.29,https://matchdaynightly.com/players/tyler-dibling
+Premier League,2026,Estêvão,Chelsea,7,0.71,0.71,2,0,1.29,https://matchdaynightly.com/players/estevao
+Championship,2026,Luke Graham,Stoke City,4,0.71,0.71,1,0,0.29,https://matchdaynightly.com/players/luke-graham
+Championship,2026,Andrei Coubis,Lincoln City,6,0.71,0.71,1,0,0.29,https://matchdaynightly.com/players/andrei-coubis
+Championship,2026,Reo Hatate,Burnley,6,0.7,0.7,2,0,1.3,https://matchdaynightly.com/players/reo-hatate
+Championship,2026,Sam Bell,Bristol City,4,0.7,0.7,1,0,0.3,https://matchdaynightly.com/players/sam-bell
+Championship,2026,Alex Cochrane,Birmingham City,9,0.7,0.7,2,0,1.3,https://matchdaynightly.com/players/alex-cochrane
+Premier League,2026,Quinten Timber,Crystal Palace,5,0.69,0.69,0,0,-0.69,https://matchdaynightly.com/players/quinten-timber
+Premier League,2026,Lewis Koumas,Liverpool,6,0.69,0.69,0,0,-0.69,https://matchdaynightly.com/players/lewis-koumas
+Championship,2026,Danny Imray,Wrexham,9,0.69,0.69,1,0,0.31,https://matchdaynightly.com/players/danny-imray
+Championship,2026,Harry Clarke,Preston North End,8,0.68,0.68,0,0,-0.68,https://matchdaynightly.com/players/harry-clarke
+Premier League,2026,Victor Lindelöf,Aston Villa,3,0.68,0.68,0,0,-0.68,https://matchdaynightly.com/players/victor-lindelof
+Championship,2026,Lisav Eissat,Bristol City,7,0.68,0.68,1,0,0.32,https://matchdaynightly.com/players/lisav-eissat
+Premier League,2026,Timothy Castagne,Fulham,4,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/timothy-castagne
+Premier League,2026,James Garner,Everton,8,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/james-garner
+Championship,2026,Jack Stephens,Southampton,6,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/jack-stephens
+Premier League,2026,Jacob Ramsey,Newcastle United,6,0.67,0.67,1,0,0.33,https://matchdaynightly.com/players/jacob-ramsey
+Championship,2026,Oliver Sonne,Burnley,5,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/oliver-sonne
+Championship,2026,Madiodio Dia,Portsmouth,6,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/madiodio-dia
+Championship,2026,Perry Ng,Cardiff City,10,0.67,0.67,1,0,0.33,https://matchdaynightly.com/players/perry-ng
+Premier League,2026,Boubacar Kamara,Aston Villa,5,0.67,0.67,0,0,-0.67,https://matchdaynightly.com/players/boubacar-kamara
+Championship,2026,Jean-Ricner Bellegarde,Wolverhampton Wanderers,6,0.66,0.66,1,0,0.34,https://matchdaynightly.com/players/jean-ricner-bellegarde
+Championship,2026,Kristi Montgomery,Blackburn Rovers,6,0.66,0.66,2,0,1.34,https://matchdaynightly.com/players/kristi-montgomery
+Championship,2026,Bae Jun-Ho,Stoke City,3,0.66,0.66,0,0,-0.66,https://matchdaynightly.com/players/bae-jun-ho
+Premier League,2026,Tyrique George,Everton,9,0.65,0.65,1,0,0.35,https://matchdaynightly.com/players/tyrique-george
+Premier League,2026,Ibrahim Mbaye,Aston Villa,6,0.65,0.65,1,0,0.35,https://matchdaynightly.com/players/ibrahim-mbaye
+Premier League,2026,Sean Longstaff,Leeds United,6,0.65,0.65,2,0,1.35,https://matchdaynightly.com/players/sean-longstaff
+Premier League,2026,William Osula,Newcastle United,7,0.65,0.65,1,0,0.35,https://matchdaynightly.com/players/william-osula
+Championship,2026,Brad Potts,Preston North End,4,0.65,0.65,0,0,-0.65,https://matchdaynightly.com/players/brad-potts
+Premier League,2026,Ross Barkley,Aston Villa,8,0.65,0.65,0,0,-0.65,https://matchdaynightly.com/players/ross-barkley
+Championship,2026,Chris Mepham,West Bromwich Albion,5,0.64,0.64,0,0,-0.64,https://matchdaynightly.com/players/chris-mepham
+Championship,2026,Odin Bailey,Portsmouth,8,0.64,0.64,1,0,0.36,https://matchdaynightly.com/players/odin-bailey
+Premier League,2026,Nico O'Reilly,Manchester City,8,0.64,0.64,0,0,-0.64,https://matchdaynightly.com/players/nico-o-reilly
+Championship,2026,Jaydon Banel,Burnley,7,0.64,0.64,2,0,1.36,https://matchdaynightly.com/players/jaydon-banel
+Premier League,2026,Victor Torp,Coventry City,6,0.64,0.64,0,0,-0.64,https://matchdaynightly.com/players/victor-torp
+Championship,2026,Josh Windass,Wrexham,4,0.63,0.63,0,0,-0.63,https://matchdaynightly.com/players/josh-windass
+Premier League,2026,Chuba Akpom,Ipswich Town,3,0.63,0.63,1,0,0.37,https://matchdaynightly.com/players/chuba-akpom
+Championship,2026,Alfie Jones,Middlesbrough,1,0.62,0.62,1,0,0.38,https://matchdaynightly.com/players/alfie-jones
+Premier League,2026,Bobby Thomas,Coventry City,7,0.62,0.62,0,0,-0.62,https://matchdaynightly.com/players/bobby-thomas
+Championship,2026,Oscar Schwartau,Norwich City,8,0.62,0.62,1,0,0.38,https://matchdaynightly.com/players/oscar-schwartau
+Championship,2026,Glen Kamara,Queens Park Rangers,7,0.62,0.62,1,0,0.38,https://matchdaynightly.com/players/glen-kamara
+Championship,2026,Eric Bocat,Stoke City,9,0.61,0.61,2,0,1.39,https://matchdaynightly.com/players/eric-bocat
+Championship,2026,Boy Kemper,Queens Park Rangers,3,0.61,0.61,0,0,-0.61,https://matchdaynightly.com/players/boy-kemper
+Championship,2026,Luis Vázquez,Birmingham City,5,0.61,0.61,0,0,-0.61,https://matchdaynightly.com/players/luis-vazquez
+Premier League,2026,Ousmane Diomande,Nottingham Forest,5,0.6,0.6,0,0,-0.6,https://matchdaynightly.com/players/ousmane-diomande
+Premier League,2026,Liam Millar,Hull City,1,0.6,0.6,1,0,0.4,https://matchdaynightly.com/players/liam-millar
+Championship,2026,Luke Ayling,Middlesbrough,5,0.6,0.6,0,0,-0.6,https://matchdaynightly.com/players/luke-ayling
+Championship,2026,Oliver Arblaster,Sheffield United,5,0.59,0.59,2,0,1.41,https://matchdaynightly.com/players/oliver-arblaster
+Championship,2026,José Córdoba,Norwich City,4,0.59,0.59,0,0,-0.59,https://matchdaynightly.com/players/jose-cordoba
+Championship,2026,Daniel Kelly,Millwall,4,0.59,0.59,0,0,-0.59,https://matchdaynightly.com/players/daniel-kelly
+Premier League,2026,Nobel Mendy,Hull City,6,0.59,0.59,1,0,0.41,https://matchdaynightly.com/players/nobel-mendy
+Premier League,2026,Dara O'Shea,Ipswich Town,5,0.59,0.59,1,0,0.41,https://matchdaynightly.com/players/dara-o-shea
+Premier League,2026,Dwight McNeil,Crystal Palace,7,0.59,0.59,0,0,-0.59,https://matchdaynightly.com/players/dwight-mcneil
+Premier League,2026,Tyrick Mitchell,Crystal Palace,4,0.59,0.59,2,0,1.41,https://matchdaynightly.com/players/tyrick-mitchell
+Championship,2026,Stephen Welsh,Swansea City,5,0.58,0.58,0,0,-0.58,https://matchdaynightly.com/players/stephen-welsh
+Championship,2026,Sorba Thomas,Stoke City,3,0.58,0.58,0,0,-0.58,https://matchdaynightly.com/players/sorba-thomas
+Championship,2026,Ugo Raghouber,Burnley,6,0.58,0.58,1,0,0.42,https://matchdaynightly.com/players/ugo-raghouber
+Premier League,2026,Milos Kerkez,Liverpool,4,0.58,0.58,0,0,-0.58,https://matchdaynightly.com/players/milos-kerkez
+Premier League,2026,Calvin Bassey,Fulham,7,0.58,0.58,0,0,-0.58,https://matchdaynightly.com/players/calvin-bassey
+Championship,2026,Barney Stewart,West Bromwich Albion,6,0.58,0.58,1,0,0.42,https://matchdaynightly.com/players/barney-stewart
+Premier League,2026,Declan Rice,Arsenal,9,0.58,0.58,0,0,-0.58,https://matchdaynightly.com/players/declan-rice
+Premier League,2026,Jack Grealish,Everton,5,0.57,0.57,0,0,-0.57,https://matchdaynightly.com/players/jack-grealish
+Championship,2026,Ante Crnac,Norwich City,6,0.57,0.57,0,0,-0.57,https://matchdaynightly.com/players/ante-crnac
+Premier League,2026,Nico Elvedi,Leeds United,6,0.57,0.57,0,0,-0.57,https://matchdaynightly.com/players/nico-elvedi
+Premier League,2026,Daizen Maeda,Ipswich Town,6,0.57,0.57,1,0,0.43,https://matchdaynightly.com/players/daizen-maeda
+Championship,2026,Papa Diallo,Norwich City,3,0.56,0.56,1,0,0.44,https://matchdaynightly.com/players/papa-diallo
+Championship,2026,Max Arfsten,Middlesbrough,7,0.56,0.56,1,0,0.44,https://matchdaynightly.com/players/max-arfsten
+Championship,2026,Joe Williams,Bristol City,6,0.56,0.56,0,0,-0.56,https://matchdaynightly.com/players/joe-williams
+Championship,2026,Rio Cardines,Bristol City,9,0.56,0.56,1,0,0.44,https://matchdaynightly.com/players/rio-cardines
+Championship,2026,Dion Sanderson,Derby County,2,0.56,0.56,0,0,-0.56,https://matchdaynightly.com/players/dion-sanderson
+Premier League,2026,Jacob Murphy,Newcastle United,5,0.56,0.56,1,0,0.44,https://matchdaynightly.com/players/jacob-murphy
+Premier League,2026,Jake O'Brien,Everton,3,0.56,0.56,1,0,0.44,https://matchdaynightly.com/players/jake-o-brien
+Championship,2026,Corey Blackett-Taylor,Derby County,3,0.55,0.55,0,0,-0.55,https://matchdaynightly.com/players/corey-blackett-taylor
+Championship,2026,Jack Stacey,Norwich City,4,0.55,0.55,1,0,0.45,https://matchdaynightly.com/players/jack-stacey
+Championship,2026,Sam Greenwood,Bristol City,9,0.54,0.54,0,0,-0.54,https://matchdaynightly.com/players/sam-greenwood
+Championship,2026,Tristan Crama,Millwall,2,0.54,0.54,0,0,-0.54,https://matchdaynightly.com/players/tristan-crama
+Championship,2026,Jordan Zemura,Watford,8,0.54,0.54,1,0,0.46,https://matchdaynightly.com/players/jordan-zemura
+Premier League,2026,James Hill,Bournemouth,5,0.54,0.54,1,0,0.46,https://matchdaynightly.com/players/james-hill
+Championship,2026,David Ozoh,Derby County,4,0.54,0.54,0,0,-0.54,https://matchdaynightly.com/players/david-ozoh
+Championship,2026,Tammer Bany,West Bromwich Albion,3,0.54,0.54,0,0,-0.54,https://matchdaynightly.com/players/tammer-bany
+Premier League,2026,Regan Slater,Hull City,9,0.54,0.54,1,0,0.46,https://matchdaynightly.com/players/regan-slater
+Premier League,2026,Stephen Mfuni,Coventry City,6,0.54,0.54,1,0,0.46,https://matchdaynightly.com/players/stephen-mfuni
+Championship,2026,Stephy Mavididi,Watford,8,0.53,0.53,1,0,0.47,https://matchdaynightly.com/players/stephy-mavididi
+Championship,2026,Millenic Alli,Charlton Athletic,6,0.53,0.53,1,0,0.47,https://matchdaynightly.com/players/millenic-alli
+Premier League,2026,Daniel Muñoz,Nottingham Forest,7,0.52,0.52,0,0,-0.52,https://matchdaynightly.com/players/daniel-munoz
+Premier League,2026,Darío Osorio,Crystal Palace,4,0.52,0.52,0,0,-0.52,https://matchdaynightly.com/players/dario-osorio
+Premier League,2026,Harry Wilson,Leeds United,6,0.52,0.52,0,0,-0.52,https://matchdaynightly.com/players/harry-wilson
+Championship,2026,Luca Bombino,Stoke City,7,0.52,0.52,0,0,-0.52,https://matchdaynightly.com/players/luca-bombino
+Championship,2026,Augustus Kargbo,Blackburn Rovers,3,0.52,0.52,0,0,-0.52,https://matchdaynightly.com/players/augustus-kargbo
+Championship,2026,Gabriel Osho,Cardiff City,3,0.51,0.51,0,0,-0.51,https://matchdaynightly.com/players/gabriel-osho
+Premier League,2026,Kobbie Mainoo,Manchester United,8,0.51,0.51,0,0,-0.51,https://matchdaynightly.com/players/kobbie-mainoo
+Premier League,2026,Ryan Sessegnon,Fulham,7,0.51,0.51,1,0,0.49,https://matchdaynightly.com/players/ryan-sessegnon
+Premier League,2026,Brennan Johnson,Everton,6,0.5,0.5,0,0,-0.5,https://matchdaynightly.com/players/brennan-johnson
+Championship,2026,Rocco Shein,Portsmouth,6,0.5,0.5,0,0,-0.5,https://matchdaynightly.com/players/rocco-shein
+Championship,2026,Jordan Thompson,Preston North End,12,0.5,0.5,2,0,1.5,https://matchdaynightly.com/players/jordan-thompson
+Premier League,2026,Adam Wharton,Crystal Palace,7,0.49,0.49,1,0,0.51,https://matchdaynightly.com/players/adam-wharton
+Premier League,2026,Mikkel Damsgaard,Brentford,8,0.49,0.49,0,0,-0.49,https://matchdaynightly.com/players/mikkel-damsgaard
+Championship,2026,Rob Dickie,Bristol City,7,0.49,0.49,1,0,0.51,https://matchdaynightly.com/players/rob-dickie
+Premier League,2026,Diogo Dalot,Manchester United,7,0.49,0.49,0,0,-0.49,https://matchdaynightly.com/players/diogo-dalot
+Premier League,2026,Daniel James,Leeds United,3,0.49,0.49,0,0,-0.49,https://matchdaynightly.com/players/daniel-james
+Premier League,2026,Marc Guéhi,Manchester City,2,0.48,0.48,1,0,0.52,https://matchdaynightly.com/players/marc-guehi
+Premier League,2026,Dan Ballard,Sunderland,4,0.48,0.48,0,0,-0.48,https://matchdaynightly.com/players/dan-ballard
+Premier League,2026,Adam Smith,Bournemouth,4,0.48,0.48,0,0,-0.48,https://matchdaynightly.com/players/adam-smith
+Championship,2026,Mark McGuinness,Sheffield United,5,0.47,0.47,0,0,-0.47,https://matchdaynightly.com/players/mark-mcguinness
+Premier League,2026,Vitaly Janelt,Brentford,5,0.47,0.47,3,0,2.53,https://matchdaynightly.com/players/vitaly-janelt
+Premier League,2026,Archie Gray,Tottenham Hotspur,7,0.47,0.47,1,0,0.53,https://matchdaynightly.com/players/archie-gray
+Premier League,2026,Mateus Fernandes,Tottenham Hotspur,7,0.47,0.47,0,0,-0.47,https://matchdaynightly.com/players/mateus-fernandes
+Premier League,2026,Thomas Meunier,Sunderland,5,0.46,0.46,0,0,-0.46,https://matchdaynightly.com/players/thomas-meunier
+Championship,2026,Shane Duffy,Derby County,2,0.46,0.46,0,0,-0.46,https://matchdaynightly.com/players/shane-duffy
+Premier League,2026,Chema Andrés,Brighton and Hove Albion,5,0.46,0.46,1,0,0.54,https://matchdaynightly.com/players/chema-andres
+Championship,2026,Karamoko Dembélé,Queens Park Rangers,5,0.46,0.46,0,0,-0.46,https://matchdaynightly.com/players/karamoko-dembele
+Championship,2026,Callum Robinson,Cardiff City,4,0.46,0.46,2,0,1.54,https://matchdaynightly.com/players/callum-robinson
+Premier League,2026,Kevin Danso,Sunderland,3,0.46,0.46,0,0,-0.46,https://matchdaynightly.com/players/kevin-danso
+Championship,2026,Jacques Ekomié,Wrexham,6,0.46,0.46,3,0,2.54,https://matchdaynightly.com/players/jacques-ekomie
+Premier League,2026,Rodrigo Bentancur,Tottenham Hotspur,5,0.46,0.46,0,0,-0.46,https://matchdaynightly.com/players/rodrigo-bentancur
+Championship,2026,Derek Mazou-Sacko,Millwall,9,0.45,0.45,0,0,-0.45,https://matchdaynightly.com/players/derek-mazou-sacko
+Championship,2026,Dastan Satpaev,Burnley,4,0.45,0.45,0,0,-0.45,https://matchdaynightly.com/players/dastan-satpaev
+Championship,2026,David Turnbull,Cardiff City,6,0.45,0.45,0,0,-0.45,https://matchdaynightly.com/players/david-turnbull
+Premier League,2026,Dan Burn,Newcastle United,7,0.45,0.45,0,0,-0.45,https://matchdaynightly.com/players/dan-burn
+Premier League,2026,Jules Ahoka,Sunderland,5,0.44,0.44,0,0,-0.44,https://matchdaynightly.com/players/jules-ahoka
+Premier League,2026,William Saliba,Arsenal,1,0.44,0.44,0,0,-0.44,https://matchdaynightly.com/players/william-saliba
+Premier League,2026,Jair Cunha,Nottingham Forest,4,0.43,0.43,1,0,0.57,https://matchdaynightly.com/players/jair-cunha
+Premier League,2026,Matt Crooks,Hull City,4,0.43,0.43,0,0,-0.43,https://matchdaynightly.com/players/matt-crooks
+Championship,2026,Tom Bayliss,Lincoln City,7,0.43,0.43,1,0,0.57,https://matchdaynightly.com/players/tom-bayliss
+Championship,2026,Jayden Nelson,Bolton Wanderers,3,0.43,0.43,0,0,-0.43,https://matchdaynightly.com/players/jayden-nelson
+Championship,2026,Ryan Hardie,Bolton Wanderers,4,0.43,0.43,1,0,0.57,https://matchdaynightly.com/players/ryan-hardie
+Premier League,2026,Tim Iroegbunam,Hull City,4,0.43,0.43,1,0,0.57,https://matchdaynightly.com/players/tim-iroegbunam
+Championship,2026,Jayden Meghoma,Portsmouth,5,0.43,0.43,0,0,-0.43,https://matchdaynightly.com/players/jayden-meghoma
+Championship,2026,Mikey Johnston,West Bromwich Albion,3,0.42,0.42,1,0,0.58,https://matchdaynightly.com/players/mikey-johnston
+Premier League,2026,John Egan,Hull City,7,0.42,0.42,0,0,-0.42,https://matchdaynightly.com/players/john-egan
+Championship,2026,Lucas Pires,Burnley,5,0.42,0.42,0,0,-0.42,https://matchdaynightly.com/players/lucas-pires
+Premier League,2026,Costinha,Brighton and Hove Albion,5,0.41,0.41,0,0,-0.41,https://matchdaynightly.com/players/costinha
+Championship,2026,Ryan Alebiosu,Blackburn Rovers,9,0.41,0.41,0,0,-0.41,https://matchdaynightly.com/players/ryan-alebiosu
+Premier League,2026,Kenny Tete,Fulham,2,0.4,0.4,1,0,0.6,https://matchdaynightly.com/players/kenny-tete
+Premier League,2026,Ayyoub Bouaddi,Manchester City,5,0.4,0.4,0,0,-0.4,https://matchdaynightly.com/players/ayyoub-bouaddi
+Championship,2026,Dennis Cirkin,Queens Park Rangers,8,0.4,0.4,0,0,-0.4,https://matchdaynightly.com/players/dennis-cirkin
+Premier League,2026,Brenden Aaronson,Leeds United,3,0.4,0.4,1,0,0.6,https://matchdaynightly.com/players/brenden-aaronson
+Championship,2026,Matty James,Wrexham,4,0.4,0.4,0,0,-0.4,https://matchdaynightly.com/players/matty-james
+Premier League,2026,Ethan Pinnock,Coventry City,7,0.4,0.4,0,0,-0.4,https://matchdaynightly.com/players/ethan-pinnock
+Championship,2026,Zak Sturge,Millwall,6,0.39,0.39,0,0,-0.39,https://matchdaynightly.com/players/zak-sturge
+Premier League,2026,Ryan Yates,Nottingham Forest,4,0.39,0.39,1,0,0.61,https://matchdaynightly.com/players/ryan-yates
+Premier League,2026,Trey Nyoni,Liverpool,5,0.39,0.39,0,0,-0.39,https://matchdaynightly.com/players/trey-nyoni
+Championship,2026,Rayan Kolli,Queens Park Rangers,4,0.39,0.39,0,0,-0.39,https://matchdaynightly.com/players/rayan-kolli
+Premier League,2026,Promise David,Brighton and Hove Albion,1,0.39,0.39,0,0,-0.39,https://matchdaynightly.com/players/promise-david
+Championship,2026,Filip Lissah,Swansea City,5,0.39,0.39,1,0,0.61,https://matchdaynightly.com/players/filip-lissah
+Championship,2026,Jordi Osei-Tutu,Millwall,5,0.39,0.39,0,0,-0.39,https://matchdaynightly.com/players/jordi-osei-tutu
+Championship,2026,Sam Morsy,Blackburn Rovers,8,0.38,0.38,0,0,-0.38,https://matchdaynightly.com/players/sam-morsy
+Premier League,2026,Gabriel Gudmundsson,Leeds United,5,0.38,0.38,0,0,-0.38,https://matchdaynightly.com/players/gabriel-gudmundsson
+Championship,2026,Eiran Cashin,Derby County,3,0.38,0.38,0,0,-0.38,https://matchdaynightly.com/players/eiran-cashin
+Championship,2026,Yuki Ohashi,Blackburn Rovers,4,0.38,0.38,1,0,0.62,https://matchdaynightly.com/players/yuki-ohashi
+Premier League,2026,Lisandro Martínez,Manchester United,6,0.38,0.38,0,0,-0.38,https://matchdaynightly.com/players/lisandro-martinez
+Championship,2026,Caspar Jander,Southampton,2,0.37,0.37,0,0,-0.37,https://matchdaynightly.com/players/caspar-jander
+Premier League,2026,Álvaro Rodríguez,Bournemouth,4,0.37,0.37,0,0,-0.37,https://matchdaynightly.com/players/alvaro-rodriguez
+Championship,2026,Kyle Walker,Burnley,4,0.37,0.37,0,0,-0.37,https://matchdaynightly.com/players/kyle-walker
+Premier League,2026,Kevin,Fulham,5,0.37,0.37,0,0,-0.37,https://matchdaynightly.com/players/kevin
+Premier League,2026,Pascal Struijk,Brighton and Hove Albion,3,0.36,0.36,0,0,-0.36,https://matchdaynightly.com/players/pascal-struijk
+Championship,2026,Josh Murphy,Portsmouth,4,0.36,0.36,1,0,0.64,https://matchdaynightly.com/players/josh-murphy
+Premier League,2026,Myles Lewis-Skelly,Arsenal,5,0.36,0.36,0,0,-0.36,https://matchdaynightly.com/players/myles-lewis-skelly
+Premier League,2026,Charly Alcaraz,Everton,6,0.36,0.36,0,0,-0.36,https://matchdaynightly.com/players/charly-alcaraz
+Premier League,2026,Jaouen Hadjam,Brighton and Hove Albion,1,0.36,0.36,1,0,0.64,https://matchdaynightly.com/players/jaouen-hadjam
+Championship,2026,Callum O'Hare,Sheffield United,2,0.35,0.35,1,0,0.65,https://matchdaynightly.com/players/callum-o-hare
+Championship,2026,Gady Beyuku,Blackburn Rovers,7,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/gady-beyuku
+Championship,2026,Tom Fellows,Southampton,5,0.35,0.35,1,0,0.65,https://matchdaynightly.com/players/tom-fellows
+Premier League,2026,Joelinton,Newcastle United,3,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/joelinton
+Championship,2026,Kellen Fisher,Norwich City,4,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/kellen-fisher
+Premier League,2026,Valentín Barco,Chelsea,3,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/valentin-barco
+Championship,2026,Bright Osayi-Samuel,Birmingham City,8,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/bright-osayi-samuel
+Premier League,2026,Danny Welbeck,Chelsea,4,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/danny-welbeck
+Premier League,2026,Ferdi Kadıoğlu,Brighton and Hove Albion,6,0.35,0.35,0,0,-0.35,https://matchdaynightly.com/players/ferdi-kadioglu
+Championship,2026,Thomas Waddingham,Portsmouth,3,0.35,0.35,2,0,1.65,https://matchdaynightly.com/players/thomas-waddingham
+Premier League,2026,Chris Richards,Crystal Palace,6,0.34,0.34,0,0,-0.34,https://matchdaynightly.com/players/chris-richards
+Premier League,2026,Sidiki Cherif,Coventry City,5,0.34,0.34,1,0,0.66,https://matchdaynightly.com/players/sidiki-cherif
+Championship,2026,Joe Ward,Derby County,5,0.34,0.34,0,0,-0.34,https://matchdaynightly.com/players/joe-ward
+Premier League,2026,Jordan Henderson,Chelsea,3,0.34,0.34,2,0,1.66,https://matchdaynightly.com/players/jordan-henderson
+Championship,2026,Joel Bagan,Cardiff City,7,0.34,0.34,0,0,-0.34,https://matchdaynightly.com/players/joel-bagan
+Premier League,2026,Matthijs de Ligt,Manchester United,3,0.34,0.34,0,0,-0.34,https://matchdaynightly.com/players/matthijs-de-ligt
+Championship,2026,Sam Byram,Middlesbrough,2,0.34,0.34,0,0,-0.34,https://matchdaynightly.com/players/sam-byram
+Championship,2026,Marvin Ducksch,Birmingham City,5,0.32,0.32,0,0,-0.32,https://matchdaynightly.com/players/marvin-ducksch
+Premier League,2026,Chris Rigg,Sunderland,4,0.32,0.32,0,0,-0.32,https://matchdaynightly.com/players/chris-rigg
+Championship,2026,Zak Swanson,Portsmouth,9,0.32,0.32,2,0,1.68,https://matchdaynightly.com/players/zak-swanson
+Premier League,2026,Yankuba Minteh,Brighton and Hove Albion,2,0.32,0.32,0,0,-0.32,https://matchdaynightly.com/players/yankuba-minteh
+Championship,2026,Joshua Key,Swansea City,4,0.32,0.32,0,0,-0.32,https://matchdaynightly.com/players/joshua-key
+Premier League,2026,Gustavo Hamer,Coventry City,3,0.32,0.32,0,0,-0.32,https://matchdaynightly.com/players/gustavo-hamer
+Championship,2026,Alex Mowatt,Derby County,7,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/alex-mowatt
+Championship,2026,Cameron Pring,Bristol City,3,0.31,0.31,1,0,0.69,https://matchdaynightly.com/players/cameron-pring
+Championship,2026,Luca Stephenson,Bolton Wanderers,5,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/luca-stephenson
+Championship,2026,Eoin Toal,Bolton Wanderers,2,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/eoin-toal
+Championship,2026,Sonny Bradley,Lincoln City,2,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/sonny-bradley
+Championship,2026,Toti Gomes,Wolverhampton Wanderers,3,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/toti-gomes
+Premier League,2026,Nathan Collins,Brentford,2,0.31,0.31,0,0,-0.31,https://matchdaynightly.com/players/nathan-collins
+Championship,2026,Conor Coventry,Charlton Athletic,6,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/conor-coventry
+Premier League,2026,Adrien Truffert,Bournemouth,8,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/adrien-truffert
+Championship,2026,Kalvin Phillips,Sheffield United,6,0.3,0.3,1,0,0.7,https://matchdaynightly.com/players/kalvin-phillips
+Championship,2026,Maksym Talovierov,Stoke City,2,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/maksym-talovierov
+Championship,2026,George Tanner,Bristol City,8,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/george-tanner
+Championship,2026,Ivan Varfolomeev,Lincoln City,7,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/ivan-varfolomeev
+Premier League,2026,Antonee Robinson,Fulham,5,0.3,0.3,0,0,-0.3,https://matchdaynightly.com/players/antonee-robinson
+Championship,2026,Ben Davies,Bolton Wanderers,2,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/ben-davies-152898
+Championship,2026,Lucien Mahovo,Norwich City,3,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/lucien-mahovo
+Premier League,2026,Lewie Coyle,Hull City,5,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/lewie-coyle
+Premier League,2026,Reece James,Chelsea,3,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/reece-james
+Premier League,2026,Ellis Simms,Coventry City,2,0.29,0.29,1,0,0.71,https://matchdaynightly.com/players/ellis-simms
+Championship,2026,Tariq Lamptey,Queens Park Rangers,6,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/tariq-lamptey
+Premier League,2026,Shea Lacey,Manchester United,3,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/shea-lacey
+Premier League,2026,Loum Tchaouna,Coventry City,5,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/loum-tchaouna
+Premier League,2026,Noussair Mazraoui,Manchester United,2,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/noussair-mazraoui
+Premier League,2026,Lewis Miley,Newcastle United,4,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/lewis-miley
+Championship,2026,Callum Elder,Lincoln City,2,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/callum-elder
+Championship,2026,Junior Tchamadeu,Stoke City,3,0.29,0.29,0,0,-0.29,https://matchdaynightly.com/players/junior-tchamadeu
+Premier League,2026,Moisés Caicedo,Chelsea,4,0.29,0.29,1,0,0.71,https://matchdaynightly.com/players/moises-caicedo
+Championship,2026,Isaak Davies,Cardiff City,3,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/isaak-davies
+Championship,2026,Dan McNamara,Charlton Athletic,5,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/dan-mcnamara
+Championship,2026,Marc Bola,Watford,5,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/marc-bola
+Championship,2026,Issa Kaboré,Wrexham,5,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/issa-kabore
+Premier League,2026,Jaden Philogene,Ipswich Town,6,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/jaden-philogene
+Premier League,2026,Maxence Lacroix,Chelsea,3,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/maxence-lacroix
+Championship,2026,Kévin Keben,Watford,3,0.28,0.28,0,0,-0.28,https://matchdaynightly.com/players/kevin-keben
+Premier League,2026,Mats Wieffer,Brighton and Hove Albion,5,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/mats-wieffer
+Championship,2026,Akin Famewo,Bolton Wanderers,7,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/akin-famewo
+Championship,2026,Edson Álvarez,West Ham United,2,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/edson-alvarez
+Premier League,2026,Amar Dedic,Newcastle United,4,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/amar-dedic
+Championship,2026,Djibril Soumaré,Stoke City,6,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/djibril-soumare
+Championship,2026,Ryan Nyambe,Derby County,1,0.27,0.27,1,0,0.73,https://matchdaynightly.com/players/ryan-nyambe
+Premier League,2026,David Brooks,Bournemouth,2,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/david-brooks
+Championship,2026,Yerson Mosquera,Wolverhampton Wanderers,2,0.27,0.27,0,0,-0.27,https://matchdaynightly.com/players/yerson-mosquera
+Championship,2026,Flynn Downes,Southampton,5,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/flynn-downes
+Championship,2026,Rob Atkinson,Bristol City,4,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/rob-atkinson
+Premier League,2026,Malick Fofana,Sunderland,2,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/malick-fofana
+Premier League,2026,Florentino,Ipswich Town,3,0.26,0.26,2,0,1.74,https://matchdaynightly.com/players/florentino
+Championship,2026,Lewis Gibson,Preston North End,3,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/lewis-gibson
+Championship,2026,Marlon Pack,Portsmouth,6,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/marlon-pack
+Premier League,2026,Evann Guessand,Crystal Palace,3,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/evann-guessand
+Championship,2026,Tawanda Chirewa,Wolverhampton Wanderers,4,0.26,0.26,1,0,0.74,https://matchdaynightly.com/players/tawanda-chirewa
+Premier League,2026,Issa Diop,Ipswich Town,3,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/issa-diop
+Premier League,2026,Andy Robertson,Tottenham Hotspur,4,0.26,0.26,0,0,-0.26,https://matchdaynightly.com/players/andy-robertson
+Premier League,2026,Luke Shaw,Manchester United,3,0.26,0.26,1,0,0.74,https://matchdaynightly.com/players/luke-shaw
+Championship,2026,George Dobson,Wrexham,3,0.25,0.25,0,0,-0.25,https://matchdaynightly.com/players/george-dobson
+Championship,2026,Amadou Mbengue,Queens Park Rangers,3,0.25,0.25,0,0,-0.25,https://matchdaynightly.com/players/amadou-mbengue
+Championship,2026,Welington,Southampton,5,0.25,0.25,2,0,1.75,https://matchdaynightly.com/players/welington
+Championship,2026,Morgan Whittaker,Middlesbrough,3,0.25,0.25,0,0,-0.25,https://matchdaynightly.com/players/morgan-whittaker
+Championship,2026,Max Alleyne,Burnley,3,0.25,0.25,0,0,-0.25,https://matchdaynightly.com/players/max-alleyne
+Championship,2026,Elijah Adebayo,Bristol City,3,0.25,0.25,0,0,-0.25,https://matchdaynightly.com/players/elijah-adebayo
+Premier League,2026,Iliman Ndiaye,Everton,2,0.24,0.24,0,0,-0.24,https://matchdaynightly.com/players/iliman-ndiaye
+Premier League,2026,Elliot Stroud,Hull City,5,0.24,0.24,0,0,-0.24,https://matchdaynightly.com/players/elliot-stroud
+Premier League,2026,James Tarkowski,Everton,4,0.24,0.24,1,0,0.76,https://matchdaynightly.com/players/james-tarkowski
+Premier League,2026,Bazoumana Touré,Newcastle United,2,0.24,0.24,1,0,0.76,https://matchdaynightly.com/players/bazoumana-toure
+Championship,2026,Matt Clarke,Derby County,2,0.24,0.24,0,0,-0.24,https://matchdaynightly.com/players/matt-clarke
+Premier League,2026,Tyrone Mings,Aston Villa,2,0.24,0.24,0,0,-0.24,https://matchdaynightly.com/players/tyrone-mings
+Championship,2026,Cameron Bragg,Southampton,3,0.23,0.23,1,0,0.77,https://matchdaynightly.com/players/cameron-bragg
+Premier League,2026,Ben Chilwell,Crystal Palace,2,0.23,0.23,1,0,0.77,https://matchdaynightly.com/players/ben-chilwell
+Championship,2026,Darlin Yongwa,Norwich City,3,0.23,0.23,1,0,0.77,https://matchdaynightly.com/players/darlin-yongwa
+Premier League,2026,Marco Palestra,Chelsea,2,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/marco-palestra
+Premier League,2026,Taylor Harwood-Bellis,Aston Villa,4,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/taylor-harwood-bellis
+Premier League,2026,Leny Yoro,Manchester United,1,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/leny-yoro
+Championship,2026,Iyad Mohamed,Portsmouth,4,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/iyad-mohamed
+Premier League,2026,Matt O'Riley,Brighton and Hove Albion,1,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/matt-o-riley
+Premier League,2026,Jay Dasilva,Coventry City,3,0.23,0.23,1,0,0.77,https://matchdaynightly.com/players/jay-dasilva
+Championship,2026,Joe Rothwell,Sheffield United,3,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/joe-rothwell
+Championship,2026,Bertrand Traoré,Wolverhampton Wanderers,3,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/bertrand-traore
+Championship,2026,Sam Gallagher,Stoke City,4,0.23,0.23,2,0,1.77,https://matchdaynightly.com/players/sam-gallagher
+Championship,2026,Harry Pickering,Blackburn Rovers,4,0.23,0.23,0,0,-0.23,https://matchdaynightly.com/players/harry-pickering
+Premier League,2026,Malo Gusto,Chelsea,4,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/malo-gusto
+Premier League,2026,Mikey Moore,Tottenham Hotspur,2,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/mikey-moore
+Championship,2026,Calum Scanlon,Cardiff City,4,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/calum-scanlon
+Premier League,2026,Beto,Everton,2,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/beto
+Premier League,2026,Mateo Kovacic,Manchester City,1,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/mateo-kovacic
+Championship,2026,Dylan Lawlor,Cardiff City,1,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/dylan-lawlor
+Premier League,2026,Josh Acheampong,Chelsea,4,0.22,0.22,0,0,-0.22,https://matchdaynightly.com/players/josh-acheampong
+Championship,2026,Jack Robinson,Derby County,4,0.22,0.22,1,0,0.78,https://matchdaynightly.com/players/jack-robinson
+Premier League,2026,Abdoul Ouattara,Ipswich Town,5,0.22,0.22,1,0,0.78,https://matchdaynightly.com/players/abdoul-ouattara
+Premier League,2026,Mathias Jensen,Brentford,4,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/mathias-jensen
+Championship,2026,Filip Bilbija,Derby County,1,0.21,0.21,1,0,0.79,https://matchdaynightly.com/players/filip-bilbija
+Championship,2026,Dominic Hyam,Wrexham,3,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/dominic-hyam
+Championship,2026,Jay Fulton,Swansea City,4,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/jay-fulton
+Premier League,2026,Jens Hjertø-Dahl,Hull City,1,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/jens-hjerto-dahl
+Championship,2026,Conor McGrandles,Lincoln City,5,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/conor-mcgrandles
+Championship,2026,Boubacar Traoré,Wolverhampton Wanderers,2,0.21,0.21,0,0,-0.21,https://matchdaynightly.com/players/boubacar-traore
+Championship,2026,Soumaïla Coulibaly,Watford,1,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/soumaila-coulibaly
+Championship,2026,Hannibal Mejbri,Burnley,2,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/hannibal-mejbri
+Championship,2026,Igor Julio,Burnley,4,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/igor-julio
+Championship,2026,Jake Clarke-Salter,Queens Park Rangers,2,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/jake-clarke-salter
+Championship,2026,Nathaniel Chalobah,Charlton Athletic,1,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/nathaniel-chalobah
+Premier League,2026,Matty Cash,Aston Villa,2,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/matty-cash
+Championship,2026,Benjamin Arthur,Portsmouth,2,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/benjamin-arthur
+Premier League,2026,Yehor Yarmoliuk,Brentford,4,0.2,0.2,1,0,0.8,https://matchdaynightly.com/players/yehor-yarmoliuk
+Championship,2026,Hamza Choudhury,Sheffield United,5,0.2,0.2,0,0,-0.2,https://matchdaynightly.com/players/hamza-choudhury
+Championship,2026,Oliver Skipp,Charlton Athletic,3,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/oliver-skipp
+Premier League,2026,Callum Hudson-Odoi,Nottingham Forest,3,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/callum-hudson-odoi
+Championship,2026,Hjalmar Ekdal,Burnley,1,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/hjalmar-ekdal
+Premier League,2026,Ryan McAidoo,Manchester City,1,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/ryan-mcaidoo
+Premier League,2026,Nikola Milenkovic,Nottingham Forest,2,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/nikola-milenkovic
+Championship,2026,Max Cleworth,Wrexham,4,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/max-cleworth
+Premier League,2026,Carlos Baleba,Manchester United,4,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/carlos-baleba
+Championship,2026,Nathan Broadhead,Wrexham,2,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/nathan-broadhead
+Championship,2026,Ethan Erhahon,Bolton Wanderers,2,0.19,0.19,1,0,0.81,https://matchdaynightly.com/players/ethan-erhahon
+Premier League,2026,Vitalii Mykolenko,Everton,4,0.19,0.19,0,0,-0.19,https://matchdaynightly.com/players/vitalii-mykolenko
+Championship,2026,Omar Haktab Traoré,Watford,7,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/omar-haktab-traore
+Championship,2026,Sondre Langås,Derby County,1,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/sondre-langas
+Premier League,2026,Martín Zubimendi,Arsenal,2,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/martin-zubimendi
+Premier League,2026,Sven Botman,Newcastle United,4,0.18,0.18,1,0,0.82,https://matchdaynightly.com/players/sven-botman
+Championship,2026,Liam Morrison,Queens Park Rangers,1,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/liam-morrison
+Premier League,2026,Granit Xhaka,Sunderland,2,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/granit-xhaka
+Championship,2026,Brian De Keersmaecker,Bristol City,3,0.18,0.18,0,0,-0.18,https://matchdaynightly.com/players/brian-de-keersmaecker
+Premier League,2026,Ben Gannon-Doak,Bournemouth,2,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/ben-gannon-doak
+Championship,2026,Daniel Oyegoke,Lincoln City,5,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/daniel-oyegoke
+Premier League,2026,Hayden Hackney,Everton,6,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/hayden-hackney
+Premier League,2026,Lucas Gourna-Douath,Hull City,3,0.17,0.17,1,0,0.83,https://matchdaynightly.com/players/lucas-gourna-douath
+Championship,2026,Isaac Olaofe,Lincoln City,1,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/isaac-olaofe
+Championship,2026,Max Johnston,Derby County,4,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/max-johnston
+Premier League,2026,Wesley Fofana,Chelsea,2,0.17,0.17,0,0,-0.17,https://matchdaynightly.com/players/wesley-fofana
+Premier League,2026,Frank Onyeka,Coventry City,3,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/frank-onyeka
+Premier League,2026,Matt Grimes,Coventry City,5,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/matt-grimes
+Premier League,2026,Jaka Bijol,Leeds United,2,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/jaka-bijol
+Championship,2026,Bailey Cadamarteri,Wrexham,3,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/bailey-cadamarteri
+Premier League,2026,Sepp van den Berg,Brentford,2,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/sepp-van-den-berg
+Championship,2026,Luke McNally,Bristol City,2,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/luke-mcnally
+Championship,2026,Lewis Brunt,Bolton Wanderers,3,0.16,0.16,0,0,-0.16,https://matchdaynightly.com/players/lewis-brunt
+Championship,2026,Zak Lovelace,Millwall,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/zak-lovelace
+Championship,2026,Greg Docherty,Preston North End,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/greg-docherty
+Premier League,2026,Olivier Boscagli,Brighton and Hove Albion,5,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/olivier-boscagli
+Premier League,2026,Benjamin Sesko,Manchester United,3,0.15,0.15,1,0,0.85,https://matchdaynightly.com/players/benjamin-sesko
+Championship,2026,Ollie Scarles,West Ham United,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/ollie-scarles
+Championship,2026,Patrick Agyemang,Derby County,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/patrick-agyemang
+Championship,2026,Taylor Harwood-Bellis,Southampton,1,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/taylor-harwood-bellis
+Premier League,2026,Michael Keane,Everton,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/michael-keane
+Premier League,2026,Fabian Schär,Newcastle United,1,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/fabian-schar
+Premier League,2026,Andrey Santos,Manchester United,3,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/andrey-santos
+Championship,2026,Krépin Diatta,Watford,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/krepin-diatta
+Premier League,2026,Merlin Röhl,Everton,4,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/merlin-rohl
+Premier League,2026,Pep Chavarría,Chelsea,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/pep-chavarria
+Championship,2026,Noah Eile,Bristol City,2,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/noah-eile
+Premier League,2026,Abdukodir Khusanov,Manchester City,3,0.15,0.15,0,0,-0.15,https://matchdaynightly.com/players/abdukodir-khusanov
+Championship,2026,Casper De Norre,Millwall,3,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/casper-de-norre
+Premier League,2026,Daniel Muñoz,Crystal Palace,1,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/daniel-munoz
+Championship,2026,Tom Atcheson,Blackburn Rovers,2,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/tom-atcheson
+Championship,2026,Tomi Horvat,Bristol City,4,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/tomi-horvat
+Championship,2026,Armando Broja,Burnley,3,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/armando-broja
+Championship,2026,Yunus Konak,Lincoln City,4,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/yunus-konak
+Premier League,2026,Jacob Greaves,Ipswich Town,2,0.14,0.14,0,0,-0.14,https://matchdaynightly.com/players/jacob-greaves
+Championship,2026,Caleb Wiley,Preston North End,2,0.14,0.14,1,0,0.86,https://matchdaynightly.com/players/caleb-wiley
+Championship,2026,Gonçalo Franco,Swansea City,3,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/goncalo-franco
+Championship,2026,Jenson Seelt,Swansea City,3,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/jenson-seelt
+Premier League,2026,Rico Lewis,Manchester City,1,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/rico-lewis
+Premier League,2026,Tyler Adams,Bournemouth,4,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/tyler-adams
+Premier League,2026,Ben White,Arsenal,1,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/ben-white
+Championship,2026,Alfie Doughty,Millwall,2,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/alfie-doughty
+Premier League,2026,Geovany Quenda,Chelsea,3,0.13,0.13,0,0,-0.13,https://matchdaynightly.com/players/geovany-quenda
+Championship,2026,Airidas Golambeckis,West Ham United,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/airidas-golambeckis
+Championship,2026,Nathan Wood,Southampton,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/nathan-wood
+Championship,2026,Morato,West Ham United,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/morato
+Championship,2026,Brayann Pereira,West Bromwich Albion,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/brayann-pereira
+Championship,2026,Will Fish,Cardiff City,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/will-fish
+Championship,2026,Lewis Orford,West Ham United,3,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/lewis-orford
+Championship,2026,Elkan Baggott,Millwall,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/elkan-baggott
+Premier League,2026,Lucas Bergvall,Tottenham Hotspur,3,0.12,0.12,1,0,0.88,https://matchdaynightly.com/players/lucas-bergvall
+Championship,2026,Ryley Towler,Lincoln City,2,0.12,0.12,0,0,-0.12,https://matchdaynightly.com/players/ryley-towler
+Championship,2026,Dael Fry,Birmingham City,1,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/dael-fry
+Premier League,2026,Ryan Gravenberch,Liverpool,3,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/ryan-gravenberch
+Premier League,2026,Brooke Norton-Cuffy,Hull City,3,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/brooke-norton-cuffy
+Championship,2026,Ryan Longman,Wrexham,2,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/ryan-longman
+Championship,2026,Ronan Kpakio,Cardiff City,2,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/ronan-kpakio
+Premier League,2026,Matheus Nunes,Manchester City,1,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/matheus-nunes
+Championship,2026,Mathis Servais,Millwall,1,0.11,0.11,1,0,0.89,https://matchdaynightly.com/players/mathis-servais
+Championship,2026,Joël Veltman,West Ham United,3,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/joel-veltman
+Championship,2026,Kealey Adamson,Queens Park Rangers,3,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/kealey-adamson
+Premier League,2026,Marcelino Núñez,Ipswich Town,1,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/marcelino-nunez
+Championship,2026,Andrija Vukcevic,Preston North End,3,0.11,0.11,0,0,-0.11,https://matchdaynightly.com/players/andrija-vukcevic
+Championship,2026,Jackson Tchatchoua,Wolverhampton Wanderers,2,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/jackson-tchatchoua
+Championship,2026,Ryan Oné,Sheffield United,1,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/ryan-one
+Championship,2026,Kwadwo Baah,Watford,3,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/kwadwo-baah
+Premier League,2026,Tosin Adarabioyo,Tottenham Hotspur,1,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/tosin-adarabioyo
+Championship,2026,Lewis Travis,Derby County,2,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/lewis-travis
+Premier League,2026,Ibrahim Osman,Brighton and Hove Albion,1,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/ibrahim-osman
+Premier League,2026,Jannik Schuster,Brentford,1,0.1,0.1,0,0,-0.1,https://matchdaynightly.com/players/jannik-schuster
+Championship,2026,Mihailo Ivanovic,Millwall,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/mihailo-ivanovic
+Premier League,2026,Aaron Hickey,Brentford,2,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/aaron-hickey
+Premier League,2026,Ayden Heaven,Manchester United,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/ayden-heaven
+Championship,2026,Kyle Walker-Peters,West Ham United,2,0.09,0.09,1,0,0.91,https://matchdaynightly.com/players/kyle-walker-peters
+Premier League,2026,Caleb Yirenkyi,Coventry City,2,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/caleb-yirenkyi
+Premier League,2026,Emile Smith Rowe,Fulham,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/emile-smith-rowe
+Championship,2026,Joshua Ajala,West Ham United,2,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/joshua-ajala
+Championship,2026,Yanis Issoufou,Millwall,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/yanis-issoufou
+Championship,2026,Max Lott,Bolton Wanderers,2,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/max-lott
+Premier League,2026,Reinildo Mandava,Sunderland,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/reinildo-mandava
+Championship,2026,Tendayi Darikwa,Lincoln City,1,0.09,0.09,0,0,-0.09,https://matchdaynightly.com/players/tendayi-darikwa
+Premier League,2026,Dejan Kulusevski,Tottenham Hotspur,2,0.08,0.08,0,0,-0.08,https://matchdaynightly.com/players/dejan-kulusevski
+Championship,2026,Ryan Leonard,Millwall,1,0.08,0.08,0,0,-0.08,https://matchdaynightly.com/players/ryan-leonard
+Premier League,2026,Joe Gomez,Liverpool,1,0.08,0.08,0,0,-0.08,https://matchdaynightly.com/players/joe-gomez
+Championship,2026,Jeremy Ngakia,Watford,2,0.08,0.08,0,0,-0.08,https://matchdaynightly.com/players/jeremy-ngakia
+Premier League,2026,Milan van Ewijk,Coventry City,3,0.08,0.08,0,0,-0.08,https://matchdaynightly.com/players/milan-van-ewijk
+Premier League,2026,George Hemmings,Aston Villa,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/george-hemmings
+Championship,2026,Jairo Riedewald,Sheffield United,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/jairo-riedewald
+Premier League,2026,Ainsley Maitland-Niles,Everton,2,0.07,0.07,1,0,0.93,https://matchdaynightly.com/players/ainsley-maitland-niles
+Premier League,2026,Joe Rodon,Leeds United,2,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/joe-rodon
+Championship,2026,Svante Ingelsson,Stoke City,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/svante-ingelsson
+Championship,2026,Tom Hamer,Lincoln City,2,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/tom-hamer
+Premier League,2026,El Hadji Malick Diouf,Brentford,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/el-hadji-malick-diouf
+Premier League,2026,Alejandro Garnacho,Aston Villa,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/alejandro-garnacho
+Premier League,2026,Ola Aina,Nottingham Forest,2,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/ola-aina
+Championship,2026,Ezra Mayers,West Ham United,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/ezra-mayers
+Championship,2026,Charlie Taylor,Derby County,3,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/charlie-taylor
+Championship,2026,Jeremy Monga,Swansea City,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/jeremy-monga
+Premier League,2026,Sindre Egeli,Ipswich Town,1,0.07,0.07,0,0,-0.07,https://matchdaynightly.com/players/sindre-egeli
+Championship,2026,Josh Tymon,Swansea City,3,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/josh-tymon
+Championship,2026,Connor Roberts,Burnley,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/connor-roberts
+Championship,2026,Eoin Kenny,Portsmouth,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/eoin-kenny
+Premier League,2026,Omar Alderete,Sunderland,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/omar-alderete
+Championship,2026,Justin Obikwu,Queens Park Rangers,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/justin-obikwu
+Premier League,2026,Allan,Manchester City,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/allan
+Premier League,2026,Óscar Mingueza,Crystal Palace,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/oscar-mingueza
+Premier League,2026,Jaydee Canvot,Crystal Palace,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/jaydee-canvot
+Premier League,2026,Ben Davies,Tottenham Hotspur,1,0.06,0.06,1,0,0.94,https://matchdaynightly.com/players/ben-davies
+Championship,2026,Mason Melia,Lincoln City,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/mason-melia
+Premier League,2026,Macaulay Zepa,Fulham,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/macaulay-zepa
+Championship,2026,Milutin Osmajic,Preston North End,1,0.06,0.06,0,0,-0.06,https://matchdaynightly.com/players/milutin-osmajic
+Premier League,2026,Lewis Cook,Bournemouth,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/lewis-cook
+Championship,2026,Ben Gibson,Stoke City,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/ben-gibson
+Premier League,2026,Kostas Tsimikas,Liverpool,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/kostas-tsimikas
+Championship,2026,Odeluga Offiah,Preston North End,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/odeluga-offiah
+Premier League,2026,Ilyas Ansah,Hull City,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/ilyas-ansah
+Premier League,2026,Arnaud Kalimuendo,Nottingham Forest,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/arnaud-kalimuendo
+Premier League,2026,Habib Diarra,Sunderland,2,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/habib-diarra
+Championship,2026,Jacob Widell Zetterström,Derby County,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/jacob-widell-zetterstrom
+Premier League,2026,Jeremie Frimpong,Liverpool,2,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/jeremie-frimpong
+Premier League,2026,Tom Cairney,Fulham,2,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/tom-cairney
+Premier League,2026,Romaine Mundle,Sunderland,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/romaine-mundle
+Championship,2026,Taylor Gardner-Hickman,Birmingham City,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/taylor-gardner-hickman
+Premier League,2026,Nico González,Newcastle United,1,0.05,0.05,0,0,-0.05,https://matchdaynightly.com/players/nico-gonzalez
+Premier League,2026,Lewis Dunk,Brighton and Hove Albion,2,0.05,0.05,1,0,0.95,https://matchdaynightly.com/players/lewis-dunk
+Premier League,2026,Piero Hincapié,Arsenal,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/piero-hincapie
+Championship,2026,Conor Townsend,West Bromwich Albion,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/conor-townsend
+Premier League,2026,Cédric Kipré,Ipswich Town,2,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/cedric-kipre
+Championship,2026,Keshi Anderson,Portsmouth,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/keshi-anderson
+Championship,2026,Josh Cullen,Burnley,2,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/josh-cullen
+Championship,2026,Abdoulaye Kanté,Middlesbrough,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/abdoulaye-kante
+Championship,2026,Ali McCann,Preston North End,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/ali-mccann
+Premier League,2026,Ibrahim Sangaré,Nottingham Forest,3,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/ibrahim-sangare
+Premier League,2026,Sasa Lukic,Ipswich Town,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/sasa-lukic
+Premier League,2026,Daniel Jebbison,Bournemouth,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/daniel-jebbison
+Championship,2026,Yuri Ribeiro,Blackburn Rovers,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/yuri-ribeiro
+Championship,2026,Zak Vyner,Wrexham,1,0.04,0.04,0,0,-0.04,https://matchdaynightly.com/players/zak-vyner
+Premier League,2026,Cody Drameh,Hull City,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/cody-drameh
+Championship,2026,Jake Garrett,Blackburn Rovers,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/jake-garrett
+Premier League,2026,Tino Livramento,Newcastle United,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/tino-livramento
+Championship,2026,Kieran Trippier,Wolverhampton Wanderers,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/kieran-trippier
+Championship,2026,Federico Ravaglia,Watford,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/federico-ravaglia
+Premier League,2026,Sean Steur,Newcastle United,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/sean-steur
+Championship,2026,Kristoffer Lund,Birmingham City,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/kristoffer-lund
+Premier League,2026,Lucas Herrington,Hull City,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/lucas-herrington
+Premier League,2026,Kasey McAteer,Ipswich Town,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/kasey-mcateer
+Premier League,2026,Matteo Ruggeri,Aston Villa,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/matteo-ruggeri
+Championship,2026,Ben Sheaf,Wrexham,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/ben-sheaf
+Premier League,2026,Jorrel Hato,Chelsea,1,0.03,0.03,0,0,-0.03,https://matchdaynightly.com/players/jorrel-hato
+Premier League,2026,Jean-Mattéo Bahoya,Leeds United,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/jean-matteo-bahoya
+Championship,2026,Luke Brooke-Smith,Portsmouth,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/luke-brooke-smith
+Premier League,2026,Nick Woltemade,Newcastle United,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/nick-woltemade
+Championship,2026,Ghislain Konan,Wolverhampton Wanderers,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/ghislain-konan
+Premier League,2026,Ryan Giles,Hull City,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/ryan-giles
+Championship,2026,Soungoutou Magassa,West Ham United,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/soungoutou-magassa
+Premier League,2026,Michael Svoboda,Brighton and Hove Albion,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/michael-svoboda
+Premier League,2026,Tymur Tutierov,Sunderland,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/tymur-tutierov
+Premier League,2026,Dayann Méthalie,Sunderland,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/dayann-methalie
+Championship,2026,Adam Forshaw,Blackburn Rovers,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/adam-forshaw
+Championship,2026,Bashir Humphreys,Burnley,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/bashir-humphreys
+Premier League,2026,Exequiel Palacios,Ipswich Town,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/exequiel-palacios
+Championship,2026,Adam Randell,Bristol City,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/adam-randell
+Premier League,2026,Joachim Andersen,Fulham,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/joachim-andersen
+Championship,2026,Tomás Rigo,Stoke City,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/tomas-rigo
+Premier League,2026,Zavier Gozo,Crystal Palace,1,0.02,0.02,0,0,-0.02,https://matchdaynightly.com/players/zavier-gozo
+Premier League,2026,Aurèle Amenda,Coventry City,1,0.01,0.01,0,0,-0.01,https://matchdaynightly.com/players/aurele-amenda
+Premier League,2026,Lukás Hornícek,Newcastle United,1,0.01,0.01,0,0,-0.01,https://matchdaynightly.com/players/lukas-hornicek
+Championship,2026,George Wickens,Lincoln City,1,0,0,0,0,0,https://matchdaynightly.com/players/george-wickens

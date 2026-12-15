@@ -1,0 +1,365 @@
+competition,season,club,matches,goals_for_0_15,goals_for_16_30,goals_for_31_45,goals_for_45plus,goals_for_46_60,goals_for_61_75,goals_for_76_90,goals_for_90plus,goals_against_0_15,goals_against_16_30,goals_against_31_45,goals_against_45plus,goals_against_46_60,goals_against_61_75,goals_against_76_90,goals_against_90plus
+Premier League,2010,Arsenal,38,13,10,11,0,14,7,13,4,4,6,8,0,9,6,8,2
+Premier League,2010,Aston Villa,38,9,7,7,0,7,10,6,2,8,6,7,5,6,7,16,4
+Premier League,2010,Birmingham City,38,4,6,5,0,6,6,9,1,8,5,8,2,17,11,4,3
+Premier League,2010,Blackburn Rovers,38,4,10,5,4,10,4,7,2,3,8,5,0,17,14,11,1
+Premier League,2010,Blackpool,38,8,7,11,2,6,8,12,1,10,14,10,1,11,9,20,3
+Premier League,2010,Bolton Wanderers,38,5,4,8,1,7,12,11,4,10,5,5,1,11,9,11,4
+Premier League,2010,Chelsea,38,8,10,13,0,8,10,16,4,8,7,4,0,5,2,5,2
+Premier League,2010,Everton,38,5,5,13,0,8,6,9,5,6,12,5,0,4,13,5,0
+Premier League,2010,Fulham,38,6,6,6,1,13,8,7,2,8,8,9,2,5,8,3,0
+Premier League,2010,Liverpool,38,10,7,9,0,12,12,6,3,4,3,7,1,13,5,5,6
+Premier League,2010,Manchester City,38,13,11,9,0,8,14,5,0,3,7,4,0,2,6,7,4
+Premier League,2010,Manchester United,38,10,10,12,2,8,16,18,2,5,2,6,0,8,8,6,2
+Premier League,2010,Newcastle United,38,6,9,12,1,8,10,4,6,9,7,12,0,7,8,9,5
+Premier League,2010,Stoke City,38,1,8,6,1,12,4,7,7,7,9,11,0,5,4,10,2
+Premier League,2010,Sunderland,38,7,7,6,1,6,6,6,6,8,4,7,1,9,11,14,2
+Premier League,2010,Tottenham Hotspur,38,7,11,7,1,6,10,7,6,6,10,10,0,3,3,13,1
+Premier League,2010,West Bromwich Albion,38,7,6,6,0,13,9,14,1,11,13,11,1,13,12,7,3
+Premier League,2010,West Ham United,38,4,9,8,1,9,2,9,1,11,8,14,0,8,13,11,5
+Premier League,2010,Wigan Athletic,38,3,8,3,1,7,7,9,2,4,10,11,0,9,12,13,2
+Premier League,2010,Wolverhampton Wanderers,38,8,5,9,0,7,6,11,0,5,12,12,2,13,6,8,8
+Premier League,2011,Arsenal,38,12,11,10,1,10,14,10,6,9,8,8,1,5,9,7,2
+Premier League,2011,Aston Villa,38,4,6,6,1,5,6,8,1,8,12,5,0,8,10,6,4
+Premier League,2011,Blackburn Rovers,38,2,8,7,4,11,9,6,1,9,14,12,0,15,10,11,7
+Premier League,2011,Bolton Wanderers,38,5,8,5,2,4,14,6,2,7,8,13,1,19,15,12,2
+Premier League,2011,Chelsea,38,9,9,10,1,15,5,10,6,6,5,5,0,6,4,17,3
+Premier League,2011,Everton,38,3,8,6,1,7,9,13,3,3,4,9,1,4,12,6,1
+Premier League,2011,Fulham,38,7,4,9,0,9,9,9,1,6,5,9,3,7,4,12,5
+Premier League,2011,Liverpool,38,7,8,5,2,8,6,9,2,5,5,5,0,10,6,5,4
+Premier League,2011,Manchester City,38,5,12,12,1,19,22,12,10,0,1,4,1,8,8,6,1
+Premier League,2011,Manchester United,38,10,13,13,4,14,17,15,3,0,2,4,2,9,6,8,2
+Premier League,2011,Newcastle United,38,10,10,7,1,7,10,8,3,6,6,9,3,6,11,8,2
+Premier League,2011,Norwich City,38,8,6,9,1,7,7,12,2,10,12,4,3,7,15,10,5
+Premier League,2011,Queens Park Rangers,38,5,8,5,1,6,8,7,3,10,8,12,2,9,15,8,2
+Premier League,2011,Stoke City,38,5,4,5,0,4,9,8,1,7,11,11,0,7,6,8,3
+Premier League,2011,Sunderland,38,4,8,6,2,10,3,8,4,7,5,5,1,6,9,9,4
+Premier League,2011,Swansea City,38,9,4,7,1,10,4,7,2,7,6,6,2,10,10,7,3
+Premier League,2011,Tottenham Hotspur,38,11,7,11,1,7,21,4,4,3,5,7,0,12,7,5,2
+Premier League,2011,West Bromwich Albion,38,10,3,7,0,6,7,10,2,7,11,6,2,8,9,8,1
+Premier League,2011,Wigan Athletic,38,7,2,10,1,6,5,9,2,8,6,10,3,8,11,12,4
+Premier League,2011,Wolverhampton Wanderers,38,1,7,7,2,9,6,8,0,16,12,13,2,10,14,14,1
+Premier League,2012,Arsenal,38,9,6,12,1,13,13,13,5,4,8,10,0,4,9,1,1
+Premier League,2012,Aston Villa,38,6,5,9,2,10,5,9,1,7,6,10,2,13,15,12,4
+Premier League,2012,Chelsea,38,9,14,11,5,10,13,9,4,7,4,4,0,7,7,7,3
+Premier League,2012,Everton,38,9,8,14,1,8,5,7,3,12,3,2,3,3,5,11,1
+Premier League,2012,Fulham,38,6,7,8,2,5,10,10,2,7,7,10,0,11,13,9,3
+Premier League,2012,Liverpool,38,9,12,8,1,19,14,6,2,4,8,11,0,6,6,7,1
+Premier League,2012,Manchester City,38,6,5,13,2,8,15,14,3,4,6,3,0,7,8,3,3
+Premier League,2012,Manchester United,38,16,17,10,2,11,14,14,2,7,6,3,1,15,3,6,2
+Premier League,2012,Newcastle United,38,5,6,9,0,8,7,6,4,8,8,5,2,14,14,16,1
+Premier League,2012,Norwich City,38,5,6,7,0,6,8,8,1,6,8,11,1,11,8,11,2
+Premier League,2012,Queens Park Rangers,38,4,5,3,0,7,6,4,1,9,14,6,3,7,10,9,2
+Premier League,2012,Reading,38,5,6,4,0,4,8,15,1,6,10,12,2,9,16,14,4
+Premier League,2012,Southampton,38,7,5,9,2,9,10,6,1,6,6,18,1,6,10,12,1
+Premier League,2012,Stoke City,38,8,3,4,0,7,4,7,1,5,4,6,3,9,9,7,2
+Premier League,2012,Sunderland,38,3,7,9,3,4,10,4,1,7,9,7,2,11,6,10,2
+Premier League,2012,Swansea City,38,5,5,3,1,11,11,8,3,2,6,13,4,7,8,7,4
+Premier League,2012,Tottenham Hotspur,38,10,6,6,0,12,14,17,1,6,6,5,1,10,7,7,4
+Premier League,2012,West Bromwich Albion,38,3,5,9,1,9,11,12,3,7,9,11,2,4,9,12,3
+Premier League,2012,West Ham United,38,4,10,7,1,6,4,9,4,12,5,3,0,14,7,11,1
+Premier League,2012,Wigan Athletic,38,6,5,4,3,14,5,7,3,9,10,9,0,13,17,13,2
+Premier League,2013,Arsenal,38,8,6,11,0,14,16,10,3,7,8,5,0,5,6,9,1
+Premier League,2013,Aston Villa,38,7,7,6,2,1,9,7,0,10,10,10,1,8,11,6,5
+Premier League,2013,Cardiff City,38,5,3,1,1,8,7,3,4,9,10,12,2,9,6,16,10
+Premier League,2013,Chelsea,38,7,9,12,2,9,16,13,3,5,3,1,2,5,4,7,0
+Premier League,2013,Crystal Palace,38,4,5,4,0,5,3,10,2,3,7,8,1,13,9,5,2
+Premier League,2013,Everton,38,7,7,5,1,10,13,15,3,2,7,8,0,6,10,4,2
+Premier League,2013,Fulham,38,1,6,6,0,9,11,5,2,6,10,8,1,12,23,21,4
+Premier League,2013,Hull City,38,5,9,5,0,7,8,4,0,8,8,8,1,12,6,9,1
+Premier League,2013,Liverpool,38,15,22,21,1,16,12,11,3,4,9,5,3,8,9,11,1
+Premier League,2013,Manchester City,38,17,12,13,4,20,13,18,5,2,6,5,1,6,6,7,4
+Premier League,2013,Manchester United,38,5,9,12,1,13,12,9,3,7,7,7,1,8,5,6,2
+Premier League,2013,Newcastle United,38,4,9,8,0,7,4,6,5,4,10,6,4,9,13,10,3
+Premier League,2013,Norwich City,38,4,2,3,1,5,5,7,1,7,13,11,0,10,11,8,2
+Premier League,2013,Southampton,38,8,10,9,1,8,10,6,2,6,7,4,2,9,9,7,2
+Premier League,2013,Stoke City,38,3,8,11,1,6,6,9,1,6,1,13,0,13,10,8,1
+Premier League,2013,Sunderland,38,5,10,4,1,4,5,11,1,11,8,8,0,13,6,11,3
+Premier League,2013,Swansea City,38,8,6,3,3,10,9,11,4,7,9,6,2,11,11,5,3
+Premier League,2013,Tottenham Hotspur,38,1,7,12,0,13,12,6,4,9,7,9,0,11,6,8,1
+Premier League,2013,West Bromwich Albion,38,9,3,6,1,6,6,8,4,11,11,11,1,3,12,7,3
+Premier League,2013,West Ham United,38,5,5,5,3,7,6,7,2,4,4,12,1,7,10,11,2
+Premier League,2014,Arsenal,38,9,8,14,5,5,15,8,7,1,6,6,0,9,3,9,2
+Premier League,2014,Aston Villa,38,4,8,9,1,2,3,3,1,10,6,7,1,6,9,14,4
+Premier League,2014,Burnley,38,8,4,4,0,3,4,4,1,5,13,10,3,9,7,5,1
+Premier League,2014,Chelsea,38,15,9,12,1,6,14,16,0,4,6,5,2,5,2,7,1
+Premier League,2014,Crystal Palace,38,2,6,7,2,16,5,6,3,10,4,7,2,9,4,11,4
+Premier League,2014,Everton,38,7,9,8,0,6,5,9,4,3,7,8,1,5,15,11,0
+Premier League,2014,Hull City,38,2,6,8,0,9,4,2,2,10,3,8,1,6,11,9,3
+Premier League,2014,Leicester City,38,6,8,5,2,8,7,9,1,5,10,11,1,11,8,8,1
+Premier League,2014,Liverpool,38,8,8,5,0,7,12,10,2,7,7,9,1,8,7,5,4
+Premier League,2014,Manchester City,38,10,12,14,1,9,16,18,3,4,6,6,0,3,13,6,0
+Premier League,2014,Manchester United,38,8,15,9,1,10,8,7,4,5,5,5,0,4,10,7,1
+Premier League,2014,Newcastle United,38,1,4,8,0,9,9,9,0,10,11,5,2,16,7,7,5
+Premier League,2014,Queens Park Rangers,38,2,5,8,2,5,9,9,2,8,10,16,0,11,11,12,5
+Premier League,2014,Southampton,38,6,10,8,0,8,9,11,2,5,7,3,2,3,5,8,0
+Premier League,2014,Stoke City,38,8,6,16,0,5,3,7,3,8,6,9,1,5,8,7,1
+Premier League,2014,Sunderland,38,5,7,4,1,2,3,8,1,6,10,7,2,8,10,8,2
+Premier League,2014,Swansea City,38,6,8,4,1,5,10,9,3,4,7,11,0,8,10,8,1
+Premier League,2014,Tottenham Hotspur,38,11,8,6,2,9,9,10,3,9,12,6,0,9,10,7,0
+Premier League,2014,West Bromwich Albion,38,7,4,3,2,10,8,3,1,13,8,10,2,4,6,5,3
+Premier League,2014,West Ham United,38,5,6,7,1,11,10,4,0,3,7,10,1,6,7,8,5
+Premier League,2015,Arsenal,38,10,10,13,2,7,12,7,4,3,5,11,1,6,4,4,2
+Premier League,2015,Aston Villa,38,1,1,5,1,3,9,7,0,7,11,8,5,17,13,10,5
+Premier League,2015,Bournemouth,38,9,7,4,1,6,4,10,4,9,15,11,3,7,10,9,3
+Premier League,2015,Chelsea,38,9,9,7,4,9,9,8,4,0,6,13,1,11,8,13,1
+Premier League,2015,Crystal Palace,38,2,6,4,1,6,10,8,2,4,8,8,1,7,8,12,3
+Premier League,2015,Everton,38,5,14,9,2,9,6,11,3,5,6,12,4,6,7,12,3
+Premier League,2015,Leicester City,38,6,13,7,2,11,14,12,3,3,5,4,1,4,8,9,2
+Premier League,2015,Liverpool,38,5,11,9,3,9,14,8,4,7,7,4,1,7,11,9,4
+Premier League,2015,Manchester City,38,11,11,8,2,14,9,14,2,8,6,7,2,10,3,5,0
+Premier League,2015,Manchester United,38,5,8,6,2,10,9,8,1,6,5,3,0,2,8,9,2
+Premier League,2015,Newcastle United,38,4,4,9,0,4,11,10,2,10,9,7,3,14,7,10,5
+Premier League,2015,Norwich City,38,2,6,7,1,9,8,4,2,7,8,7,2,12,16,10,5
+Premier League,2015,Southampton,38,8,7,10,1,6,16,8,3,3,5,10,1,3,8,10,1
+Premier League,2015,Stoke City,38,8,7,2,0,12,1,10,1,5,7,8,3,7,12,11,2
+Premier League,2015,Sunderland,38,4,2,9,3,9,7,11,3,10,9,7,4,13,11,5,3
+Premier League,2015,Swansea City,38,3,10,8,2,4,10,4,1,9,8,2,0,10,14,7,2
+Premier League,2015,Tottenham Hotspur,38,6,10,12,3,9,14,13,2,2,7,7,0,2,5,11,1
+Premier League,2015,Watford,38,6,5,5,2,8,5,7,2,4,7,8,1,10,10,10,0
+Premier League,2015,West Bromwich Albion,38,5,4,8,1,7,3,4,2,5,11,6,2,7,7,8,2
+Premier League,2015,West Ham United,38,8,9,7,4,12,6,16,3,10,9,6,2,9,7,6,2
+Premier League,2016,Arsenal,38,7,8,11,1,15,12,14,9,6,6,4,1,12,9,4,2
+Premier League,2016,Bournemouth,38,9,8,8,2,5,8,13,2,7,15,7,0,12,13,6,7
+Premier League,2016,Burnley,38,7,5,4,0,6,6,9,2,5,6,5,5,9,13,7,5
+Premier League,2016,Chelsea,38,12,12,11,2,12,14,20,2,7,5,5,2,7,3,1,3
+Premier League,2016,Crystal Palace,38,5,5,7,0,7,12,11,3,9,7,11,3,5,9,14,5
+Premier League,2016,Everton,38,4,7,9,3,11,6,16,6,8,8,6,0,8,6,4,4
+Premier League,2016,Hull City,38,3,3,4,1,5,12,7,2,10,6,8,4,9,17,18,8
+Premier League,2016,Leicester City,38,8,5,9,1,13,3,7,2,9,6,15,3,8,9,11,2
+Premier League,2016,Liverpool,38,5,16,13,5,18,14,3,4,5,6,9,0,6,8,7,1
+Premier League,2016,Manchester City,38,9,13,14,0,14,11,14,5,8,2,7,0,7,5,8,2
+Premier League,2016,Manchester United,38,4,9,13,2,7,7,8,4,4,4,3,0,4,6,6,2
+Premier League,2016,Middlesbrough,38,5,5,4,1,5,4,2,1,5,9,11,2,9,10,4,3
+Premier League,2016,Southampton,38,5,7,6,1,8,3,8,3,7,2,8,1,10,6,12,2
+Premier League,2016,Stoke City,38,6,7,7,3,6,9,2,1,8,3,11,1,10,13,7,3
+Premier League,2016,Sunderland,38,2,2,5,2,2,8,6,2,9,6,10,2,10,10,17,5
+Premier League,2016,Swansea City,38,7,1,6,3,5,10,9,4,5,9,9,3,11,14,14,5
+Premier League,2016,Tottenham Hotspur,38,10,9,13,4,18,11,14,7,3,5,3,0,6,5,2,2
+Premier League,2016,Watford,38,9,2,4,2,10,7,3,3,4,10,17,4,15,6,9,3
+Premier League,2016,West Bromwich Albion,38,8,4,9,0,6,9,4,3,5,9,5,2,8,6,16,0
+Premier League,2016,West Ham United,38,7,6,5,1,5,10,10,3,8,10,8,1,12,8,13,4
+Premier League,2017,Arsenal,38,11,8,9,2,15,13,13,3,8,10,3,0,7,12,8,3
+Premier League,2017,Bournemouth,38,4,4,7,2,3,11,10,4,7,10,7,1,12,11,9,4
+Premier League,2017,Brighton and Hove Albion,38,5,6,4,1,10,6,2,0,8,7,8,1,9,8,12,1
+Premier League,2017,Burnley,38,4,5,7,0,1,10,8,1,4,7,0,1,4,13,6,4
+Premier League,2017,Chelsea,38,7,13,9,1,7,12,12,1,3,3,5,2,6,12,4,3
+Premier League,2017,Crystal Palace,38,6,6,6,0,7,5,11,4,9,9,9,2,9,6,10,1
+Premier League,2017,Everton,38,2,5,5,3,6,12,8,3,7,8,10,0,11,6,14,2
+Premier League,2017,Huddersfield Town,38,4,5,5,1,6,2,2,3,3,10,5,1,15,14,8,2
+Premier League,2017,Leicester City,38,9,10,5,2,9,8,7,6,8,5,12,1,13,9,11,1
+Premier League,2017,Liverpool,38,8,16,10,1,17,16,14,2,6,3,5,3,8,1,8,4
+Premier League,2017,Manchester City,38,12,20,12,1,19,17,20,5,3,2,5,2,4,7,2,2
+Premier League,2017,Manchester United,38,7,9,10,3,12,9,14,4,4,5,5,0,6,4,3,1
+Premier League,2017,Newcastle United,38,5,8,2,1,6,12,5,0,3,8,5,3,12,9,6,1
+Premier League,2017,Southampton,38,5,7,4,0,7,9,4,1,6,7,12,3,7,11,7,3
+Premier League,2017,Stoke City,38,2,3,10,2,7,5,5,1,8,11,4,2,11,17,14,1
+Premier League,2017,Swansea City,38,3,1,6,0,7,4,7,0,7,8,10,1,9,9,12,0
+Premier League,2017,Tottenham Hotspur,38,7,11,7,2,20,12,11,4,8,6,2,1,3,6,7,3
+Premier League,2017,Watford,38,8,2,5,2,4,9,10,4,6,11,12,0,8,8,13,6
+Premier League,2017,West Bromwich Albion,38,6,4,1,1,5,6,6,2,3,9,7,1,6,14,12,4
+Premier League,2017,West Ham United,38,4,5,10,1,5,12,10,1,8,9,8,1,13,13,13,3
+Premier League,2018,Arsenal,38,12,11,5,0,15,11,15,4,6,9,8,5,2,13,4,4
+Premier League,2018,Bournemouth,38,7,7,11,3,7,8,8,5,8,11,13,1,12,10,11,4
+Premier League,2018,Brighton and Hove Albion,38,3,8,4,2,4,9,4,1,4,11,11,0,10,13,9,2
+Premier League,2018,Burnley,38,6,7,11,0,5,6,7,3,12,11,6,0,10,11,9,9
+Premier League,2018,Cardiff City,38,3,5,2,1,6,5,8,4,9,10,11,0,8,13,11,7
+Premier League,2018,Chelsea,38,5,10,10,2,9,8,14,5,6,6,4,1,12,6,3,1
+Premier League,2018,Crystal Palace,38,2,5,12,1,5,7,16,3,2,4,6,1,13,13,11,3
+Premier League,2018,Everton,38,9,9,6,1,7,11,6,5,3,4,9,1,10,13,4,2
+Premier League,2018,Fulham,38,4,2,9,0,6,8,4,1,12,21,8,0,7,13,17,3
+Premier League,2018,Huddersfield Town,38,4,3,4,0,4,3,1,3,8,16,11,3,7,13,15,3
+Premier League,2018,Leicester City,38,3,7,4,1,9,9,14,4,12,2,11,2,4,7,5,5
+Premier League,2018,Liverpool,38,9,18,7,4,12,14,20,5,3,3,3,1,2,5,2,3
+Premier League,2018,Manchester City,38,19,14,13,3,18,15,10,3,1,4,6,0,3,4,5,0
+Premier League,2018,Manchester United,38,9,11,15,0,7,9,11,3,8,10,4,1,10,11,8,2
+Premier League,2018,Newcastle United,38,7,10,5,1,5,5,6,3,8,7,4,1,7,5,13,3
+Premier League,2018,Southampton,38,7,8,6,1,10,6,4,3,7,10,10,3,12,7,10,6
+Premier League,2018,Tottenham Hotspur,38,7,14,9,1,10,12,9,5,4,4,3,0,6,7,12,3
+Premier League,2018,Watford,38,6,8,3,1,7,16,9,2,8,5,12,1,9,7,15,2
+Premier League,2018,West Ham United,38,7,8,7,0,7,15,4,4,7,10,5,2,9,6,10,6
+Premier League,2018,Wolverhampton Wanderers,38,5,7,4,1,5,8,12,5,6,14,2,0,5,8,8,3
+Premier League,2019,Arsenal,38,8,9,10,1,9,8,9,2,5,7,10,3,7,5,9,2
+Premier League,2019,Aston Villa,38,4,6,6,3,4,9,4,5,3,9,10,3,9,15,15,3
+Premier League,2019,Bournemouth,38,9,2,7,2,5,7,5,3,8,9,16,2,9,10,9,2
+Premier League,2019,Brighton and Hove Albion,38,3,6,7,0,4,7,10,2,4,13,8,1,9,10,6,3
+Premier League,2019,Burnley,38,6,1,6,1,7,9,11,2,3,8,14,2,9,5,7,2
+Premier League,2019,Chelsea,38,8,12,11,5,14,9,8,2,4,7,9,1,9,9,14,1
+Premier League,2019,Crystal Palace,38,1,3,5,1,6,5,8,2,7,6,5,2,13,5,10,2
+Premier League,2019,Everton,38,9,7,7,4,5,4,6,2,6,7,8,2,12,9,6,6
+Premier League,2019,Leicester City,38,3,8,12,1,11,13,15,4,5,8,6,1,3,9,6,3
+Premier League,2019,Liverpool,38,11,11,21,1,12,11,15,3,5,3,6,2,4,7,6,0
+Premier League,2019,Manchester City,38,11,17,16,4,17,15,19,3,3,10,3,1,4,3,8,3
+Premier League,2019,Manchester United,38,4,17,11,3,10,10,8,3,6,3,7,1,8,3,5,3
+Premier League,2019,Newcastle United,38,5,8,3,0,6,6,6,4,6,7,10,0,13,10,9,3
+Premier League,2019,Norwich City,38,3,8,2,1,2,7,2,1,9,14,8,4,16,7,15,2
+Premier League,2019,Sheffield United,38,1,7,7,1,8,4,10,1,4,5,6,0,5,12,7,0
+Premier League,2019,Southampton,38,5,9,8,0,11,7,7,4,7,12,8,1,8,12,9,3
+Premier League,2019,Tottenham Hotspur,38,9,11,11,1,9,8,10,2,8,6,6,2,7,11,4,3
+Premier League,2019,Watford,38,5,5,5,0,10,5,4,2,11,9,10,2,7,10,12,3
+Premier League,2019,West Ham United,38,8,4,10,3,10,9,4,1,2,10,9,1,12,14,12,2
+Premier League,2019,Wolverhampton Wanderers,38,2,7,4,1,10,13,11,3,9,5,10,2,6,0,3,5
+Premier League,2020,Arsenal,38,5,7,13,1,11,10,5,3,6,7,7,2,3,8,6,0
+Premier League,2020,Aston Villa,38,12,6,8,0,7,8,9,5,3,8,7,0,12,6,8,2
+Premier League,2020,Brighton and Hove Albion,38,8,4,5,1,9,4,6,3,3,8,7,1,10,7,8,2
+Premier League,2020,Burnley,38,9,5,6,0,6,3,4,0,10,6,11,1,7,10,9,1
+Premier League,2020,Chelsea,38,6,8,9,0,9,12,10,4,4,6,8,2,8,4,1,3
+Premier League,2020,Crystal Palace,38,10,6,4,2,4,6,7,2,11,11,6,0,14,7,14,3
+Premier League,2020,Everton,38,6,10,9,2,7,6,5,2,10,6,7,0,5,10,7,3
+Premier League,2020,Fulham,38,3,4,5,0,3,8,3,1,9,9,5,0,14,4,9,3
+Premier League,2020,Leeds United,38,10,5,10,0,12,10,13,2,10,13,10,1,3,9,6,2
+Premier League,2020,Leicester City,38,6,10,10,1,8,10,20,3,8,8,7,1,7,9,8,2
+Premier League,2020,Liverpool,38,6,5,14,3,12,12,14,2,8,5,7,0,4,5,11,2
+Premier League,2020,Manchester City,38,13,16,12,2,16,11,11,2,4,3,5,1,6,6,4,3
+Premier League,2020,Manchester United,38,8,10,9,1,11,15,11,8,9,5,10,1,6,5,6,2
+Premier League,2020,Newcastle United,38,4,7,4,3,5,8,11,4,8,9,8,1,8,13,13,2
+Premier League,2020,Sheffield United,38,4,5,0,1,3,4,3,0,8,4,13,2,8,14,13,1
+Premier League,2020,Southampton,38,4,11,13,0,8,5,5,1,7,10,10,3,11,13,8,6
+Premier League,2020,Tottenham Hotspur,38,12,12,11,2,10,11,9,1,3,8,5,3,9,5,9,3
+Premier League,2020,West Bromwich Albion,38,7,5,4,2,7,6,3,1,8,12,15,4,11,12,11,3
+Premier League,2020,West Ham United,38,9,11,9,2,10,4,13,4,5,7,8,0,5,9,11,2
+Premier League,2020,Wolverhampton Wanderers,38,3,4,7,2,4,8,6,2,11,6,6,2,11,5,6,5
+Premier League,2021,Arsenal,38,11,13,7,2,12,5,7,4,5,6,9,1,8,9,7,3
+Premier League,2021,Aston Villa,38,5,6,8,2,7,12,10,2,11,4,8,2,4,9,11,5
+Premier League,2021,Brentford,38,5,6,5,0,9,8,10,5,9,6,13,1,8,10,6,3
+Premier League,2021,Brighton and Hove Albion,38,4,4,8,0,7,5,10,4,6,8,5,3,7,7,5,3
+Premier League,2021,Burnley,38,6,3,8,0,7,5,4,1,8,7,11,1,8,7,9,2
+Premier League,2021,Chelsea,38,10,11,12,1,19,7,10,6,3,4,2,1,9,5,6,3
+Premier League,2021,Crystal Palace,38,6,4,10,1,6,10,9,4,5,6,13,1,4,6,8,3
+Premier League,2021,Everton,38,4,6,4,2,9,8,7,3,7,10,11,2,11,12,11,2
+Premier League,2021,Leeds United,38,4,7,4,1,7,7,4,8,11,13,9,2,16,12,11,5
+Premier League,2021,Leicester City,38,6,8,13,0,10,11,11,3,11,12,7,0,6,9,9,5
+Premier League,2021,Liverpool,38,12,16,14,2,10,18,18,4,7,2,4,1,4,6,2,0
+Premier League,2021,Manchester City,38,18,13,14,0,12,19,17,6,5,3,3,0,7,3,3,2
+Premier League,2021,Manchester United,38,5,6,9,2,9,13,10,3,9,6,8,2,13,7,8,4
+Premier League,2021,Newcastle United,38,7,3,14,1,8,6,3,2,3,12,6,3,8,14,12,4
+Premier League,2021,Norwich City,38,4,3,3,1,4,2,3,3,12,7,14,1,12,20,14,4
+Premier League,2021,Southampton,38,8,7,8,1,7,5,6,1,12,10,10,0,15,8,7,5
+Premier League,2021,Tottenham Hotspur,38,10,10,11,2,12,14,6,4,4,5,8,0,4,6,9,4
+Premier League,2021,Watford,38,7,6,4,0,1,5,8,3,10,15,12,0,11,10,11,8
+Premier League,2021,West Ham United,38,5,9,11,2,8,13,9,3,5,5,10,1,10,6,11,3
+Premier League,2021,Wolverhampton Wanderers,38,8,6,3,2,6,3,7,3,2,6,7,0,5,10,9,4
+Premier League,2022,Arsenal,38,13,15,10,3,18,14,12,3,5,4,6,1,9,11,5,2
+Premier League,2022,Aston Villa,38,13,9,4,0,7,8,9,1,10,3,8,3,4,7,9,2
+Premier League,2022,Bournemouth,38,4,11,2,0,8,6,4,2,14,10,12,2,9,8,12,4
+Premier League,2022,Brentford,38,4,9,12,2,7,8,11,5,7,11,2,3,9,6,6,2
+Premier League,2022,Brighton and Hove Albion,38,12,10,12,0,12,11,10,5,8,9,8,2,8,9,5,4
+Premier League,2022,Chelsea,38,4,7,1,3,8,4,11,0,7,6,9,3,2,13,4,3
+Premier League,2022,Crystal Palace,38,4,5,6,1,8,9,4,3,7,5,7,2,6,13,7,2
+Premier League,2022,Everton,38,7,4,3,0,6,4,7,3,2,9,12,2,11,8,12,1
+Premier League,2022,Fulham,38,4,11,6,1,11,12,9,1,6,9,9,2,8,5,10,4
+Premier League,2022,Leeds United,38,7,7,5,2,7,7,11,2,7,11,9,3,13,19,12,4
+Premier League,2022,Leicester City,38,7,7,13,2,6,8,8,0,13,10,11,1,10,12,9,2
+Premier League,2022,Liverpool,38,13,6,17,0,10,15,12,2,9,9,5,1,10,6,6,1
+Premier League,2022,Manchester City,38,12,14,17,4,18,20,7,2,3,5,4,1,3,6,9,2
+Premier League,2022,Manchester United,38,6,8,11,1,8,10,10,4,6,6,6,0,8,6,9,2
+Premier League,2022,Newcastle United,38,10,9,9,4,10,10,13,3,6,4,4,1,4,8,5,1
+Premier League,2022,Nottingham Forest,38,5,7,4,4,4,5,7,2,4,13,6,3,16,9,13,4
+Premier League,2022,Southampton,38,5,6,2,2,7,7,5,2,5,10,15,2,14,16,9,2
+Premier League,2022,Tottenham Hotspur,38,8,5,7,4,12,18,12,4,14,7,9,1,11,8,10,3
+Premier League,2022,West Ham United,38,4,9,9,1,4,9,3,3,8,13,7,1,8,10,7,1
+Premier League,2022,Wolverhampton Wanderers,38,8,3,5,1,3,6,3,2,9,8,6,1,11,11,9,3
+Premier League,2023,Arsenal,38,12,13,15,2,13,16,10,10,4,4,2,2,7,2,8,0
+Premier League,2023,Aston Villa,38,8,19,7,2,8,13,15,4,7,6,6,2,17,13,7,3
+Premier League,2023,Bournemouth,38,8,6,4,1,11,10,9,5,6,8,10,3,11,11,11,7
+Premier League,2023,Brentford,38,5,10,4,2,9,13,7,6,9,6,8,3,9,13,13,4
+Premier League,2023,Brighton and Hove Albion,38,5,11,5,2,8,8,12,4,7,12,7,3,4,16,9,4
+Premier League,2023,Burnley,38,6,2,8,2,6,9,5,3,8,13,11,4,9,12,17,4
+Premier League,2023,Chelsea,38,9,15,12,1,7,15,10,8,6,7,8,2,12,10,11,7
+Premier League,2023,Crystal Palace,38,9,9,4,2,10,12,8,3,9,4,5,1,8,8,13,10
+Premier League,2023,Everton,38,5,7,4,1,8,4,8,3,7,8,7,1,4,13,6,5
+Premier League,2023,Fulham,38,4,7,8,3,10,11,6,6,3,8,7,4,11,16,6,6
+Premier League,2023,Liverpool,38,3,12,14,3,15,12,19,8,8,6,5,2,5,5,8,2
+Premier League,2023,Luton Town,38,7,5,5,3,6,6,15,5,6,9,12,3,16,22,13,4
+Premier League,2023,Manchester City,38,12,14,9,5,15,20,15,6,4,4,7,1,2,6,7,3
+Premier League,2023,Manchester United,38,7,7,8,0,7,10,13,5,6,12,5,0,9,9,8,9
+Premier League,2023,Newcastle United,38,9,10,15,3,13,15,14,6,4,11,5,3,12,12,12,3
+Premier League,2023,Nottingham Forest,38,10,5,3,6,9,9,6,1,9,10,10,2,11,12,10,3
+Premier League,2023,Sheffield United,38,2,4,6,2,5,10,2,4,12,19,9,1,15,21,18,9
+Premier League,2023,Tottenham Hotspur,38,11,6,6,3,18,11,13,6,7,12,9,2,8,10,4,9
+Premier League,2023,West Ham United,38,7,9,8,1,9,11,10,5,12,9,10,3,14,9,14,3
+Premier League,2023,Wolverhampton Wanderers,38,4,5,8,1,8,12,7,5,9,8,10,3,11,7,9,8
+Premier League,2024,Arsenal,38,8,9,13,3,12,12,9,3,5,5,3,1,7,8,3,2
+Premier League,2024,Aston Villa,38,8,6,7,2,11,12,9,3,9,7,3,1,7,8,8,8
+Premier League,2024,Bournemouth,38,7,8,6,0,4,13,11,9,5,9,6,1,7,9,7,2
+Premier League,2024,Brentford,37,8,15,6,5,8,11,7,5,5,12,6,2,8,8,9,7
+Premier League,2024,Brighton and Hove Albion,38,7,7,12,1,13,7,15,4,7,9,11,1,9,7,9,6
+Premier League,2024,Chelsea,37,10,11,8,0,11,10,10,3,6,7,6,2,7,4,8,3
+Premier League,2024,Crystal Palace,38,7,5,6,1,15,3,10,4,7,6,8,3,9,9,9,0
+Premier League,2024,Everton,38,7,6,8,4,6,4,3,4,4,5,6,1,6,8,10,4
+Premier League,2024,Fulham,38,7,9,5,1,4,11,10,7,6,5,12,1,9,9,7,5
+Premier League,2024,Ipswich Town,38,7,4,10,1,5,2,4,3,9,14,14,3,13,12,13,4
+Premier League,2024,Leicester City,38,2,7,3,0,5,9,3,4,8,18,10,4,16,7,13,4
+Premier League,2024,Liverpool,37,8,16,10,4,12,18,14,2,9,1,8,2,6,6,7,2
+Premier League,2024,Manchester City,37,13,13,15,0,9,6,11,5,10,8,1,1,5,4,9,4
+Premier League,2024,Manchester United,38,2,6,6,1,5,6,14,4,7,7,8,2,10,12,5,3
+Premier League,2024,Newcastle United,38,10,9,13,5,14,7,9,1,9,7,7,0,6,9,5,4
+Premier League,2024,Nottingham Forest,38,12,9,8,0,9,11,6,3,7,5,6,0,9,7,8,4
+Premier League,2024,Southampton,38,6,3,2,1,6,2,3,3,11,14,15,2,10,12,12,10
+Premier League,2024,Tottenham Hotspur,37,15,11,5,2,9,5,12,5,7,10,14,2,9,12,9,1
+Premier League,2024,West Ham United,37,2,5,10,0,10,11,5,3,12,8,7,1,11,7,12,3
+Premier League,2024,Wolverhampton Wanderers,38,8,8,8,2,6,10,7,5,11,10,10,3,10,12,9,4
+Premier League,2025,Arsenal,38,8,6,14,2,15,10,8,8,2,2,5,1,3,5,5,4
+Premier League,2025,Aston Villa,38,4,6,9,2,11,10,10,4,9,5,5,4,10,7,7,2
+Premier League,2025,Bournemouth,38,8,8,10,0,6,10,11,5,5,7,10,1,7,9,9,6
+Premier League,2025,Brentford,38,8,6,8,2,6,6,12,7,6,8,6,4,7,6,10,5
+Premier League,2025,Brighton and Hove Albion,38,9,4,4,3,7,9,9,7,6,8,9,2,5,5,5,6
+Premier League,2025,Burnley,38,3,5,5,3,7,5,6,4,14,6,16,2,10,10,9,8
+Premier League,2025,Chelsea,38,6,7,10,3,14,9,5,4,11,6,7,0,8,9,5,6
+Premier League,2025,Crystal Palace,38,3,5,9,3,2,8,7,4,4,0,19,2,8,6,9,3
+Premier League,2025,Everton,38,4,7,6,2,7,6,11,4,4,9,7,1,7,7,10,5
+Premier League,2025,Fulham,38,6,3,6,3,6,9,8,6,1,10,8,3,13,4,8,4
+Premier League,2025,Leeds United,38,7,6,9,2,7,9,3,6,4,7,3,2,11,12,8,9
+Premier League,2025,Liverpool,38,4,5,13,2,13,6,10,10,7,3,6,1,9,10,10,7
+Premier League,2025,Manchester City,38,9,10,19,3,9,14,7,6,0,4,4,2,7,11,5,2
+Premier League,2025,Manchester United,38,8,7,11,3,13,11,11,5,5,5,4,2,11,8,11,4
+Premier League,2025,Newcastle United,38,8,10,7,3,4,8,9,4,2,6,9,4,6,7,13,8
+Premier League,2025,Nottingham Forest,38,8,2,8,1,10,6,10,3,6,6,6,6,9,3,12,3
+Premier League,2025,Sunderland,38,2,7,4,0,6,10,7,6,8,5,10,0,8,9,5,3
+Premier League,2025,Tottenham Hotspur,38,4,5,9,2,8,7,10,3,7,4,15,4,5,8,8,6
+Premier League,2025,West Ham United,38,9,3,7,2,4,8,8,5,11,4,11,0,10,14,8,7
+Premier League,2025,Wolverhampton Wanderers,38,3,3,5,2,4,3,4,3,9,10,13,2,5,14,9,6
+Premier League,2026,Arsenal,15,3,4,2,0,6,6,3,1,1,0,5,0,4,1,1,0
+Premier League,2026,Aston Villa,15,5,3,2,1,5,3,7,1,4,4,4,0,4,1,3,3
+Premier League,2026,Bournemouth,15,3,3,7,1,4,2,0,1,3,2,2,0,5,5,2,2
+Premier League,2026,Brentford,15,4,4,5,0,3,3,7,2,2,2,3,0,1,2,3,0
+Premier League,2026,Brighton and Hove Albion,15,6,3,6,0,4,4,2,3,4,2,1,0,0,2,0,2
+Premier League,2026,Chelsea,15,7,3,2,0,5,6,5,2,1,4,3,0,8,4,4,3
+Premier League,2026,Coventry City,15,2,2,2,0,6,0,4,0,6,4,3,1,5,5,7,2
+Premier League,2026,Crystal Palace,15,3,0,5,2,5,1,2,2,6,4,5,0,8,1,9,3
+Premier League,2026,Everton,15,2,2,1,0,4,4,2,2,2,4,1,0,5,5,4,0
+Premier League,2026,Fulham,15,1,5,2,0,2,2,3,0,3,2,3,0,4,3,4,1
+Premier League,2026,Hull City,15,1,5,3,1,3,4,2,2,3,1,2,0,1,5,1,1
+Premier League,2026,Ipswich Town,15,0,6,2,0,1,3,4,2,11,3,4,0,5,5,2,1
+Premier League,2026,Leeds United,15,2,1,4,1,5,1,3,2,0,2,4,0,0,4,1,1
+Premier League,2026,Liverpool,15,6,2,1,0,4,3,3,2,1,4,2,0,1,3,3,1
+Premier League,2026,Manchester City,15,1,5,5,0,9,4,5,1,4,5,2,0,3,2,4,0
+Premier League,2026,Manchester United,15,2,2,3,0,2,3,5,2,4,4,5,0,7,4,4,4
+Premier League,2026,Newcastle United,15,7,1,1,0,4,4,4,0,2,0,5,2,4,1,5,1
+Premier League,2026,Nottingham Forest,15,4,2,1,1,3,3,1,0,1,2,2,3,5,2,5,0
+Premier League,2026,Sunderland,15,2,0,4,1,1,3,1,0,3,3,3,1,7,1,2,3
+Premier League,2026,Tottenham Hotspur,15,2,1,2,0,3,2,3,3,2,2,1,1,2,5,2,0
+Championship,2026,Birmingham City,21,5,6,7,2,7,5,3,2,1,1,8,1,5,3,4,1
+Championship,2026,Blackburn Rovers,21,3,3,5,0,10,4,3,1,5,6,6,0,7,4,2,1
+Championship,2026,Bolton Wanderers,21,4,9,5,1,3,4,4,2,7,2,4,1,5,6,8,4
+Championship,2026,Bristol City,21,2,2,4,0,2,2,5,2,4,3,6,0,9,5,8,2
+Championship,2026,Burnley,21,3,8,4,0,7,1,2,2,5,5,5,1,6,12,2,4
+Championship,2026,Cardiff City,21,5,3,10,2,4,7,2,3,7,7,4,0,9,10,3,0
+Championship,2026,Charlton Athletic,21,6,1,2,0,5,2,3,2,3,7,5,0,6,4,4,1
+Championship,2026,Derby County,21,2,4,2,0,4,2,2,3,5,7,7,0,2,5,7,3
+Championship,2026,Lincoln City,21,3,2,5,1,4,4,2,0,6,2,6,0,8,6,6,2
+Championship,2026,Middlesbrough,21,6,3,7,0,8,7,6,3,4,2,1,2,8,4,3,0
+Championship,2026,Millwall,21,6,3,3,1,5,3,7,1,3,6,4,1,7,4,8,2
+Championship,2026,Norwich City,21,8,6,4,0,6,13,4,0,7,4,4,0,7,7,2,1
+Championship,2026,Portsmouth,21,5,2,4,0,3,2,4,3,4,3,4,1,4,3,3,1
+Championship,2026,Preston North End,21,4,4,3,0,2,4,3,1,3,5,4,3,6,4,12,0
+Championship,2026,Queens Park Rangers,21,5,3,7,3,2,6,3,1,4,5,2,1,4,4,1,3
+Championship,2026,Sheffield United,21,8,6,5,1,3,3,5,2,7,1,4,0,2,4,6,0
+Championship,2026,Southampton,21,6,2,5,1,8,5,7,3,3,5,2,0,5,4,3,3
+Championship,2026,Stoke City,21,6,6,3,2,6,2,4,0,2,4,1,0,3,4,4,4
+Championship,2026,Swansea City,21,6,4,5,1,8,6,3,1,7,4,6,1,2,1,4,2
+Championship,2026,Watford,21,3,4,0,1,3,3,3,2,8,5,7,2,5,5,3,1
+Championship,2026,West Bromwich Albion,21,1,8,3,0,4,6,9,1,4,2,2,1,4,4,3,0
+Championship,2026,West Ham United,21,3,4,6,0,7,10,10,2,5,7,6,1,3,4,1,1
+Championship,2026,Wolverhampton Wanderers,21,5,6,4,0,9,5,7,1,1,5,4,0,4,2,4,1
+Championship,2026,Wrexham,21,3,3,3,0,4,6,5,0,3,4,4,0,3,3,5,1

@@ -1,0 +1,437 @@
+manager,club,first_match,last_match,current,source,started_mid_season,matches,won,drawn,lost,goals_for,goals_against,points,points_per_match,model_expected_points_per_match,points_above_expected_per_match,url
+Kevin MacDonald,Aston Villa,2010-08-14,2010-09-18,false,official match sheets,false,5,2,1,2,6,9,7,1.4,1.72,-0.32,
+Alex McLeish,Birmingham City,2010-08-14,2011-05-22,false,official match sheets,false,38,8,15,15,37,58,39,1.03,1.14,-0.11,https://matchdaynightly.com/managers/alex-mcleish
+Sam Allardyce,Blackburn Rovers,2010-08-14,2010-12-12,false,official match sheets,false,17,6,3,8,22,27,21,1.24,1.21,0.03,https://matchdaynightly.com/managers/sam-allardyce
+Ian Holloway,Blackpool,2010-08-14,2011-05-22,false,official match sheets,false,38,10,9,19,55,78,39,1.03,0.92,0.11,https://matchdaynightly.com/managers/ian-holloway
+Owen Coyle,Bolton Wanderers,2010-08-14,2012-05-13,false,official match sheets,false,76,22,16,38,98,133,82,1.08,1.11,-0.03,https://matchdaynightly.com/managers/owen-coyle
+Carlo Ancelotti,Chelsea,2010-08-14,2011-05-22,false,official match sheets,false,38,21,8,9,69,33,71,1.87,2.05,-0.18,https://matchdaynightly.com/managers/carlo-ancelotti
+David Moyes,Everton,2010-08-14,2013-05-19,false,official match sheets,false,114,44,41,29,156,125,173,1.52,1.57,-0.05,https://matchdaynightly.com/managers/david-moyes
+Mark Hughes,Fulham,2010-08-14,2011-05-22,false,official match sheets,false,38,11,16,11,49,43,49,1.29,1.24,0.05,https://matchdaynightly.com/managers/mark-hughes
+Roberto Mancini,Manchester City,2010-08-14,2013-05-07,false,official match sheets,false,112,71,22,19,215,93,235,2.1,1.87,0.23,https://matchdaynightly.com/managers/roberto-mancini
+Tony Pulis,Stoke City,2010-08-14,2013-05-19,false,official match sheets,false,114,33,34,47,116,146,133,1.17,1.21,-0.04,https://matchdaynightly.com/managers/tony-pulis
+Steve Bruce,Sunderland,2010-08-14,2011-11-26,false,official match sheets,false,51,14,16,21,60,71,58,1.14,1.19,-0.05,https://matchdaynightly.com/managers/steve-bruce
+Harry Redknapp,Tottenham Hotspur,2010-08-14,2012-05-13,false,official match sheets,false,76,36,23,17,121,87,131,1.72,1.65,0.07,https://matchdaynightly.com/managers/harry-redknapp
+Roberto Di Matteo,West Bromwich Albion,2010-08-14,2011-02-05,false,official match sheets,false,25,7,5,13,31,48,26,1.04,1.16,-0.12,https://matchdaynightly.com/managers/roberto-di-matteo
+Avram Grant,West Ham United,2010-08-14,2011-05-15,false,official match sheets,false,37,7,12,18,43,67,33,0.89,1.04,-0.15,https://matchdaynightly.com/managers/avram-grant
+Roberto Martinez,Wigan Athletic,2010-08-14,2013-05-19,false,official match sheets,false,114,29,34,51,129,196,121,1.06,1.02,0.05,https://matchdaynightly.com/managers/roberto-martinez
+Mick McCarthy,Wolverhampton Wanderers,2010-08-14,2012-02-12,false,official match sheets,false,63,16,13,34,74,115,61,0.97,1,-0.03,https://matchdaynightly.com/managers/mick-mccarthy
+Arsène Wenger,Arsenal,2010-08-15,2018-05-13,false,official match sheets,false,304,169,67,68,573,337,574,1.89,1.87,0.02,https://matchdaynightly.com/managers/arsene-wenger
+Roy Hodgson,Liverpool,2010-08-15,2011-01-05,false,official match sheets,false,20,7,4,9,24,27,25,1.25,1.72,-0.47,https://matchdaynightly.com/managers/roy-hodgson
+Alex Ferguson,Manchester United,2010-08-16,2013-05-19,false,official match sheets,false,114,79,21,14,253,113,258,2.26,2.14,0.13,https://matchdaynightly.com/managers/alex-ferguson
+Chris Hughton,Newcastle United,2010-08-16,2010-12-05,false,official match sheets,false,16,5,4,7,24,25,19,1.19,1.34,-0.16,https://matchdaynightly.com/managers/chris-hughton
+Gerard Houllier,Aston Villa,2010-09-26,2011-05-22,false,official match sheets,true,33,10,11,12,42,50,41,1.24,1.38,-0.14,https://matchdaynightly.com/managers/gerard-houllier
+Alan Pardew,Newcastle United,2010-12-11,2014-12-28,false,official match sheets,true,155,58,34,63,198,238,208,1.34,1.31,0.03,https://matchdaynightly.com/managers/alan-pardew
+Steve Kean,Blackburn Rovers,2010-12-18,2012-05-13,false,official match sheets,true,59,13,14,32,72,110,53,0.9,1.16,-0.26,https://matchdaynightly.com/managers/steve-kean
+Kenny Dalglish,Liverpool,2011-01-12,2012-05-13,false,official match sheets,true,56,24,13,19,82,57,85,1.52,1.66,-0.14,https://matchdaynightly.com/managers/kenny-dalglish
+Michael Appleton,West Bromwich Albion,2011-02-12,2011-02-12,false,official match sheets,true,1,0,1,0,3,3,1,1,1.67,-0.67,
+Roy Hodgson,West Bromwich Albion,2011-02-20,2012-05-13,false,official match sheets,true,50,18,13,19,67,72,67,1.34,1.15,0.19,https://matchdaynightly.com/managers/roy-hodgson
+Kevin Keen,West Ham United,2011-05-22,2011-05-22,false,official match sheets,true,1,0,0,1,0,3,0,0,1.61,-1.61,
+Alex McLeish,Aston Villa,2011-08-13,2012-05-13,false,official match sheets,false,38,7,17,14,37,53,38,1,1.35,-0.35,https://matchdaynightly.com/managers/alex-mcleish
+Martin Jol,Fulham,2011-08-13,2013-11-30,false,official match sheets,false,89,28,21,40,109,135,105,1.18,1.29,-0.11,https://matchdaynightly.com/managers/martin-jol
+Paul Lambert,Norwich City,2011-08-13,2012-05-13,false,official match sheets,false,38,12,11,15,52,66,47,1.24,1.01,0.23,https://matchdaynightly.com/managers/paul-lambert
+Neil Warnock,Queens Park Rangers,2011-08-13,2012-01-02,false,official match sheets,false,20,4,5,11,19,35,17,0.85,0.98,-0.13,https://matchdaynightly.com/managers/neil-warnock
+Andre Villas-Boas,Chelsea,2011-08-14,2012-03-03,false,official match sheets,false,27,13,7,7,47,32,46,1.7,1.95,-0.24,https://matchdaynightly.com/managers/andre-villas-boas
+Brendan Rodgers,Swansea City,2011-08-15,2012-05-13,false,official match sheets,false,38,12,11,15,44,51,47,1.24,1.06,0.17,https://matchdaynightly.com/managers/brendan-rodgers
+Eric Black,Sunderland,2011-12-04,2011-12-04,false,official match sheets,true,1,0,0,1,1,2,0,0,1.24,-1.24,
+Martin O'Neill,Sunderland,2011-12-11,2013-03-30,false,official match sheets,true,55,16,17,22,62,72,65,1.18,1.21,-0.03,https://matchdaynightly.com/managers/martin-o-neill
+Mark Hughes,Queens Park Rangers,2012-01-15,2012-11-17,false,official match sheets,true,30,6,6,18,33,54,24,0.8,0.94,-0.14,https://matchdaynightly.com/managers/mark-hughes
+Terry Connor,Wolverhampton Wanderers,2012-02-25,2012-05-13,false,official match sheets,true,13,0,4,9,12,33,4,0.31,0.8,-0.49,https://matchdaynightly.com/managers/terry-connor
+Roberto Di Matteo,Chelsea,2012-03-10,2012-11-17,false,official match sheets,true,23,12,6,5,42,27,42,1.83,1.8,0.03,https://matchdaynightly.com/managers/roberto-di-matteo
+Paul Lambert,Aston Villa,2012-08-18,2015-02-10,false,official match sheets,false,101,25,26,50,98,164,101,1,1.12,-0.12,https://matchdaynightly.com/managers/paul-lambert
+Steve Bruce,Hull City,2012-08-18,2016-05-07,false,official match sheets,false,166,65,35,66,198,190,230,1.39,1.31,0.08,https://matchdaynightly.com/managers/steve-bruce
+Brendan Rodgers,Liverpool,2012-08-18,2015-10-04,false,official match sheets,false,122,63,30,29,232,151,219,1.8,1.71,0.09,https://matchdaynightly.com/managers/brendan-rodgers
+Chris Hughton,Norwich City,2012-08-18,2014-04-05,false,official match sheets,false,71,18,22,31,67,110,76,1.07,1.13,-0.06,https://matchdaynightly.com/managers/chris-hughton
+Brian McDermott,Reading,2012-08-18,2013-03-09,false,official match sheets,false,29,5,8,16,35,56,23,0.79,1.08,-0.29,https://matchdaynightly.com/managers/brian-mcdermott
+Michael Laudrup,Swansea City,2012-08-18,2014-02-01,false,official match sheets,false,62,17,19,26,76,86,70,1.13,1.19,-0.06,https://matchdaynightly.com/managers/michael-laudrup
+Andre Villas-Boas,Tottenham Hotspur,2012-08-18,2013-12-15,false,official match sheets,false,54,29,12,13,81,67,99,1.83,1.72,0.12,https://matchdaynightly.com/managers/andre-villas-boas
+Gianfranco Zola,Watford,2012-08-18,2013-12-14,false,Wikidata,false,64,28,15,21,113,82,99,1.55,1.5,0.04,https://matchdaynightly.com/managers/gianfranco-zola
+Steve Clarke,West Bromwich Albion,2012-08-18,2013-12-14,false,official match sheets,false,54,17,13,24,70,79,64,1.19,1.27,-0.09,https://matchdaynightly.com/managers/steve-clarke
+Sam Allardyce,West Ham United,2012-08-18,2015-05-24,false,official match sheets,false,113,34,28,51,127,151,130,1.15,1.19,-0.04,https://matchdaynightly.com/managers/sam-allardyce
+Nigel Adkins,Southampton,2012-08-19,2013-01-16,false,official match sheets,false,22,5,7,10,30,40,22,1,0.93,0.07,https://matchdaynightly.com/managers/nigel-adkins
+Sean Dyche,Burnley,2012-11-03,2022-04-10,false,official match sheets,true,377,129,109,139,414,465,496,1.32,1.28,0.04,https://matchdaynightly.com/managers/sean-dyche
+Mick McCarthy,Ipswich Town,2012-11-03,2018-04-10,false,Wikidata,true,249,93,72,84,303,298,351,1.41,1.4,0.01,https://matchdaynightly.com/managers/mick-mccarthy
+Mark Bowen,Queens Park Rangers,2012-11-24,2012-11-24,false,official match sheets,true,1,0,0,1,1,3,0,0,0.23,-0.23,
+Rafael Benítez,Chelsea,2012-11-25,2013-05-19,false,official match sheets,true,26,15,6,5,51,26,51,1.96,1.81,0.15,https://matchdaynightly.com/managers/rafael-benitez
+Harry Redknapp,Queens Park Rangers,2012-11-27,2015-01-31,false,official match sheets,true,48,9,13,26,44,76,40,0.83,0.93,-0.09,https://matchdaynightly.com/managers/harry-redknapp
+Alex McLeish,Nottingham Forest,2012-12-29,2013-02-02,false,Wikidata,true,6,1,2,3,6,12,5,0.83,1.35,-0.52,https://matchdaynightly.com/managers/alex-mcleish
+Mauricio Pochettino,Southampton,2013-01-21,2014-05-11,false,official match sheets,true,54,19,18,17,73,66,75,1.39,1.19,0.2,https://matchdaynightly.com/managers/mauricio-pochettino
+Eamonn Dolan,Reading,2013-03-16,2013-03-16,false,official match sheets,true,1,0,0,1,0,1,0,0,0.21,-0.21,
+Nigel Adkins,Reading,2013-03-30,2013-05-19,false,official match sheets,true,8,1,2,5,8,16,5,0.63,0.96,-0.34,https://matchdaynightly.com/managers/nigel-adkins
+Paolo Di Canio,Sunderland,2013-04-07,2013-09-21,false,official match sheets,true,12,2,3,7,11,22,9,0.75,1.14,-0.39,https://matchdaynightly.com/managers/paolo-di-canio
+Brian Kidd,Manchester City,2013-05-14,2013-05-19,false,official match sheets,true,2,1,0,1,4,3,3,1.5,2.34,-0.84,
+Eddie Howe,Bournemouth,2013-08-03,2020-07-26,false,official match sheets,false,278,97,66,115,396,440,357,1.28,1.19,0.09,https://matchdaynightly.com/managers/eddie-howe
+Roberto Martinez,Everton,2013-08-17,2016-05-11,false,official match sheets,false,113,43,34,36,165,144,163,1.44,1.59,-0.15,https://matchdaynightly.com/managers/roberto-martinez
+David Moyes,Manchester United,2013-08-17,2014-04-20,false,official match sheets,false,34,17,6,11,56,40,57,1.68,1.98,-0.31,https://matchdaynightly.com/managers/david-moyes
+Mark Hughes,Stoke City,2013-08-17,2018-01-01,false,official match sheets,false,174,58,45,71,198,255,219,1.26,1.25,0.01,https://matchdaynightly.com/managers/mark-hughes
+José Mourinho,Chelsea,2013-08-18,2015-12-14,false,official match sheets,false,92,55,19,18,162,85,184,2,1.99,0.01,https://matchdaynightly.com/managers/jose-mourinho
+Ian Holloway,Crystal Palace,2013-08-18,2013-10-21,false,official match sheets,false,8,1,0,7,6,17,3,0.38,0.76,-0.39,https://matchdaynightly.com/managers/ian-holloway
+Manuel Pellegrini,Manchester City,2013-08-19,2016-05-15,false,official match sheets,false,114,70,21,23,256,116,231,2.03,2.04,-0.01,https://matchdaynightly.com/managers/manuel-pellegrini
+Malky Mackay,Cardiff City,2013-08-25,2013-12-26,false,official match sheets,false,17,4,5,8,13,26,17,1,1.04,-0.04,https://matchdaynightly.com/managers/malky-mackay
+Kevin Ball,Sunderland,2013-09-29,2013-10-05,false,official match sheets,true,2,0,0,2,2,5,0,0,0.86,-0.86,
+Gustavo Poyet,Sunderland,2013-10-19,2015-03-14,false,official match sheets,true,60,14,21,25,59,87,63,1.05,1.08,-0.03,https://matchdaynightly.com/managers/gustavo-poyet
+Keith Millen,Crystal Palace,2013-10-26,2013-11-23,false,official match sheets,true,4,1,1,2,1,4,4,1,0.63,0.37,
+Tony Pulis,Crystal Palace,2013-11-30,2014-05-11,false,official match sheets,true,26,11,5,10,26,27,38,1.46,0.81,0.65,https://matchdaynightly.com/managers/tony-pulis
+Rene Meulensteen,Fulham,2013-12-04,2014-02-12,false,official match sheets,true,13,3,1,9,15,34,10,0.77,1,-0.23,https://matchdaynightly.com/managers/rene-meulensteen
+Keith Downing,West Bromwich Albion,2013-12-21,2014-01-11,false,official match sheets,true,5,1,3,1,6,6,6,1.2,1.24,-0.04,
+Tim Sherwood,Tottenham Hotspur,2013-12-22,2014-05-11,false,official match sheets,true,22,13,3,6,40,30,42,1.91,1.76,0.15,https://matchdaynightly.com/managers/tim-sherwood
+David Kerslake,Cardiff City,2013-12-28,2014-01-01,false,official match sheets,true,2,0,1,1,2,4,1,0.5,0.97,-0.47,
+Ole Gunnar Solskjær,Cardiff City,2014-01-11,2014-09-16,false,official match sheets,true,25,5,5,15,25,51,20,0.8,1.09,-0.29,https://matchdaynightly.com/managers/ole-gunnar-solskjaer
+Pepe Mel,West Bromwich Albion,2014-01-20,2014-05-11,false,official match sheets,true,17,3,6,8,20,31,15,0.88,1.15,-0.27,https://matchdaynightly.com/managers/pepe-mel
+Garry Monk,Swansea City,2014-02-08,2015-12-05,false,official match sheets,true,67,24,16,27,85,90,88,1.31,1.28,0.04,https://matchdaynightly.com/managers/garry-monk
+Felix Magath,Fulham,2014-02-22,2014-05-11,false,official match sheets,true,12,3,3,6,14,27,12,1,0.99,0.01,https://matchdaynightly.com/managers/felix-magath
+Neil Adams,Norwich City,2014-04-12,2014-05-11,false,official match sheets,true,5,0,1,4,2,10,1,0.2,0.62,-0.42,
+Ryan Giggs,Manchester United,2014-04-26,2014-05-11,false,official match sheets,true,4,2,1,1,8,3,7,1.75,2.28,-0.53,
+Mark Warburton,Brentford,2014-08-09,2015-05-02,false,Wikidata,false,46,23,9,14,78,59,78,1.7,1.34,0.35,https://matchdaynightly.com/managers/mark-warburton
+Keith Millen,Crystal Palace,2014-08-16,2014-08-23,false,official match sheets,false,2,0,0,2,2,5,0,0,0.95,-0.95,
+Nigel Pearson,Leicester City,2014-08-16,2015-05-24,false,official match sheets,false,38,11,8,19,46,55,41,1.08,1.1,-0.02,https://matchdaynightly.com/managers/nigel-pearson
+Louis van Gaal,Manchester United,2014-08-16,2016-05-17,false,official match sheets,false,76,39,19,18,111,72,136,1.79,1.81,-0.02,https://matchdaynightly.com/managers/louis-van-gaal
+Mauricio Pochettino,Tottenham Hotspur,2014-08-16,2019-11-09,false,official match sheets,false,202,113,43,46,372,206,382,1.89,1.84,0.05,https://matchdaynightly.com/managers/mauricio-pochettino
+Alan Irvine,West Bromwich Albion,2014-08-16,2014-12-28,false,official match sheets,false,19,4,5,10,18,28,17,0.89,1.09,-0.2,https://matchdaynightly.com/managers/alan-irvine
+Ronald Koeman,Southampton,2014-08-17,2016-05-15,false,official match sheets,false,76,36,15,25,113,74,123,1.62,1.46,0.16,https://matchdaynightly.com/managers/ronald-koeman
+Neil Warnock,Crystal Palace,2014-08-30,2014-12-26,false,official match sheets,false,16,3,6,7,18,25,15,0.94,0.98,-0.04,https://matchdaynightly.com/managers/neil-warnock
+Keith Millen,Crystal Palace,2014-12-28,2015-01-01,false,official match sheets,true,2,0,2,0,0,0,2,1,1.04,-0.04,
+John Carver,Newcastle United,2015-01-01,2015-05-24,false,official match sheets,true,19,3,4,12,18,35,13,0.68,1.18,-0.49,https://matchdaynightly.com/managers/john-carver
+Rob Kelly,West Bromwich Albion,2015-01-01,2015-01-01,false,official match sheets,true,1,0,1,0,1,1,1,1,0.77,0.23,
+Chris Hughton,Brighton and Hove Albion,2015-01-10,2019-05-12,false,official match sheets,true,186,72,54,60,224,215,270,1.45,1.38,0.07,https://matchdaynightly.com/managers/chris-hughton
+Alan Pardew,Crystal Palace,2015-01-10,2016-12-17,false,official match sheets,true,73,25,13,35,94,104,88,1.21,1.14,0.07,https://matchdaynightly.com/managers/alan-pardew
+Tony Pulis,West Bromwich Albion,2015-01-10,2017-11-18,false,official match sheets,true,106,31,31,44,105,139,124,1.17,1.15,0.02,https://matchdaynightly.com/managers/tony-pulis
+Kevin Bond,Queens Park Rangers,2015-02-07,2015-02-10,false,official match sheets,true,2,1,0,1,2,1,3,1.5,0.88,0.62,
+Tim Sherwood,Aston Villa,2015-02-21,2015-10-24,false,official match sheets,true,23,6,2,15,28,40,20,0.87,1.03,-0.17,https://matchdaynightly.com/managers/tim-sherwood
+Chris Ramsey,Queens Park Rangers,2015-02-21,2015-05-24,false,official match sheets,true,13,2,2,9,16,30,8,0.62,0.82,-0.21,https://matchdaynightly.com/managers/chris-ramsey
+Neil Harris,Millwall,2015-03-14,2019-10-19,false,Wikidata,true,112,33,38,41,126,141,137,1.22,1.18,0.04,https://matchdaynightly.com/managers/neil-harris
+Dick Advocaat,Sunderland,2015-03-21,2015-10-03,false,official match sheets,true,17,3,6,8,16,28,15,0.88,1.01,-0.13,https://matchdaynightly.com/managers/dick-advocaat
+Claudio Ranieri,Leicester City,2015-08-08,2017-02-12,false,official match sheets,false,63,28,18,17,92,79,102,1.62,1.47,0.15,https://matchdaynightly.com/managers/claudio-ranieri
+Alex Neil,Norwich City,2015-08-08,2016-05-15,false,official match sheets,false,38,9,7,22,39,67,34,0.89,1.06,-0.16,https://matchdaynightly.com/managers/alex-neil
+Enrique Sánchez Flores,Watford,2015-08-08,2016-05-15,false,official match sheets,false,38,12,9,17,40,50,45,1.18,1.14,0.04,https://matchdaynightly.com/managers/enrique-sanchez-flores
+Steve McClaren,Newcastle United,2015-08-09,2016-03-05,false,official match sheets,false,28,6,6,16,28,53,24,0.86,0.99,-0.14,https://matchdaynightly.com/managers/steve-mcclaren
+Slaven Bilic,West Ham United,2015-08-09,2017-11-04,false,official match sheets,false,87,30,26,31,123,138,116,1.33,1.32,0.02,https://matchdaynightly.com/managers/slaven-bilic
+Jürgen Klopp,Liverpool,2015-10-17,2024-05-19,false,official match sheets,true,334,209,78,47,714,331,705,2.11,1.99,0.12,https://matchdaynightly.com/managers/jurgen-klopp
+Sam Allardyce,Sunderland,2015-10-17,2016-05-15,false,official match sheets,true,30,9,9,12,40,44,36,1.2,0.97,0.23,https://matchdaynightly.com/managers/sam-allardyce
+Kevin MacDonald,Aston Villa,2015-11-02,2015-11-02,false,official match sheets,true,1,0,0,1,1,3,0,0,0.45,-0.45,
+Rémi Garde,Aston Villa,2015-11-08,2016-03-19,false,official match sheets,true,20,2,6,12,12,38,12,0.6,0.84,-0.24,https://matchdaynightly.com/managers/remi-garde
+Dean Smith,Brentford,2015-12-12,2018-10-06,false,Wikidata,true,126,47,34,45,189,167,175,1.39,1.46,-0.07,https://matchdaynightly.com/managers/dean-smith
+Alan Curtis,Swansea City,2015-12-12,2016-01-18,false,official match sheets,true,7,2,2,3,6,8,8,1.14,1.24,-0.1,
+Eddie Newton,Chelsea,2015-12-19,2015-12-19,false,official match sheets,true,1,1,0,0,3,1,3,3,2.34,0.66,
+Guus Hiddink,Chelsea,2015-12-26,2016-05-15,false,official match sheets,true,21,7,11,3,38,26,32,1.52,1.72,-0.2,https://matchdaynightly.com/managers/guus-hiddink
+Francesco Guidolin,Swansea City,2016-01-24,2016-10-01,false,official match sheets,true,23,8,5,10,28,34,29,1.26,1.12,0.14,https://matchdaynightly.com/managers/francesco-guidolin
+Rafael Benítez,Newcastle United,2016-03-14,2019-05-12,false,official match sheets,true,130,54,28,48,179,146,190,1.46,1.38,0.09,https://matchdaynightly.com/managers/rafael-benitez
+Eric Black,Aston Villa,2016-04-02,2016-05-15,false,official match sheets,true,7,0,1,6,5,18,1,0.14,0.75,-0.61,
+David Unsworth,Everton,2016-05-15,2016-05-15,false,official match sheets,true,1,1,0,0,3,0,3,3,2.06,0.94,
+Walter Zenga,Wolverhampton Wanderers,2016-08-06,2016-10-22,false,Wikidata,false,13,4,3,6,15,16,15,1.15,1.34,-0.19,https://matchdaynightly.com/managers/walter-zenga
+Ronald Koeman,Everton,2016-08-13,2017-10-22,false,official match sheets,false,47,19,12,16,69,62,69,1.47,1.44,0.03,https://matchdaynightly.com/managers/ronald-koeman
+Mike Phelan,Hull City,2016-08-13,2017-01-02,false,official match sheets,false,20,3,4,13,17,44,13,0.65,0.95,-0.3,https://matchdaynightly.com/managers/mike-phelan
+Pep Guardiola,Manchester City,2016-08-13,2026-05-24,false,official match sheets,false,380,269,58,53,904,328,865,2.28,2.14,0.14,https://matchdaynightly.com/managers/pep-guardiola
+Aitor Karanka,Middlesbrough,2016-08-13,2017-03-04,false,official match sheets,false,27,4,10,13,19,30,22,0.81,1.07,-0.26,https://matchdaynightly.com/managers/aitor-karanka
+Claude Puel,Southampton,2016-08-13,2017-05-21,false,official match sheets,false,38,12,10,16,41,48,46,1.21,1.47,-0.25,https://matchdaynightly.com/managers/claude-puel
+David Moyes,Sunderland,2016-08-13,2017-05-21,false,official match sheets,false,38,6,6,26,29,69,24,0.63,0.97,-0.34,https://matchdaynightly.com/managers/david-moyes
+Walter Mazzarri,Watford,2016-08-13,2017-05-21,false,official match sheets,false,38,11,7,20,40,68,40,1.05,1.1,-0.05,https://matchdaynightly.com/managers/walter-mazzarri
+José Mourinho,Manchester United,2016-08-14,2018-12-16,false,official match sheets,false,93,50,26,17,151,86,176,1.89,1.82,0.07,https://matchdaynightly.com/managers/jose-mourinho
+Antonio Conte,Chelsea,2016-08-15,2018-05-13,false,official match sheets,false,76,51,10,15,147,71,163,2.14,1.92,0.22,https://matchdaynightly.com/managers/antonio-conte
+Neil Warnock,Cardiff City,2016-10-14,2019-11-10,false,official match sheets,true,132,54,28,50,173,172,190,1.44,1.32,0.12,https://matchdaynightly.com/managers/neil-warnock
+Bob Bradley,Swansea City,2016-10-15,2016-12-26,false,official match sheets,true,11,2,2,7,15,29,8,0.73,1.14,-0.42,https://matchdaynightly.com/managers/bob-bradley
+Ian Holloway,Queens Park Rangers,2016-11-19,2018-05-06,false,Wikidata,true,73,24,13,36,89,111,85,1.16,1.23,-0.06,https://matchdaynightly.com/managers/ian-holloway
+Sam Allardyce,Crystal Palace,2016-12-26,2017-05-21,false,official match sheets,true,21,8,2,11,22,31,26,1.24,1.03,0.21,https://matchdaynightly.com/managers/sam-allardyce
+Alan Curtis,Swansea City,2016-12-31,2016-12-31,false,official match sheets,true,1,0,0,1,0,3,0,0,1.62,-1.62,
+Paul Clement,Swansea City,2017-01-03,2017-12-18,false,official match sheets,true,37,12,5,20,34,51,41,1.11,1.07,0.04,https://matchdaynightly.com/managers/paul-clement
+Marco Silva,Hull City,2017-01-14,2017-05-21,false,official match sheets,true,18,6,3,9,20,36,21,1.17,0.93,0.24,https://matchdaynightly.com/managers/marco-silva
+Craig Shakespeare,Leicester City,2017-02-27,2017-10-16,false,official match sheets,true,21,8,5,8,34,33,29,1.38,1.36,0.02,https://matchdaynightly.com/managers/craig-shakespeare
+Gary Rowett,Derby County,2017-03-18,2018-05-06,false,Wikidata,true,53,23,18,12,83,59,87,1.64,1.59,0.05,https://matchdaynightly.com/managers/gary-rowett
+Mark Warburton,Nottingham Forest,2017-03-18,2017-12-30,false,Wikidata,true,33,12,3,18,42,52,39,1.18,1.2,-0.02,https://matchdaynightly.com/managers/mark-warburton
+Steve Agnew,Middlesbrough,2017-03-19,2017-05-21,false,official match sheets,true,11,1,3,7,8,23,6,0.55,0.94,-0.4,https://matchdaynightly.com/managers/steve-agnew
+Alex Neil,Preston North End,2017-08-05,2021-03-20,false,Wikidata,false,172,64,45,63,216,211,237,1.38,1.42,-0.04,https://matchdaynightly.com/managers/alex-neil
+Chris Wilder,Sheffield United,2017-08-05,2021-03-06,false,official match sheets,false,156,62,34,60,190,179,220,1.41,1.31,0.1,https://matchdaynightly.com/managers/chris-wilder
+Nuno Espírito Santo,Wolverhampton Wanderers,2017-08-05,2021-05-23,false,official match sheets,false,158,71,41,46,209,176,254,1.61,1.38,0.22,https://matchdaynightly.com/managers/nuno-espirito-santo
+Phil Parkinson,Bolton Wanderers,2017-08-06,2019-05-05,false,Wikidata,false,90,18,21,51,68,149,75,0.83,0.91,-0.08,https://matchdaynightly.com/managers/phil-parkinson
+Frank de Boer,Crystal Palace,2017-08-12,2017-09-10,false,official match sheets,false,4,0,0,4,0,7,0,0,1.29,-1.29,
+David Wagner,Huddersfield Town,2017-08-12,2019-01-12,false,official match sheets,false,60,11,15,34,41,95,48,0.8,0.81,-0.01,https://matchdaynightly.com/managers/david-wagner
+Mauricio Pellegrino,Southampton,2017-08-12,2018-03-10,false,official match sheets,false,30,5,13,12,29,44,28,0.93,1.31,-0.38,https://matchdaynightly.com/managers/mauricio-pellegrino
+Marco Silva,Watford,2017-08-12,2018-01-20,false,official match sheets,false,24,7,5,12,33,44,26,1.08,1.12,-0.03,https://matchdaynightly.com/managers/marco-silva
+Roy Hodgson,Crystal Palace,2017-09-16,2021-05-23,false,official match sheets,false,148,48,36,64,168,217,180,1.22,1.16,0.05,https://matchdaynightly.com/managers/roy-hodgson
+Michael Appleton,Leicester City,2017-10-21,2017-10-21,false,official match sheets,true,1,1,0,0,2,1,3,3,1.26,1.74,
+David Unsworth,Everton,2017-10-29,2017-11-29,false,official match sheets,true,5,2,1,2,10,10,7,1.4,1.52,-0.12,
+Claude Puel,Leicester City,2017-10-29,2019-02-23,false,official match sheets,true,56,19,13,24,76,84,70,1.25,1.35,-0.1,https://matchdaynightly.com/managers/claude-puel
+David Moyes,West Ham United,2017-11-19,2018-05-13,false,official match sheets,true,27,8,9,10,37,45,33,1.22,1.14,0.08,https://matchdaynightly.com/managers/david-moyes
+Chris Coleman,Sunderland,2017-11-21,2018-04-27,false,Wikidata,true,26,4,8,14,24,45,20,0.77,1.19,-0.42,https://matchdaynightly.com/managers/chris-coleman
+Gary Megson,West Bromwich Albion,2017-11-25,2017-11-28,false,official match sheets,true,2,0,2,0,3,3,2,1,1.01,-0.01,
+Sam Allardyce,Everton,2017-12-02,2018-05-13,false,official match sheets,true,24,9,7,8,27,30,34,1.42,1.41,0,https://matchdaynightly.com/managers/sam-allardyce
+Alan Pardew,West Bromwich Albion,2017-12-02,2018-03-31,false,official match sheets,true,18,1,5,12,13,30,8,0.44,1.06,-0.61,https://matchdaynightly.com/managers/alan-pardew
+Nigel Adkins,Hull City,2017-12-09,2019-05-05,false,Wikidata,true,71,23,20,28,97,101,89,1.25,1.34,-0.08,https://matchdaynightly.com/managers/nigel-adkins
+Leon Britton,Swansea City,2017-12-23,2017-12-26,false,official match sheets,true,2,0,1,1,1,6,1,0.5,0.98,-0.48,
+Tony Pulis,Middlesbrough,2017-12-30,2019-05-05,false,Wikidata,true,67,31,17,19,83,62,110,1.64,1.67,-0.03,https://matchdaynightly.com/managers/tony-pulis
+Carlos Carvalhal,Swansea City,2017-12-30,2018-05-13,false,official match sheets,true,18,5,5,8,17,25,20,1.11,1.06,0.05,https://matchdaynightly.com/managers/carlos-carvalhal
+Aitor Karanka,Nottingham Forest,2018-01-13,2019-01-01,false,Wikidata,true,45,14,17,14,57,52,59,1.31,1.2,0.11,https://matchdaynightly.com/managers/aitor-karanka
+Eddie Niedzwiecki,Stoke City,2018-01-15,2018-01-15,false,official match sheets,true,1,0,0,1,0,3,0,0,0.38,-0.38,
+Paul Lambert,Stoke City,2018-01-20,2018-05-13,false,official match sheets,true,15,2,7,6,12,18,13,0.87,1.07,-0.2,https://matchdaynightly.com/managers/paul-lambert
+Javier Gracia,Watford,2018-01-31,2019-08-31,false,official match sheets,true,56,18,12,26,65,87,66,1.18,1.16,0.02,https://matchdaynightly.com/managers/javier-gracia
+Garry Monk,Birmingham City,2018-03-06,2019-05-05,false,Wikidata,true,56,19,19,18,78,72,76,1.36,1.17,0.19,https://matchdaynightly.com/managers/garry-monk
+Mark Hughes,Southampton,2018-03-31,2018-12-01,false,official match sheets,true,22,3,8,11,20,38,17,0.77,1.05,-0.28,https://matchdaynightly.com/managers/mark-hughes
+Darren Moore,West Bromwich Albion,2018-04-07,2019-03-09,false,official match sheets,true,42,20,12,10,74,53,72,1.71,1.63,0.08,https://matchdaynightly.com/managers/darren-moore
+Frank Lampard,Derby County,2018-08-03,2019-05-05,false,Wikidata,false,46,20,14,12,69,54,74,1.61,1.58,0.03,https://matchdaynightly.com/managers/frank-lampard
+Paul Hurst,Ipswich Town,2018-08-04,2018-10-24,false,Wikidata,false,14,1,6,7,11,22,9,0.64,1.21,-0.57,https://matchdaynightly.com/managers/paul-hurst
+Steve McClaren,Queens Park Rangers,2018-08-04,2019-03-30,false,Wikidata,false,39,12,8,19,46,61,44,1.13,1.24,-0.11,https://matchdaynightly.com/managers/steve-mcclaren
+Graham Potter,Swansea City,2018-08-04,2019-05-05,false,Wikidata,false,46,18,11,17,65,62,65,1.41,1.66,-0.25,https://matchdaynightly.com/managers/graham-potter
+Gary Rowett,Stoke City,2018-08-05,2018-12-29,false,Wikidata,false,25,8,11,6,30,29,35,1.4,1.68,-0.28,https://matchdaynightly.com/managers/gary-rowett
+Maurizio Sarri,Chelsea,2018-08-11,2019-05-12,false,official match sheets,false,38,21,9,8,63,39,72,1.89,1.87,0.03,https://matchdaynightly.com/managers/maurizio-sarri
+Marco Silva,Everton,2018-08-11,2019-12-04,false,official match sheets,false,53,19,11,23,70,73,68,1.28,1.36,-0.08,https://matchdaynightly.com/managers/marco-silva
+Slavisa Jokanovic,Fulham,2018-08-11,2018-11-11,false,official match sheets,false,12,1,2,9,11,31,5,0.42,1.03,-0.61,https://matchdaynightly.com/managers/slavisa-jokanovic
+Unai Emery,Arsenal,2018-08-12,2019-11-23,false,official match sheets,false,51,25,13,13,91,70,88,1.73,1.76,-0.04,https://matchdaynightly.com/managers/unai-emery
+Manuel Pellegrini,West Ham United,2018-08-12,2019-12-28,false,official match sheets,false,57,20,11,26,73,87,71,1.25,1.26,-0.01,https://matchdaynightly.com/managers/manuel-pellegrini
+Dean Smith,Aston Villa,2018-10-20,2021-11-05,false,official match sheets,true,121,45,26,50,172,174,161,1.33,1.22,0.11,https://matchdaynightly.com/managers/dean-smith
+Thomas Frank,Brentford,2018-10-20,2025-05-25,false,official match sheets,true,276,114,68,94,433,347,410,1.49,1.41,0.08,https://matchdaynightly.com/managers/thomas-frank
+Paul Lambert,Ipswich Town,2018-11-03,2019-05-05,false,Wikidata,true,31,4,10,17,25,52,22,0.71,0.98,-0.27,https://matchdaynightly.com/managers/paul-lambert
+Claudio Ranieri,Fulham,2018-11-24,2019-02-27,false,official match sheets,true,16,3,3,10,15,32,12,0.75,0.95,-0.2,https://matchdaynightly.com/managers/claudio-ranieri
+Kelvin Davis,Southampton,2018-12-05,2018-12-05,false,official match sheets,true,1,0,0,1,1,3,0,0,0.35,-0.35,
+Ralph Hasenhüttl,Southampton,2018-12-08,2022-11-06,false,official match sheets,true,151,47,36,68,185,255,177,1.17,1.16,0.02,https://matchdaynightly.com/managers/ralph-hasenhuttl
+Ole Gunnar Solskjær,Manchester United,2018-12-22,2021-11-20,false,official match sheets,true,109,56,29,24,195,126,197,1.81,1.79,0.02,https://matchdaynightly.com/managers/ole-gunnar-solskjaer
+Nathan Jones,Stoke City,2019-01-01,2019-10-26,false,Wikidata,true,35,5,13,17,28,48,28,0.8,1.4,-0.6,https://matchdaynightly.com/managers/nathan-jones
+Martin O'Neill,Nottingham Forest,2019-01-19,2019-05-05,false,Wikidata,true,19,8,3,8,22,23,27,1.42,1.36,0.06,https://matchdaynightly.com/managers/martin-o-neill
+Mark Hudson,Huddersfield Town,2019-01-20,2019-01-20,false,official match sheets,true,1,0,0,1,0,3,0,0,0.31,-0.31,https://matchdaynightly.com/managers/mark-hudson
+Jan Siewert,Huddersfield Town,2019-01-29,2019-05-12,false,official match sheets,true,15,1,2,12,9,36,5,0.33,0.64,-0.3,https://matchdaynightly.com/managers/jan-siewert
+Mike Stowell,Leicester City,2019-02-26,2019-02-26,false,official match sheets,true,1,1,0,0,2,1,3,3,1.88,1.12,
+Scott Parker,Fulham,2019-03-03,2021-05-23,false,official match sheets,true,94,31,25,38,99,119,118,1.26,1.22,0.03,https://matchdaynightly.com/managers/scott-parker
+Brendan Rodgers,Leicester City,2019-03-03,2023-04-01,false,official match sheets,true,152,64,30,58,253,208,222,1.46,1.46,0,https://matchdaynightly.com/managers/brendan-rodgers
+James Shan,West Bromwich Albion,2019-03-13,2019-05-05,false,Wikidata,true,10,6,1,3,19,14,19,1.9,1.78,0.12,https://matchdaynightly.com/managers/james-shan
+Jonathan Woodgate,Middlesbrough,2019-08-02,2020-06-20,false,Wikidata,false,38,9,14,15,37,50,41,1.08,1.43,-0.35,https://matchdaynightly.com/managers/jonathan-woodgate
+Josep Clotet,Birmingham City,2019-08-03,2020-07-08,false,Wikidata,false,42,12,13,17,52,67,49,1.17,1.26,-0.09,https://matchdaynightly.com/managers/josep-clotet
+Lee Bowyer,Charlton Athletic,2019-08-03,2020-07-22,false,Wikidata,false,46,12,12,22,50,65,48,1.04,1.16,-0.12,https://matchdaynightly.com/managers/lee-bowyer
+Grant McCann,Hull City,2019-08-03,2022-01-22,false,Wikidata,false,73,20,14,39,80,118,74,1.01,1.21,-0.2,https://matchdaynightly.com/managers/grant-mccann
+Sabri Lamouchi,Nottingham Forest,2019-08-03,2020-10-03,false,Wikidata,false,50,18,16,16,59,57,70,1.4,1.46,-0.06,https://matchdaynightly.com/managers/sabri-lamouchi
+Mark Warburton,Queens Park Rangers,2019-08-03,2022-04-29,false,Wikidata,false,135,52,29,54,181,189,185,1.37,1.28,0.09,https://matchdaynightly.com/managers/mark-warburton
+Steve Cooper,Swansea City,2019-08-03,2021-05-08,false,Wikidata,false,90,40,26,24,114,90,146,1.62,1.6,0.03,https://matchdaynightly.com/managers/steve-cooper
+Slaven Bilic,West Bromwich Albion,2019-08-03,2020-12-15,false,official match sheets,false,59,23,21,15,87,71,90,1.53,1.63,-0.1,https://matchdaynightly.com/managers/slaven-bilic
+Phillip Cocu,Derby County,2019-08-05,2020-11-07,false,Wikidata,false,57,18,16,23,67,80,70,1.23,1.45,-0.23,https://matchdaynightly.com/managers/phillip-cocu
+Daniel Farke,Norwich City,2019-08-09,2021-11-06,false,official match sheets,false,49,6,8,35,31,101,26,0.53,0.9,-0.37,https://matchdaynightly.com/managers/daniel-farke
+Graham Potter,Brighton and Hove Albion,2019-08-10,2022-09-04,false,official match sheets,false,120,34,44,42,132,149,146,1.22,1.1,0.11,https://matchdaynightly.com/managers/graham-potter
+Frank Lampard,Chelsea,2019-08-11,2021-01-19,false,official match sheets,false,57,28,11,18,102,77,95,1.67,1.72,-0.06,https://matchdaynightly.com/managers/frank-lampard
+Steve Bruce,Newcastle United,2019-08-11,2021-10-17,false,official match sheets,false,84,23,23,38,94,139,92,1.1,1.16,-0.06,https://matchdaynightly.com/managers/steve-bruce
+Enrique Sánchez Flores,Watford,2019-09-15,2019-11-30,false,official match sheets,false,10,1,4,5,7,20,7,0.7,1.05,-0.35,https://matchdaynightly.com/managers/enrique-sanchez-flores
+Gary Rowett,Millwall,2019-10-26,2023-10-03,false,Wikidata,true,179,69,55,55,207,189,262,1.46,1.41,0.05,https://matchdaynightly.com/managers/gary-rowett
+Neil Harris,Cardiff City,2019-11-23,2021-01-20,false,Wikidata,true,53,22,15,16,74,61,81,1.53,1.6,-0.07,https://matchdaynightly.com/managers/neil-harris
+Michael O'Neill,Stoke City,2019-11-23,2022-08-20,false,Wikidata,true,125,44,33,48,154,151,165,1.32,1.37,-0.05,https://matchdaynightly.com/managers/michael-o-neill
+José Mourinho,Tottenham Hotspur,2019-11-23,2021-04-16,false,official match sheets,true,58,27,14,17,97,67,95,1.64,1.69,-0.05,https://matchdaynightly.com/managers/jose-mourinho
+Fredrik Ljungberg,Arsenal,2019-12-01,2019-12-21,false,official match sheets,true,5,1,2,2,6,8,5,1,1.56,-0.56,
+Hayden Mullins,Watford,2019-12-04,2019-12-07,false,official match sheets,true,2,0,1,1,0,2,1,0.5,0.92,-0.42,
+Duncan Ferguson,Everton,2019-12-07,2019-12-21,false,official match sheets,true,3,1,2,0,4,2,5,1.67,1.05,0.62,
+Nigel Pearson,Watford,2019-12-14,2020-07-17,false,official match sheets,true,20,7,4,9,25,27,25,1.25,1.09,0.16,https://matchdaynightly.com/managers/nigel-pearson
+Mikel Arteta,Arsenal,2019-12-26,2026-12-13,true,official match sheets,true,263,159,52,52,492,253,529,2.01,1.84,0.17,https://matchdaynightly.com/managers/mikel-arteta
+Carlo Ancelotti,Everton,2019-12-26,2021-05-23,false,official match sheets,true,58,25,14,19,71,75,89,1.53,1.38,0.16,https://matchdaynightly.com/managers/carlo-ancelotti
+David Moyes,West Ham United,2020-01-01,2024-05-19,false,official match sheets,true,171,65,38,68,252,257,233,1.36,1.32,0.04,https://matchdaynightly.com/managers/david-moyes
+Neil Warnock,Middlesbrough,2020-07-02,2021-11-06,false,Wikidata,true,68,26,14,28,80,79,92,1.35,1.37,-0.02,https://matchdaynightly.com/managers/neil-warnock
+Hayden Mullins,Watford,2020-07-21,2020-07-26,false,official match sheets,true,2,0,0,2,2,7,0,0,0.54,-0.54,
+Vladimir Ivić,Watford,2020-09-11,2020-12-19,false,Wikidata,false,19,9,6,4,22,14,33,1.74,1.85,-0.11,https://matchdaynightly.com/managers/vladimir-ivic
+Aitor Karanka,Birmingham City,2020-09-12,2021-03-13,false,Wikidata,false,34,8,10,16,25,44,34,1,1.09,-0.09,https://matchdaynightly.com/managers/aitor-karanka
+Jason Tindall,Bournemouth,2020-09-12,2021-02-02,false,Wikidata,false,26,10,9,7,39,26,39,1.5,1.8,-0.3,https://matchdaynightly.com/managers/jason-tindall
+Mark Robins,Coventry City,2020-09-12,2024-11-06,false,Wikidata,false,196,69,57,70,253,243,264,1.35,1.37,-0.02,https://matchdaynightly.com/managers/mark-robins
+Marcelo Bielsa,Leeds United,2020-09-12,2022-02-26,false,official match sheets,false,64,23,13,28,91,114,82,1.28,1.19,0.09,https://matchdaynightly.com/managers/marcelo-bielsa
+Chris Hughton,Nottingham Forest,2020-10-17,2021-09-15,false,Wikidata,false,47,10,17,20,36,50,47,1,1.27,-0.27,https://matchdaynightly.com/managers/chris-hughton
+Wayne Rooney,Derby County,2020-11-21,2022-05-07,false,Wikidata,true,79,23,20,36,73,93,89,1.13,1.22,-0.09,https://matchdaynightly.com/managers/wayne-rooney
+Sam Allardyce,West Bromwich Albion,2020-12-20,2021-05-23,false,official match sheets,true,25,4,7,14,25,50,19,0.76,0.84,-0.08,https://matchdaynightly.com/managers/sam-allardyce
+Francisco Javier Muñoz Llompart,Watford,2020-12-26,2021-10-02,false,official match sheets,true,32,19,4,9,45,25,61,1.91,1.67,0.24,https://matchdaynightly.com/managers/francisco-javier-munoz-llompart
+Mick McCarthy,Cardiff City,2021-01-27,2021-10-20,false,Wikidata,true,34,12,11,11,46,44,47,1.38,1.54,-0.16,https://matchdaynightly.com/managers/mick-mccarthy
+Thomas Tuchel,Chelsea,2021-01-27,2022-09-03,false,official match sheets,true,63,35,17,11,109,55,122,1.94,1.81,0.13,https://matchdaynightly.com/managers/thomas-tuchel
+Jonathan Woodgate,Bournemouth,2021-02-06,2021-05-08,false,Wikidata,true,18,11,2,5,33,19,35,1.94,1.73,0.21,https://matchdaynightly.com/managers/jonathan-woodgate
+Nigel Pearson,Bristol City,2021-02-27,2023-10-28,false,Wikidata,true,119,37,30,52,145,172,141,1.18,1.17,0.01,https://matchdaynightly.com/managers/nigel-pearson
+Paul Heckingbottom,Sheffield United,2021-03-14,2021-05-23,false,official match sheets,true,10,3,0,7,4,18,9,0.9,0.85,0.05,https://matchdaynightly.com/managers/paul-heckingbottom
+Lee Bowyer,Birmingham City,2021-03-17,2022-05-07,false,Wikidata,true,56,16,16,24,61,90,64,1.14,1.08,0.07,https://matchdaynightly.com/managers/lee-bowyer
+Frankie McAvoy,Preston North End,2021-04-02,2021-12-04,false,Wikidata,true,29,11,9,9,32,34,42,1.45,1.24,0.21,https://matchdaynightly.com/managers/frankie-mcavoy
+Ryan Mason,Tottenham Hotspur,2021-04-21,2021-05-23,false,official match sheets,true,6,4,0,2,14,8,12,2,1.9,0.1,https://matchdaynightly.com/managers/ryan-mason
+Scott Parker,Bournemouth,2021-08-06,2022-08-27,false,official match sheets,false,50,26,13,11,76,55,91,1.82,1.73,0.09,https://matchdaynightly.com/managers/scott-parker
+Valérien Ismaël,West Bromwich Albion,2021-08-06,2022-01-29,false,Wikidata,false,29,12,9,8,34,24,45,1.55,1.73,-0.18,https://matchdaynightly.com/managers/valerien-ismael
+Slavisa Jokanovic,Sheffield United,2021-08-07,2021-11-23,false,Wikidata,false,19,6,5,8,23,26,23,1.21,1.59,-0.38,https://matchdaynightly.com/managers/slavisa-jokanovic
+Russell Martin,Swansea City,2021-08-07,2023-05-08,false,Wikidata,false,92,34,25,33,126,132,127,1.38,1.44,-0.06,https://matchdaynightly.com/managers/russell-martin
+Marco Silva,Fulham,2021-08-08,2026-05-24,false,official match sheets,false,198,85,40,73,317,262,295,1.49,1.37,0.12,https://matchdaynightly.com/managers/marco-silva
+Patrick Vieira,Crystal Palace,2021-08-14,2023-03-15,false,official match sheets,false,65,17,24,24,71,80,75,1.15,1.18,-0.03,https://matchdaynightly.com/managers/patrick-vieira
+Rafael Benítez,Everton,2021-08-14,2022-01-15,false,official match sheets,false,19,5,4,10,24,34,19,1,1.33,-0.33,https://matchdaynightly.com/managers/rafael-benitez
+Bruno Lage,Wolverhampton Wanderers,2021-08-14,2022-10-01,false,official match sheets,false,46,16,9,21,41,52,57,1.24,1.27,-0.03,https://matchdaynightly.com/managers/bruno-lage
+Nuno Espírito Santo,Tottenham Hotspur,2021-08-15,2021-10-30,false,official match sheets,false,10,5,0,5,9,16,15,1.5,1.53,-0.03,https://matchdaynightly.com/managers/nuno-espirito-santo
+Steve Cooper,Nottingham Forest,2021-09-25,2023-12-15,false,official match sheets,true,93,34,26,33,121,126,128,1.38,1.14,0.24,https://matchdaynightly.com/managers/steve-cooper
+Claudio Ranieri,Watford,2021-10-16,2022-01-21,false,official match sheets,true,13,2,1,10,16,30,7,0.54,1,-0.46,https://matchdaynightly.com/managers/claudio-ranieri
+Steve Morison,Cardiff City,2021-10-23,2022-09-17,false,Wikidata,true,43,15,8,20,45,55,53,1.23,1.34,-0.11,https://matchdaynightly.com/managers/steve-morison
+Graeme Jones,Newcastle United,2021-10-23,2021-11-06,false,official match sheets,true,3,0,2,1,2,5,2,0.67,0.93,-0.26,
+Antonio Conte,Tottenham Hotspur,2021-11-07,2023-03-18,false,official match sheets,true,56,32,9,15,112,64,105,1.88,1.68,0.2,https://matchdaynightly.com/managers/antonio-conte
+Steven Gerrard,Aston Villa,2021-11-20,2022-10-20,false,official match sheets,true,38,12,8,18,45,50,44,1.16,1.22,-0.06,https://matchdaynightly.com/managers/steven-gerrard
+Chris Wilder,Middlesbrough,2021-11-20,2022-10-01,false,Wikidata,true,40,16,10,14,53,47,58,1.45,1.42,0.03,https://matchdaynightly.com/managers/chris-wilder
+Eddie Howe,Newcastle United,2021-11-20,2026-05-24,false,official match sheets,true,179,84,38,57,306,235,290,1.62,1.48,0.14,https://matchdaynightly.com/managers/eddie-howe
+Dean Smith,Norwich City,2021-11-20,2022-12-26,false,official match sheets,true,51,14,10,27,49,85,52,1.02,1.2,-0.18,https://matchdaynightly.com/managers/dean-smith
+Michael Carrick,Manchester United,2021-11-28,2021-12-02,false,official match sheets,true,2,1,1,0,4,3,4,2,1.32,0.68,https://matchdaynightly.com/managers/michael-carrick
+Paul Heckingbottom,Sheffield United,2021-11-28,2023-12-02,false,official match sheets,true,87,44,16,27,124,97,148,1.7,1.6,0.1,https://matchdaynightly.com/managers/paul-heckingbottom
+Ralf Rangnick,Manchester United,2021-12-05,2022-05-22,false,official match sheets,true,24,10,7,7,33,33,37,1.54,1.79,-0.24,https://matchdaynightly.com/managers/ralf-rangnick
+Ryan Lowe,Preston North End,2021-12-11,2024-08-09,false,Wikidata,true,118,45,30,43,131,157,165,1.4,1.36,0.04,https://matchdaynightly.com/managers/ryan-lowe
+Duncan Ferguson,Everton,2022-01-22,2022-01-22,false,official match sheets,true,1,0,0,1,0,1,0,0,1.66,-1.66,
+Shota Arveladze,Hull City,2022-01-29,2022-09-30,false,Wikidata,true,30,9,6,15,29,46,33,1.1,1.13,-0.03,https://matchdaynightly.com/managers/shota-arveladze
+Roy Hodgson,Watford,2022-02-05,2022-05-22,false,official match sheets,true,18,2,3,13,11,37,9,0.5,0.86,-0.36,https://matchdaynightly.com/managers/roy-hodgson
+Frank Lampard,Everton,2022-02-08,2023-01-21,false,official match sheets,true,38,9,8,21,34,59,35,0.92,1.12,-0.2,https://matchdaynightly.com/managers/frank-lampard
+Steve Bruce,West Bromwich Albion,2022-02-09,2022-10-08,false,Wikidata,true,30,7,12,11,35,39,33,1.1,1.46,-0.36,https://matchdaynightly.com/managers/steve-bruce
+Jesse Marsch,Leeds United,2022-03-05,2023-02-05,false,official match sheets,true,32,8,9,15,39,53,33,1.03,1.13,-0.1,https://matchdaynightly.com/managers/jesse-marsch
+Michael Jackson,Burnley,2022-04-17,2022-05-22,false,official match sheets,true,8,3,2,3,9,9,11,1.38,1.16,0.22,https://matchdaynightly.com/managers/michael-jackson
+Vincent Kompany,Burnley,2022-07-29,2024-05-19,false,official match sheets,false,84,34,23,27,128,113,125,1.49,1.55,-0.06,https://matchdaynightly.com/managers/vincent-kompany
+John Eustace,Birmingham City,2022-07-30,2023-10-06,false,Wikidata,false,57,19,14,24,62,69,71,1.25,1.11,0.13,https://matchdaynightly.com/managers/john-eustace
+Michael Beale,Queens Park Rangers,2022-07-30,2022-11-12,false,Wikidata,false,21,9,4,8,26,24,31,1.48,1.39,0.09,https://matchdaynightly.com/managers/michael-beale
+Alex Neil,Sunderland,2022-07-31,2022-08-27,false,Wikidata,false,6,2,2,2,8,8,8,1.33,1.26,0.07,https://matchdaynightly.com/managers/alex-neil
+Rob Edwards,Watford,2022-08-01,2022-09-17,false,Wikidata,false,10,3,5,2,11,11,14,1.4,1.59,-0.19,https://matchdaynightly.com/managers/rob-edwards
+Erik ten Hag,Manchester United,2022-08-07,2024-10-27,false,official match sheets,false,85,44,14,27,123,112,146,1.72,1.61,0.11,https://matchdaynightly.com/managers/erik-ten-hag
+Gary O'Neil,Bournemouth,2022-08-31,2023-05-28,false,official match sheets,false,34,10,6,18,35,55,36,1.06,1.03,0.03,https://matchdaynightly.com/managers/gary-o-neil
+Alex Neil,Stoke City,2022-08-31,2023-12-09,false,Wikidata,true,60,18,13,29,68,74,67,1.12,1.31,-0.2,https://matchdaynightly.com/managers/alex-neil
+Tony Mowbray,Sunderland,2022-08-31,2023-12-02,false,Wikidata,true,59,24,16,19,89,69,88,1.49,1.41,0.08,https://matchdaynightly.com/managers/tony-mowbray
+Roberto De Zerbi,Brighton and Hove Albion,2022-10-01,2024-05-19,false,official match sheets,true,70,26,19,25,116,110,97,1.39,1.44,-0.06,https://matchdaynightly.com/managers/roberto-de-zerbi
+Mark Hudson,Cardiff City,2022-10-01,2023-01-14,false,Wikidata,true,17,4,6,7,14,19,18,1.06,1.28,-0.22,https://matchdaynightly.com/managers/mark-hudson
+Graham Potter,Chelsea,2022-10-01,2023-04-01,false,official match sheets,true,22,7,7,8,21,21,28,1.27,1.72,-0.45,https://matchdaynightly.com/managers/graham-potter
+Slaven Bilic,Watford,2022-10-02,2023-03-04,false,Wikidata,true,25,10,7,8,30,27,37,1.48,1.56,-0.08,https://matchdaynightly.com/managers/slaven-bilic
+Andy Dawson,Hull City,2022-10-05,2022-11-01,false,Wikidata,true,7,3,0,4,10,12,9,1.29,1.18,0.11,
+Leo Percovich,Middlesbrough,2022-10-05,2022-10-22,false,Wikidata,true,5,2,1,2,6,5,7,1.4,1.46,-0.06,
+Steve Davis,Wolverhampton Wanderers,2022-10-08,2022-11-12,false,official match sheets,true,7,1,1,5,5,15,4,0.57,1.18,-0.61,
+Aaron Danks,Aston Villa,2022-10-23,2022-10-29,false,official match sheets,true,2,1,0,1,4,4,3,1.5,1.2,0.3,
+Michael Carrick,Middlesbrough,2022-10-29,2025-05-03,false,Wikidata,true,122,56,23,43,200,153,191,1.57,1.51,0.05,https://matchdaynightly.com/managers/michael-carrick
+Carlos Corberán,West Bromwich Albion,2022-10-29,2024-12-22,false,Wikidata,true,98,45,27,26,135,94,162,1.65,1.54,0.11,https://matchdaynightly.com/managers/carlos-corberan
+Liam Rosenior,Hull City,2022-11-05,2024-05-04,false,Wikidata,true,74,27,27,20,98,86,108,1.46,1.26,0.2,https://matchdaynightly.com/managers/liam-rosenior
+Unai Emery,Aston Villa,2022-11-06,2026-12-13,true,official match sheets,true,154,78,36,40,257,210,270,1.75,1.52,0.23,https://matchdaynightly.com/managers/unai-emery
+Nathan Jones,Southampton,2022-11-12,2023-02-11,false,official match sheets,true,8,1,0,7,6,16,3,0.38,1.08,-0.71,https://matchdaynightly.com/managers/nathan-jones
+Neil Critchley,Queens Park Rangers,2022-12-17,2023-02-18,false,Wikidata,true,11,1,5,5,8,19,8,0.73,1.22,-0.5,https://matchdaynightly.com/managers/neil-critchley
+Julen Lopetegui,Wolverhampton Wanderers,2022-12-26,2023-05-28,false,official match sheets,true,23,9,4,10,23,34,31,1.35,1.1,0.25,https://matchdaynightly.com/managers/julen-lopetegui
+David Wagner,Norwich City,2023-01-14,2024-05-04,false,Wikidata,true,66,28,15,23,104,89,99,1.5,1.47,0.03,https://matchdaynightly.com/managers/david-wagner
+Sabri Lamouchi,Cardiff City,2023-01-31,2023-05-08,false,Wikidata,true,18,6,2,10,20,27,20,1.11,1.12,0,https://matchdaynightly.com/managers/sabri-lamouchi
+Sean Dyche,Everton,2023-02-04,2025-01-04,false,official match sheets,true,75,21,23,31,74,105,86,1.15,1.08,0.07,https://matchdaynightly.com/managers/sean-dyche
+Michael Skubala,Leeds United,2023-02-08,2023-02-18,false,official match sheets,true,3,0,1,2,2,5,1,0.33,0.89,-0.56,https://matchdaynightly.com/managers/michael-skubala
+Rubén Sellés,Southampton,2023-02-18,2023-05-28,false,official match sheets,true,16,2,4,10,18,33,10,0.63,0.82,-0.2,https://matchdaynightly.com/managers/ruben-selles
+Javier Gracia,Leeds United,2023-02-25,2023-04-30,false,official match sheets,true,11,3,2,6,15,28,11,1,1.15,-0.15,https://matchdaynightly.com/managers/javier-gracia
+Gareth Ainsworth,Queens Park Rangers,2023-02-25,2023-10-28,false,Wikidata,true,27,5,4,18,20,51,19,0.7,1.02,-0.32,https://matchdaynightly.com/managers/gareth-ainsworth
+Chris Wilder,Watford,2023-03-11,2023-05-08,false,Wikidata,true,11,3,3,5,15,15,12,1.09,1.61,-0.52,https://matchdaynightly.com/managers/chris-wilder
+Patrick McCarthy,Crystal Palace,2023-03-19,2023-03-19,false,official match sheets,true,1,0,0,1,1,4,0,0,0.43,-0.43,
+Roy Hodgson,Crystal Palace,2023-04-01,2024-02-12,false,official match sheets,true,34,11,9,14,45,54,42,1.24,1.3,-0.07,https://matchdaynightly.com/managers/roy-hodgson
+Cristian Stellini,Tottenham Hotspur,2023-04-03,2023-04-23,false,official match sheets,true,4,1,1,2,6,11,4,1,1.77,-0.77,
+Bruno Saltor,Chelsea,2023-04-04,2023-04-04,false,official match sheets,true,1,0,1,0,0,0,1,1,1.27,-0.27,
+Adam Sadler,Leicester City,2023-04-04,2023-04-08,false,official match sheets,true,2,0,0,2,1,3,0,0,1.76,-1.76,
+Frank Lampard,Chelsea,2023-04-08,2023-05-28,false,official match sheets,true,9,1,2,6,9,17,5,0.56,1.35,-0.79,https://matchdaynightly.com/managers/frank-lampard
+Dean Smith,Leicester City,2023-04-15,2023-05-28,false,official match sheets,true,8,2,3,3,11,16,9,1.13,1.15,-0.02,https://matchdaynightly.com/managers/dean-smith
+Ryan Mason,Tottenham Hotspur,2023-04-27,2023-05-28,false,official match sheets,true,6,2,1,3,12,12,7,1.17,1.53,-0.36,https://matchdaynightly.com/managers/ryan-mason
+Sam Allardyce,Leeds United,2023-05-06,2023-05-28,false,official match sheets,true,4,0,1,3,5,11,1,0.25,0.74,-0.49,https://matchdaynightly.com/managers/sam-allardyce
+Russell Martin,Southampton,2023-08-04,2024-12-15,false,official match sheets,false,62,27,11,24,98,99,92,1.48,1.5,-0.01,https://matchdaynightly.com/managers/russell-martin
+Michael Duff,Swansea City,2023-08-05,2023-12-02,false,Wikidata,false,19,5,6,8,26,27,21,1.11,1.41,-0.31,https://matchdaynightly.com/managers/michael-duff
+Valérien Ismaël,Watford,2023-08-05,2024-03-09,false,Wikidata,false,37,11,12,14,52,51,45,1.22,1.44,-0.22,https://matchdaynightly.com/managers/valerien-ismael
+Erol Bulut,Cardiff City,2023-08-06,2024-09-21,false,Wikidata,false,52,19,6,27,54,83,63,1.21,1.19,0.02,https://matchdaynightly.com/managers/erol-bulut
+Kieran McKenna,Ipswich Town,2023-08-06,2026-05-02,false,official match sheets,false,130,55,37,38,208,186,202,1.55,1.35,0.2,https://matchdaynightly.com/managers/kieran-mckenna
+Daniel Farke,Leeds United,2023-08-06,2026-12-12,true,official match sheets,false,145,73,42,30,244,141,261,1.8,1.66,0.14,https://matchdaynightly.com/managers/daniel-farke
+Andoni Iraola,Bournemouth,2023-08-12,2026-05-24,false,official match sheets,false,114,41,38,35,170,167,161,1.41,1.23,0.18,https://matchdaynightly.com/managers/andoni-iraola
+Rob Edwards,Luton Town,2023-08-12,2024-05-19,false,official match sheets,false,37,6,8,23,51,83,26,0.7,0.83,-0.13,https://matchdaynightly.com/managers/rob-edwards
+Mauricio Pochettino,Chelsea,2023-08-13,2024-05-19,false,official match sheets,false,38,18,9,11,77,63,63,1.66,1.43,0.23,https://matchdaynightly.com/managers/mauricio-pochettino
+Ange Postecoglou,Tottenham Hotspur,2023-08-13,2025-05-25,false,official match sheets,false,76,31,11,34,138,126,104,1.37,1.56,-0.2,https://matchdaynightly.com/managers/ange-postecoglou
+Gary O'Neil,Wolverhampton Wanderers,2023-08-14,2024-12-14,false,official match sheets,false,54,15,10,29,74,105,55,1.02,1.14,-0.12,https://matchdaynightly.com/managers/gary-o-neil
+Adam Barrett,Millwall,2023-10-07,2023-10-21,false,Wikidata,true,2,0,2,0,3,3,2,1,1.45,-0.45,
+Wayne Rooney,Birmingham City,2023-10-21,2024-01-01,false,Wikidata,true,15,2,4,9,15,30,10,0.67,1.08,-0.41,https://matchdaynightly.com/managers/wayne-rooney
+Curtis Fleming,Bristol City,2023-11-04,2023-11-04,false,Wikidata,true,1,1,0,0,1,0,3,3,1.93,1.07,
+Martí Cifuentes,Queens Park Rangers,2023-11-04,2025-05-03,false,Wikidata,true,78,27,23,28,90,95,104,1.33,1.14,0.19,https://matchdaynightly.com/managers/marti-cifuentes
+Liam Manning,Bristol City,2023-11-11,2025-04-28,false,Wikidata,true,76,28,24,24,94,88,108,1.42,1.33,0.1,https://matchdaynightly.com/managers/liam-manning
+Joe Edwards,Millwall,2023-11-11,2024-02-17,false,Wikidata,true,18,4,4,10,16,27,16,0.89,1.36,-0.47,https://matchdaynightly.com/managers/joe-edwards
+Chris Wilder,Sheffield United,2023-12-06,2025-05-03,false,official match sheets,true,70,30,13,27,87,101,103,1.47,1.35,0.12,https://matchdaynightly.com/managers/chris-wilder
+Nuno Espírito Santo,Nottingham Forest,2023-12-23,2025-08-31,false,official match sheets,true,62,26,13,23,94,88,91,1.47,1.16,0.31,https://matchdaynightly.com/managers/nuno-espirito-santo
+Steven Schumacher,Stoke City,2023-12-23,2024-09-14,false,Wikidata,true,29,11,6,12,31,36,39,1.34,1.18,0.17,https://matchdaynightly.com/managers/steven-schumacher
+Michael Beale,Sunderland,2023-12-23,2024-02-17,false,Wikidata,true,11,4,2,5,13,13,14,1.27,1.53,-0.25,https://matchdaynightly.com/managers/michael-beale
+Tony Mowbray,Birmingham City,2024-01-13,2024-03-16,false,Wikidata,true,12,3,2,7,12,18,11,0.92,1.05,-0.13,https://matchdaynightly.com/managers/tony-mowbray
+Luke Williams,Swansea City,2024-01-13,2025-02-15,false,Wikidata,true,53,17,11,25,58,72,62,1.17,1.34,-0.17,https://matchdaynightly.com/managers/luke-williams
+John Eustace,Blackburn Rovers,2024-02-13,2025-02-12,false,Wikidata,true,48,17,14,17,52,49,65,1.35,1.25,0.11,https://matchdaynightly.com/managers/john-eustace
+Patrick McCarthy,Crystal Palace,2024-02-19,2024-02-19,false,official match sheets,true,1,0,1,0,1,1,1,1,1.03,-0.03,
+Oliver Glasner,Crystal Palace,2024-02-24,2026-05-24,false,official match sheets,true,89,31,29,29,121,116,122,1.37,1.32,0.05,https://matchdaynightly.com/managers/oliver-glasner
+Neil Harris,Millwall,2024-02-24,2024-12-14,false,Wikidata,true,33,14,9,10,34,27,51,1.55,1.27,0.28,https://matchdaynightly.com/managers/neil-harris
+Mike Dodds,Sunderland,2024-02-24,2024-05-04,false,Wikidata,true,13,2,3,8,7,17,9,0.69,1.31,-0.61,https://matchdaynightly.com/managers/mike-dodds
+Tom Cleverley,Watford,2024-03-16,2025-05-03,false,Wikidata,true,55,18,14,23,62,71,68,1.24,1.31,-0.07,https://matchdaynightly.com/managers/tom-cleverley
+Gary Rowett,Birmingham City,2024-03-29,2024-05-04,false,Wikidata,true,8,3,2,3,8,6,11,1.38,1.07,0.3,https://matchdaynightly.com/managers/gary-rowett
+Paul Warne,Derby County,2024-08-09,2025-02-01,false,Wikidata,false,30,7,6,17,32,41,27,0.9,1.18,-0.28,https://matchdaynightly.com/managers/paul-warne
+Tim Walter,Hull City,2024-08-10,2024-11-26,false,Wikidata,false,17,3,6,8,16,23,15,0.88,1.39,-0.5,https://matchdaynightly.com/managers/tim-walter
+Johannes Hoff Thorup,Norwich City,2024-08-10,2025-04-21,false,Wikidata,false,44,13,14,17,67,66,53,1.2,1.46,-0.25,https://matchdaynightly.com/managers/johannes-hoff-thorup
+John Mousinho,Portsmouth,2024-08-10,2026-12-12,true,Wikidata,false,113,36,30,47,130,158,138,1.22,1.24,-0.02,https://matchdaynightly.com/managers/john-mousinho
+Régis Le Bris,Sunderland,2024-08-10,2026-12-13,true,official match sheets,false,99,38,29,32,112,115,143,1.44,1.17,0.28,https://matchdaynightly.com/managers/regis-le-bris
+Scott Parker,Burnley,2024-08-12,2026-04-22,false,official match sheets,false,80,32,24,24,103,84,120,1.5,1.51,-0.01,https://matchdaynightly.com/managers/scott-parker
+Fabian Hürzeler,Brighton and Hove Albion,2024-08-17,2026-12-13,true,official match sheets,false,91,38,27,26,146,116,141,1.55,1.42,0.13,https://matchdaynightly.com/managers/fabian-hurzeler
+Arne Slot,Liverpool,2024-08-17,2026-05-24,false,official match sheets,false,76,42,18,16,149,94,144,1.89,2,-0.11,https://matchdaynightly.com/managers/arne-slot
+Mike Marsh,Preston North End,2024-08-17,2024-08-17,false,Wikidata,false,1,0,0,1,0,3,0,0,0.97,-0.97,
+Julen Lopetegui,West Ham United,2024-08-17,2025-01-04,false,official match sheets,false,20,6,5,9,24,39,23,1.15,1.18,-0.03,https://matchdaynightly.com/managers/julen-lopetegui
+Enzo Maresca,Chelsea,2024-08-18,2025-12-30,false,official match sheets,false,57,28,15,14,96,64,99,1.74,1.64,0.1,https://matchdaynightly.com/managers/enzo-maresca
+Steve Cooper,Leicester City,2024-08-19,2024-11-23,false,official match sheets,false,12,2,4,6,15,23,10,0.83,1.18,-0.35,https://matchdaynightly.com/managers/steve-cooper
+Paul Heckingbottom,Preston North End,2024-08-24,2026-09-12,false,Wikidata,false,97,26,35,36,109,129,113,1.16,1.27,-0.11,https://matchdaynightly.com/managers/paul-heckingbottom
+Narcís Pelach,Stoke City,2024-09-20,2024-12-26,false,Wikidata,true,18,3,7,8,20,26,16,0.89,1.24,-0.35,https://matchdaynightly.com/managers/narcis-pelach
+Ömer Rıza,Cardiff City,2024-09-28,2025-04-18,false,Wikidata,true,37,9,14,14,44,55,41,1.11,1.07,0.04,https://matchdaynightly.com/managers/omer-riza
+Ruud van Nistelrooij,Manchester United,2024-11-03,2024-11-10,false,official match sheets,true,2,1,1,0,4,1,4,2,1.77,0.23,https://matchdaynightly.com/managers/ruud-van-nistelrooij
+Ruben Amorim,Manchester United,2024-11-24,2026-01-04,false,official match sheets,true,47,15,13,19,66,72,58,1.23,1.33,-0.09,https://matchdaynightly.com/managers/ruben-amorim
+Frank Lampard,Coventry City,2024-11-30,2026-12-13,true,official match sheets,true,90,49,15,26,155,111,162,1.8,1.54,0.26,https://matchdaynightly.com/managers/frank-lampard
+Ben Dawson,Leicester City,2024-11-30,2024-11-30,false,official match sheets,true,1,0,0,1,1,4,0,0,0.86,-0.86,
+Ruud van Nistelrooij,Leicester City,2024-12-03,2025-05-25,false,official match sheets,true,22,3,3,16,15,48,12,0.55,0.85,-0.3,https://matchdaynightly.com/managers/ruud-van-nistelrooij
+Rubén Sellés,Hull City,2024-12-07,2025-04-26,false,Wikidata,true,27,9,6,12,26,27,33,1.22,1.24,-0.02,https://matchdaynightly.com/managers/ruben-selles
+David Livermore,Millwall,2024-12-21,2024-12-29,false,Wikidata,true,3,1,1,1,2,2,4,1.33,1.19,0.14,
+Simon Rusk,Southampton,2024-12-22,2024-12-22,false,official match sheets,true,1,0,1,0,0,0,1,1,0.54,0.46,
+Vítor Pereira,Wolverhampton Wanderers,2024-12-22,2025-11-01,false,official match sheets,true,32,10,5,17,37,51,35,1.09,1.07,0.02,https://matchdaynightly.com/managers/vitor-pereira
+Ivan Juric,Southampton,2024-12-26,2025-04-06,false,official match sheets,true,14,1,1,12,12,38,4,0.29,0.7,-0.42,https://matchdaynightly.com/managers/ivan-juric
+Chris Brunt,West Bromwich Albion,2024-12-26,2025-01-18,false,Wikidata,true,5,1,3,1,7,6,6,1.2,1.59,-0.39,
+Ryan Shawcross,Stoke City,2024-12-29,2024-12-29,false,Wikidata,true,1,1,0,0,1,0,3,3,1.25,1.75,
+Alex Neil,Millwall,2025-01-01,2026-12-12,true,Wikidata,true,90,41,20,29,118,113,143,1.59,1.42,0.17,https://matchdaynightly.com/managers/alex-neil
+Mark Robins,Stoke City,2025-01-01,2026-12-12,true,Wikidata,true,89,34,20,35,101,108,122,1.37,1.26,0.11,https://matchdaynightly.com/managers/mark-robins
+Graham Potter,West Ham United,2025-01-14,2025-09-20,false,official match sheets,true,23,6,5,12,27,36,23,1,1.24,-0.24,https://matchdaynightly.com/managers/graham-potter
+David Moyes,Everton,2025-01-15,2026-12-13,true,official match sheets,true,72,25,23,24,91,90,98,1.36,1.25,0.11,https://matchdaynightly.com/managers/david-moyes
+Tony Mowbray,West Bromwich Albion,2025-01-21,2025-04-21,false,Wikidata,true,17,5,4,8,19,22,19,1.12,1.56,-0.45,https://matchdaynightly.com/managers/tony-mowbray
+Matt Hamshaw,Derby County,2025-02-08,2025-02-11,false,Wikidata,true,2,0,2,0,1,1,2,1,1.09,-0.09,
+John Eustace,Derby County,2025-02-14,2026-12-12,true,Wikidata,true,81,30,18,33,101,109,108,1.33,1.25,0.08,https://matchdaynightly.com/managers/john-eustace
+Alan Sheehan,Swansea City,2025-02-22,2025-11-08,false,Wikidata,true,28,11,8,9,32,29,41,1.46,1.31,0.16,https://matchdaynightly.com/managers/alan-sheehan
+Valérien Ismaël,Blackburn Rovers,2025-03-01,2026-01-31,false,Wikidata,true,41,11,11,19,40,52,44,1.07,1.32,-0.24,https://matchdaynightly.com/managers/valerien-ismael
+Simon Rusk,Southampton,2025-04-12,2025-05-25,false,official match sheets,true,7,0,2,5,3,12,2,0.29,0.57,-0.29,
+Aaron Ramsey,Cardiff City,2025-04-21,2026-12-12,false,Wikidata,true,24,6,9,9,39,45,27,1.13,1.13,0,https://matchdaynightly.com/managers/aaron-ramsey
+Jack Wilshere,Norwich City,2025-04-26,2025-05-03,false,Wikidata,true,2,1,1,0,4,2,4,2,1.43,0.57,
+Chris Davies,Birmingham City,2025-08-08,2026-12-12,true,Wikidata,false,67,27,19,21,94,80,100,1.49,1.29,0.2,https://matchdaynightly.com/managers/chris-davies
+Gerhard Struber,Bristol City,2025-08-09,2026-03-21,false,Wikidata,false,39,14,9,16,49,50,51,1.31,1.45,-0.14,https://matchdaynightly.com/managers/gerhard-struber
+Nathan Jones,Charlton Athletic,2025-08-09,2026-12-12,true,Wikidata,false,67,19,20,28,65,88,77,1.15,1.24,-0.09,https://matchdaynightly.com/managers/nathan-jones
+Sergej Jakirovic,Hull City,2025-08-09,2026-12-14,true,official match sheets,false,61,27,16,18,91,80,97,1.59,1.24,0.35,https://matchdaynightly.com/managers/sergej-jakirovic
+Rob Edwards,Middlesbrough,2025-08-09,2025-11-08,false,Wikidata,false,15,8,5,2,19,13,29,1.93,1.54,0.39,https://matchdaynightly.com/managers/rob-edwards
+Liam Manning,Norwich City,2025-08-09,2025-11-08,false,Wikidata,false,15,2,3,10,14,23,9,0.6,1.3,-0.7,https://matchdaynightly.com/managers/liam-manning
+Julien Stéphan,Queens Park Rangers,2025-08-09,2026-12-12,true,Wikidata,false,67,24,18,25,91,97,90,1.34,1.3,0.04,https://matchdaynightly.com/managers/julien-stephan
+Rubén Sellés,Sheffield United,2025-08-09,2025-09-12,false,Wikidata,false,5,0,0,5,1,12,0,0,1.52,-1.52,https://matchdaynightly.com/managers/ruben-selles
+Will Still,Southampton,2025-08-09,2025-11-01,false,Wikidata,false,13,2,6,5,13,19,12,0.92,1.42,-0.49,https://matchdaynightly.com/managers/will-still
+Paulo Pezzolano,Watford,2025-08-09,2025-10-04,false,Wikidata,false,9,3,3,3,11,11,12,1.33,1.34,-0.01,
+Ryan Mason,West Bromwich Albion,2025-08-09,2026-12-12,false,Wikidata,false,67,24,20,23,80,78,92,1.37,1.38,0,https://matchdaynightly.com/managers/ryan-mason
+Phil Parkinson,Wrexham,2025-08-09,2026-12-11,true,Wikidata,false,67,26,22,19,93,88,100,1.49,1.29,0.21,https://matchdaynightly.com/managers/phil-parkinson
+Thomas Frank,Tottenham Hotspur,2025-08-16,2026-02-10,false,official match sheets,false,26,7,8,11,36,37,29,1.12,1.3,-0.18,https://matchdaynightly.com/managers/thomas-frank
+Keith Andrews,Brentford,2025-08-17,2026-12-12,true,official match sheets,false,53,20,18,15,83,65,78,1.47,1.37,0.1,https://matchdaynightly.com/managers/keith-andrews
+Ange Postecoglou,Nottingham Forest,2025-09-13,2025-10-18,false,official match sheets,false,5,0,1,4,1,10,1,0.2,1.2,-1,https://matchdaynightly.com/managers/ange-postecoglou
+Chris Wilder,Sheffield United,2025-09-20,2026-12-12,true,Wikidata,true,62,26,14,22,98,78,92,1.48,1.55,-0.07,https://matchdaynightly.com/managers/chris-wilder
+Nuno Espírito Santo,West Ham United,2025-09-29,2026-10-31,false,official match sheets,true,46,15,13,18,74,70,58,1.26,1.28,-0.02,https://matchdaynightly.com/managers/nuno-espirito-santo
+Javier Gracia,Watford,2025-10-18,2026-01-31,false,Wikidata,true,20,8,7,5,28,24,31,1.55,1.37,0.18,https://matchdaynightly.com/managers/javier-gracia
+Sean Dyche,Nottingham Forest,2025-10-26,2026-02-11,false,official match sheets,true,18,6,4,8,20,23,22,1.22,1.2,0.03,https://matchdaynightly.com/managers/sean-dyche
+Tonda Eckert,Southampton,2025-11-05,2026-12-12,true,Wikidata,true,54,30,14,10,106,62,104,1.93,1.61,0.32,https://matchdaynightly.com/managers/tonda-eckert
+James Collins,Wolverhampton Wanderers,2025-11-08,2025-11-08,false,official match sheets,true,1,0,0,1,0,3,0,0,0.49,-0.49,
+Philippe Clement,Norwich City,2025-11-22,2026-12-13,true,Wikidata,true,52,25,10,17,90,65,85,1.63,1.39,0.25,https://matchdaynightly.com/managers/philippe-clement
+Rob Edwards,Wolverhampton Wanderers,2025-11-22,2026-05-24,false,official match sheets,true,27,3,9,15,20,43,18,0.67,0.83,-0.16,https://matchdaynightly.com/managers/rob-edwards
+Vítor Matos,Swansea City,2025-11-25,2026-11-07,false,Wikidata,true,45,22,7,16,64,55,73,1.62,1.32,0.3,https://matchdaynightly.com/managers/vitor-matos
+Kim Hellberg,Middlesbrough,2025-11-29,2026-12-12,true,Wikidata,true,50,26,14,10,90,53,92,1.84,1.65,0.19,https://matchdaynightly.com/managers/kim-hellberg
+Calum McFarlane,Chelsea,2026-01-04,2026-01-07,false,official match sheets,true,2,0,1,1,2,3,1,0.5,1.04,-0.54,
+Darren Fletcher,Manchester United,2026-01-07,2026-01-07,false,official match sheets,true,1,0,1,0,2,2,1,1,1.48,-0.48,
+Liam Rosenior,Chelsea,2026-01-17,2026-04-21,false,official match sheets,true,13,5,2,6,19,21,17,1.31,1.63,-0.32,https://matchdaynightly.com/managers/liam-rosenior
+Michael Carrick,Manchester United,2026-01-17,2026-11-08,false,official match sheets,true,27,13,8,6,47,37,47,1.74,1.5,0.24,https://matchdaynightly.com/managers/michael-carrick
+Michael O'Neill,Blackburn Rovers,2026-02-14,2026-05-02,false,Wikidata,true,15,5,5,5,15,16,20,1.33,1.15,0.18,https://matchdaynightly.com/managers/michael-o-neill
+Edward Still,Watford,2026-02-14,2026-05-02,false,Wikidata,true,15,3,4,8,14,29,13,0.87,1.29,-0.42,https://matchdaynightly.com/managers/edward-still
+Vítor Pereira,Nottingham Forest,2026-02-22,2026-05-24,false,official match sheets,true,12,4,5,3,23,13,17,1.42,1.19,0.23,https://matchdaynightly.com/managers/vitor-pereira
+Igor Tudor,Tottenham Hotspur,2026-02-22,2026-03-22,false,official match sheets,true,5,0,1,4,4,13,1,0.2,1.08,-0.88,
+Roy Hodgson,Bristol City,2026-04-03,2026-05-02,false,Wikidata,true,7,3,2,2,10,9,11,1.57,1.27,0.3,https://matchdaynightly.com/managers/roy-hodgson
+Roberto De Zerbi,Tottenham Hotspur,2026-04-12,2026-12-14,true,official match sheets,true,22,8,7,7,24,22,31,1.41,1.24,0.17,https://matchdaynightly.com/managers/roberto-de-zerbi
+Michael Jackson,Burnley,2026-05-01,2026-05-24,false,official match sheets,true,4,0,2,2,4,7,2,0.5,0.88,-0.38,https://matchdaynightly.com/managers/michael-jackson
+Calum McFarlane,Chelsea,2026-05-04,2026-05-24,false,official match sheets,true,4,1,1,2,5,7,4,1,1.56,-0.56,
+Tony Mowbray,Blackburn Rovers,2026-08-14,2026-11-07,true,Wikidata,false,15,6,3,6,22,23,21,1.4,1.26,0.14,https://matchdaynightly.com/managers/tony-mowbray
+César Peixoto,Wolverhampton Wanderers,2026-08-14,2026-12-12,true,Wikidata,false,21,12,6,3,37,21,42,2,1.8,0.2,https://matchdaynightly.com/managers/cesar-peixoto
+Steven Schumacher,Bolton Wanderers,2026-08-15,2026-12-11,true,Wikidata,false,21,9,3,9,32,37,30,1.43,1.16,0.27,https://matchdaynightly.com/managers/steven-schumacher
+Michael Skubala,Bristol City,2026-08-15,2026-12-09,true,Wikidata,false,20,5,4,11,19,35,19,0.95,1.28,-0.33,https://matchdaynightly.com/managers/michael-skubala
+Chris Cohen,Lincoln City,2026-08-15,2026-11-24,false,Wikidata,false,17,4,3,10,15,31,15,0.88,1.05,-0.17,https://matchdaynightly.com/managers/chris-cohen
+Nicky Hayen,Burnley,2026-08-16,2026-10-24,false,Wikidata,false,12,1,5,6,17,25,8,0.67,1.61,-0.94,https://matchdaynightly.com/managers/nicky-hayen
+Alessio Dionisi,Watford,2026-08-16,2026-11-21,false,Wikidata,false,16,4,3,9,13,27,15,0.94,1.11,-0.17,https://matchdaynightly.com/managers/alessio-dionisi
+Pierre Sage,Crystal Palace,2026-08-22,2026-11-08,false,official match sheets,false,10,2,1,7,10,24,7,0.7,1.21,-0.51,https://matchdaynightly.com/managers/pierre-sage
+Gary O'Neil,Ipswich Town,2026-08-22,2026-12-12,true,official match sheets,false,15,3,3,9,18,31,12,0.8,0.92,-0.12,https://matchdaynightly.com/managers/gary-o-neil
+Oliver Glasner,Nottingham Forest,2026-08-22,2026-12-13,true,official match sheets,false,15,3,6,6,15,20,15,1,1.28,-0.28,https://matchdaynightly.com/managers/oliver-glasner
+Marco Rose,Bournemouth,2026-08-23,2026-12-13,true,official match sheets,false,15,6,4,5,21,21,22,1.47,1.47,-0.01,https://matchdaynightly.com/managers/marco-rose
+Andoni Iraola,Liverpool,2026-08-23,2026-12-12,true,official match sheets,false,15,7,5,3,21,15,26,1.73,1.72,0.01,https://matchdaynightly.com/managers/andoni-iraola
+Enzo Maresca,Manchester City,2026-08-23,2026-12-12,true,official match sheets,false,15,8,4,3,30,20,28,1.87,1.97,-0.1,https://matchdaynightly.com/managers/enzo-maresca
+Matthias Jaissle,Newcastle United,2026-08-23,2026-12-12,true,official match sheets,false,15,6,4,5,21,20,22,1.47,1.49,-0.03,https://matchdaynightly.com/managers/matthias-jaissle
+Xabi Alonso,Chelsea,2026-08-24,2026-12-12,true,official match sheets,false,15,7,2,6,30,27,23,1.53,1.47,0.06,https://matchdaynightly.com/managers/xabi-alonso
+Álvaro Arbeloa,Fulham,2026-08-24,2026-12-12,true,official match sheets,false,15,2,7,6,15,20,13,0.87,1.29,-0.42,https://matchdaynightly.com/managers/alvaro-arbeloa
+Jason Euell,Preston North End,2026-09-19,2026-09-19,false,Wikidata,true,1,0,1,0,2,2,1,1,0.87,0.13,
+Graham Alexander,Preston North End,2026-10-10,2026-12-12,true,Wikidata,true,13,2,4,7,13,22,10,0.77,0.97,-0.2,https://matchdaynightly.com/managers/graham-alexander
+Fabio Celestini,Burnley,2026-10-31,2026-12-12,true,Wikidata,true,9,1,5,3,10,15,8,0.89,1.46,-0.57,
+Scott Parker,West Ham United,2026-11-04,2026-12-12,true,Wikidata,true,8,2,3,3,9,10,9,1.13,1.97,-0.85,https://matchdaynightly.com/managers/scott-parker
+Thomas Frank,Crystal Palace,2026-11-21,2026-12-13,true,official match sheets,true,5,1,1,3,10,12,4,0.8,1.23,-0.43,https://matchdaynightly.com/managers/thomas-frank
+Mauricio Pochettino,Manchester United,2026-11-22,2026-12-13,true,official match sheets,true,5,1,0,4,5,13,3,0.6,1.37,-0.77,https://matchdaynightly.com/managers/mauricio-pochettino
+Edward Iordănescu,Watford,2026-11-25,2026-12-12,true,Wikidata,true,5,0,2,3,6,9,2,0.4,1.05,-0.65,
+Freyr Alexandersson,Swansea City,2026-12-05,2026-12-12,true,Wikidata,true,3,1,1,1,6,5,4,1.33,1.58,-0.25,

@@ -1,0 +1,40 @@
+situation,body_part,distance_from_m,distance_to_m,model_xg_mean,shots_in_archive,goals_in_archive,conversion_in_archive,season,xg_model
+direct free kick,foot,16,20,0.2286,7,4,0.5714,2026,mn-shot-1
+direct free kick,foot,20,25,0.1372,45,4,0.0889,2026,mn-shot-1
+direct free kick,foot,25,30,0.0905,52,3,0.0577,2026,mn-shot-1
+direct free kick,foot,30,,0.0457,10,2,0.2,2026,mn-shot-1
+fast break,foot,0,6,0.8363,14,11,0.7857,2026,mn-shot-1
+fast break,foot,6,11,0.5852,46,29,0.6304,2026,mn-shot-1
+fast break,foot,11,16,0.3766,98,35,0.3571,2026,mn-shot-1
+fast break,foot,16,20,0.2612,87,24,0.2759,2026,mn-shot-1
+fast break,foot,20,25,0.1749,61,10,0.1639,2026,mn-shot-1
+fast break,foot,25,30,0.1172,32,3,0.0938,2026,mn-shot-1
+fast break,foot,30,,0.0144,27,1,0.037,2026,mn-shot-1
+fast break,head,0,6,0.4442,2,1,0.5,2026,mn-shot-1
+fast break,head,6,11,0.2304,7,0,0,2026,mn-shot-1
+fast break,head,11,16,0.1343,4,0,0,2026,mn-shot-1
+open play,foot,0,6,0.469,242,91,0.376,2026,mn-shot-1
+open play,foot,6,11,0.1827,847,172,0.2031,2026,mn-shot-1
+open play,foot,11,16,0.0883,2016,199,0.0987,2026,mn-shot-1
+open play,foot,16,20,0.0521,1661,94,0.0566,2026,mn-shot-1
+open play,foot,20,25,0.0322,1763,53,0.0301,2026,mn-shot-1
+open play,foot,25,30,0.0199,1060,23,0.0217,2026,mn-shot-1
+open play,foot,30,,0.0105,190,2,0.0105,2026,mn-shot-1
+open play,head,0,6,0.1393,167,22,0.1317,2026,mn-shot-1
+open play,head,6,11,0.0503,736,41,0.0557,2026,mn-shot-1
+open play,head,11,16,0.0247,294,4,0.0136,2026,mn-shot-1
+open play,head,16,20,0.0131,7,0,0,2026,mn-shot-1
+open play,head,20,25,0.0086,1,0,0,2026,mn-shot-1
+open play,head,25,30,0.0036,1,0,0,2026,mn-shot-1
+penalty,foot,11,11,0.83,82,67,0.8171,2026,mn-shot-1
+set piece,foot,0,6,0.5881,69,43,0.6232,2026,mn-shot-1
+set piece,foot,6,11,0.2522,127,25,0.1969,2026,mn-shot-1
+set piece,foot,11,16,0.125,163,23,0.1411,2026,mn-shot-1
+set piece,foot,16,20,0.0761,122,11,0.0902,2026,mn-shot-1
+set piece,foot,20,25,0.0471,158,7,0.0443,2026,mn-shot-1
+set piece,foot,25,30,0.029,79,5,0.0633,2026,mn-shot-1
+set piece,foot,30,,0.0166,17,3,0.1765,2026,mn-shot-1
+set piece,head,0,6,0.2061,158,40,0.2532,2026,mn-shot-1
+set piece,head,6,11,0.0707,427,37,0.0867,2026,mn-shot-1
+set piece,head,11,16,0.033,140,2,0.0143,2026,mn-shot-1
+set piece,head,16,20,0.0197,7,0,0,2026,mn-shot-1

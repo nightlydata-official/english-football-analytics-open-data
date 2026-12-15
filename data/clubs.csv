@@ -1,45 +1,45 @@
 club_id,club,short_name,abbr,competition,ground,city,capacity,position,played,won,drawn,lost,goals_for,goals_against,points,elo,attack,defence,power,rank_all,rank_competition,form5,url
-3,Arsenal,Arsenal,ARS,Premier League,Emirates Stadium,London,60338,1,15,10,4,1,25,12,34,1783.5,1.785,0.916,0.868,1,1,DDDDW,https://matchdaynightly.com/clubs/arsenal
-7,Aston Villa,Aston Villa,AVL,Premier League,Villa Park,Birmingham,42640,8,15,5,7,3,27,23,22,1649,1.571,1.476,0.095,6,6,DDWDW,https://matchdaynightly.com/clubs/aston-villa
-41,Birmingham City,Birmingham,BIR,Championship,St. Andrew's @ Knighthead Park,Birmingham,30016,5,21,10,6,5,37,24,36,1381.2,0.893,2.132,-1.239,28,8,WLLDW,https://matchdaynightly.com/clubs/birmingham-city
-5,Blackburn Rovers,Blackburn,BLA,Championship,Ewood Park,Blackburn,31367,15,21,8,5,8,29,31,29,1333.8,0.722,2.312,-1.591,36,16,WWLDL,https://matchdaynightly.com/clubs/blackburn-rovers
-30,Bolton Wanderers,Bolton,BOL,Championship,Toughsheet Community Stadium,Bolton,28723,11,21,9,3,9,32,37,30,1330.2,0.765,2.749,-1.984,37,17,LWWWW,https://matchdaynightly.com/clubs/bolton-wanderers
-91,Bournemouth,Bournemouth,BOU,Premier League,Vitality Stadium,Bournemouth,12000,10,15,6,4,5,21,21,22,1633.2,1.65,1.401,0.249,7,7,WWDLL,https://matchdaynightly.com/clubs/bournemouth
-94,Brentford,Brentford,BRE,Premier League,Gtech Community Stadium,Brentford,17250,5,15,6,7,2,28,13,25,1651.2,1.682,1.398,0.285,5,5,WWDDW,https://matchdaynightly.com/clubs/brentford
-36,Brighton and Hove Albion,Brighton,BHA,Premier League,American Express Stadium,Falmer,31800,3,15,8,3,4,28,11,27,1655,1.644,1.243,0.401,4,4,LLDDW,https://matchdaynightly.com/clubs/brighton-and-hove-albion
-113,Bristol City,Bristol City,BRC,Championship,Ashton Gate Stadium,Bristol,27000,20,21,5,4,12,19,37,19,1296.4,0.699,2.66,-1.961,40,20,DLLLL,https://matchdaynightly.com/clubs/bristol-city
-90,Burnley,Burnley,BUR,Championship,Turf Moor,Burnley,22546,23,21,2,10,9,27,40,16,1375,0.912,2.326,-1.415,30,10,LWDDL,https://matchdaynightly.com/clubs/burnley
-97,Cardiff City,Cardiff,CAR,Championship,Cardiff City Stadium,Cardiff,33260,16,21,6,7,8,36,40,25,1307,0.87,2.973,-2.103,39,19,LLWDW,https://matchdaynightly.com/clubs/cardiff-city
-33,Charlton Athletic,Charlton,CHA,Championship,The Valley,London,27111,17,21,6,6,9,21,30,24,1295.1,0.644,2.395,-1.751,41,21,WLWLD,https://matchdaynightly.com/clubs/charlton-athletic
-8,Chelsea,Chelsea,CHE,Premier League,Stamford Bridge,London,41875,7,15,7,2,6,30,27,23,1627.6,1.664,1.479,0.185,8,8,LLWWD,https://matchdaynightly.com/clubs/chelsea
-9,Coventry City,Coventry,COV,Premier League,Coventry Building Society Arena,Coventry,32609,15,15,5,0,10,16,33,15,1484.5,1.179,1.955,-0.777,18,18,WLWLL,https://matchdaynightly.com/clubs/coventry-city
-31,Crystal Palace,Crystal Palace,CRY,Premier League,Selhurst Park,London,26255,20,15,3,2,10,20,36,11,1539.2,1.398,1.7,-0.303,16,16,LLLDW,https://matchdaynightly.com/clubs/crystal-palace
-24,Derby County,Derby,DER,Championship,Pride Park Stadium,Derby,33597,21,21,4,6,11,19,36,18,1320.3,0.741,2.461,-1.72,38,18,LDDWW,https://matchdaynightly.com/clubs/derby-county
-11,Everton,Everton,EVE,Premier League,Hill Dickinson Stadium,Liverpool,52769,13,15,4,6,5,17,21,18,1577.8,1.244,1.402,-0.157,14,14,LDLDL,https://matchdaynightly.com/clubs/everton
-54,Fulham,Fulham,FUL,Premier League,Craven Cottage,London,28107,16,15,2,7,6,15,20,13,1570.3,1.314,1.403,-0.089,15,15,DLDDL,https://matchdaynightly.com/clubs/fulham
-88,Hull City,Hull,HUL,Premier League,MKM Stadium,Hull,25400,11,14,5,6,3,19,14,21,1475.2,0.979,1.749,-0.771,20,19,LWWDW,https://matchdaynightly.com/clubs/hull-city
-40,Ipswich Town,Ipswich,IPS,Premier League,Portman Road,Ipswich,30311,18,15,3,3,9,18,31,12,1462.3,1.125,1.932,-0.807,22,20,LDLLL,https://matchdaynightly.com/clubs/ipswich-town
-2,Leeds United,Leeds,LEE,Premier League,Elland Road,Leeds,37792,6,15,6,6,3,19,12,24,1616,1.419,1.281,0.138,10,10,WWLWD,https://matchdaynightly.com/clubs/leeds-united
-83,Lincoln City,Lincoln,LIN,Championship,ProAmpac Stadium,Lincoln,11400,19,21,5,5,11,21,36,20,1272.8,0.691,2.703,-2.011,44,24,LDLWD,https://matchdaynightly.com/clubs/lincoln-city
-14,Liverpool,Liverpool,LIV,Premier League,Anfield,Liverpool,61276,4,15,7,5,3,21,15,26,1696.5,1.739,1.26,0.479,3,3,WDWLD,https://matchdaynightly.com/clubs/liverpool
-43,Manchester City,Man City,MCI,Premier League,Etihad Stadium,Manchester,61038,2,15,8,4,3,30,20,28,1755.8,1.954,1.185,0.769,2,2,DDWDD,https://matchdaynightly.com/clubs/manchester-city
-1,Manchester United,Man Utd,MUN,Premier League,Old Trafford,Manchester,75731,19,15,2,5,8,19,32,11,1596.3,1.615,1.603,0.012,11,11,LLLWL,https://matchdaynightly.com/clubs/manchester-united
-25,Middlesbrough,Middlesbrough,MID,Championship,Riverside Stadium,Middlesbrough,34742,1,21,12,6,3,40,24,42,1447.1,1.035,1.945,-0.909,23,3,WLDWW,https://matchdaynightly.com/clubs/middlesbrough
-103,Millwall,Millwall,MIL,Championship,The Den,London,20146,18,21,6,5,10,29,35,23,1363.5,0.828,2.249,-1.421,32,12,LLWDD,https://matchdaynightly.com/clubs/millwall
-4,Newcastle United,Newcastle,NEW,Premier League,St. James' Park,Newcastle,52305,9,15,6,4,5,21,20,22,1616.7,1.487,1.447,0.04,9,9,DWWLW,https://matchdaynightly.com/clubs/newcastle-united
-45,Norwich City,Norwich,NOR,Championship,Carrow Road,Norwich,27244,12,21,8,5,8,41,32,29,1390,1.06,2.399,-1.339,27,7,DDDDD,https://matchdaynightly.com/clubs/norwich-city
-17,Nottingham Forest,Forest,NFO,Premier League,The City Ground,Nottingham,30404,14,15,3,6,6,15,20,15,1581,1.362,1.409,-0.048,12,12,LWDDD,https://matchdaynightly.com/clubs/nottingham-forest
-47,Portsmouth,Portsmouth,POR,Championship,Fratton Park,Portsmouth,21100,14,21,8,5,8,23,23,29,1342.8,0.723,2.172,-1.449,35,15,WLLWL,https://matchdaynightly.com/clubs/portsmouth
-107,Preston North End,Preston,PNE,Championship,Deepdale,Preston,24500,24,21,3,5,13,21,37,14,1278,0.712,2.659,-1.948,42,22,WDDLL,https://matchdaynightly.com/clubs/preston-north-end
-52,Queens Park Rangers,QPR,QPR,Championship,MATRADE Loftus Road,London,18439,9,21,8,8,5,30,24,32,1352.6,0.845,2.365,-1.52,34,14,DDLLW,https://matchdaynightly.com/clubs/queens-park-rangers
-49,Sheffield United,Sheff Utd,SHU,Championship,Bramall Lane,Sheffield,32702,8,21,8,8,5,33,24,32,1393.7,0.971,2.198,-1.227,26,6,DDDDW,https://matchdaynightly.com/clubs/sheffield-united
-20,Southampton,Southampton,SOU,Championship,St. Mary's Stadium,Southampton,32589,7,21,10,6,5,37,25,32,1443.3,1.067,2.068,-1.001,24,4,DWLDL,https://matchdaynightly.com/clubs/southampton
-110,Stoke City,Stoke,STO,Championship,bet365 Stadium,Stoke,27740,3,21,13,2,6,29,22,41,1356.7,0.743,2.108,-1.364,33,13,WLWLW,https://matchdaynightly.com/clubs/stoke-city
-56,Sunderland,Sunderland,SUN,Premier League,Stadium of Light,Sunderland,48339,17,15,3,4,8,12,23,13,1511.5,1.04,1.502,-0.462,17,17,DLLWD,https://matchdaynightly.com/clubs/sunderland
-80,Swansea City,Swansea,SWA,Championship,Swansea.com Stadium,Swansea,21000,6,21,10,4,7,34,27,34,1381.1,0.919,2.276,-1.357,29,9,LWWLD,https://matchdaynightly.com/clubs/swansea-city
-6,Tottenham Hotspur,Spurs,TOT,Premier League,Tottenham Hotspur Stadium,London,62850,12,14,5,5,4,16,13,20,1578.8,1.312,1.345,-0.033,13,13,LWWDD,https://matchdaynightly.com/clubs/tottenham-hotspur
-57,Watford,Watford,WAT,Championship,Vicarage Road,Watford,22000,22,21,4,5,12,19,36,17,1274.8,0.661,2.782,-2.121,43,23,LDLDL,https://matchdaynightly.com/clubs/watford
-35,West Bromwich Albion,West Brom,WBA,Championship,The Hawthorns,West Bromwich,26445,4,21,11,6,4,32,20,39,1401,0.82,1.882,-1.061,25,5,WWWDL,https://matchdaynightly.com/clubs/west-bromwich-albion
-21,West Ham United,West Ham,WHU,Championship,London Stadium,London,62500,10,21,8,7,6,42,28,31,1479.6,1.188,1.851,-0.663,19,1,LWDLW,https://matchdaynightly.com/clubs/west-ham-united
-39,Wolverhampton Wanderers,Wolves,WOL,Championship,Molineux Stadium,Wolverhampton,30852,2,21,12,6,3,37,21,42,1472.9,1.045,1.68,-0.635,21,2,WDWWD,https://matchdaynightly.com/clubs/wolverhampton-wanderers
-109,Wrexham,Wrexham,WRE,Championship,Racecourse Ground,Wrexham,13341,13,21,7,8,6,24,23,29,1374.6,0.835,2.186,-1.351,31,11,DWDWL,https://matchdaynightly.com/clubs/wrexham
+3,Arsenal,Arsenal,ARS,Premier League,Emirates Stadium,London,60338,1,15,10,4,1,25,12,34,1783.5,1.786,0.917,0.869,1,1,DDDDW,https://matchdaynightly.com/clubs/arsenal
+7,Aston Villa,Aston Villa,AVL,Premier League,Villa Park,Birmingham,42640,9,15,5,7,3,27,23,22,1649,1.572,1.477,0.095,6,6,DDWDW,https://matchdaynightly.com/clubs/aston-villa
+41,Birmingham City,Birmingham,BIR,Championship,St. Andrew's @ Knighthead Park,Birmingham,30016,5,21,10,6,5,37,24,36,1381.2,0.894,2.134,-1.24,28,8,WLLDW,https://matchdaynightly.com/clubs/birmingham-city
+5,Blackburn Rovers,Blackburn,BLA,Championship,Ewood Park,Blackburn,31367,15,21,8,5,8,29,31,29,1333.8,0.722,2.314,-1.592,36,16,WWLDL,https://matchdaynightly.com/clubs/blackburn-rovers
+30,Bolton Wanderers,Bolton,BOL,Championship,Toughsheet Community Stadium,Bolton,28723,11,21,9,3,9,32,37,30,1330.2,0.766,2.752,-1.986,37,17,LWWWW,https://matchdaynightly.com/clubs/bolton-wanderers
+91,Bournemouth,Bournemouth,BOU,Premier League,Vitality Stadium,Bournemouth,12000,11,15,6,4,5,21,21,22,1633.2,1.651,1.402,0.249,7,7,WWDLL,https://matchdaynightly.com/clubs/bournemouth
+94,Brentford,Brentford,BRE,Premier League,Gtech Community Stadium,Brentford,17250,5,15,6,7,2,28,13,25,1651.2,1.684,1.399,0.285,5,5,WWDDW,https://matchdaynightly.com/clubs/brentford
+36,Brighton and Hove Albion,Brighton,BHA,Premier League,American Express Stadium,Falmer,31800,3,15,8,3,4,28,11,27,1655,1.645,1.244,0.401,4,4,LLDDW,https://matchdaynightly.com/clubs/brighton-and-hove-albion
+113,Bristol City,Bristol City,BRC,Championship,Ashton Gate Stadium,Bristol,27000,20,21,5,4,12,19,37,19,1296.4,0.7,2.663,-1.963,40,20,DLLLL,https://matchdaynightly.com/clubs/bristol-city
+90,Burnley,Burnley,BUR,Championship,Turf Moor,Burnley,22546,23,21,2,10,9,27,40,16,1375,0.912,2.328,-1.416,30,10,LWDDL,https://matchdaynightly.com/clubs/burnley
+97,Cardiff City,Cardiff,CAR,Championship,Cardiff City Stadium,Cardiff,33260,16,21,6,7,8,36,40,25,1307,0.871,2.975,-2.105,39,19,LLWDW,https://matchdaynightly.com/clubs/cardiff-city
+33,Charlton Athletic,Charlton,CHA,Championship,The Valley,London,27111,17,21,6,6,9,21,30,24,1295.1,0.645,2.397,-1.752,41,21,WLWLD,https://matchdaynightly.com/clubs/charlton-athletic
+8,Chelsea,Chelsea,CHE,Premier League,Stamford Bridge,London,41875,8,15,7,2,6,30,27,23,1627.6,1.666,1.481,0.185,8,8,LLWWD,https://matchdaynightly.com/clubs/chelsea
+9,Coventry City,Coventry,COV,Premier League,Coventry Building Society Arena,Coventry,32609,15,15,5,0,10,16,33,15,1484.5,1.18,1.957,-0.777,19,19,WLWLL,https://matchdaynightly.com/clubs/coventry-city
+31,Crystal Palace,Crystal Palace,CRY,Premier League,Selhurst Park,London,26255,20,15,3,2,10,20,36,11,1539.2,1.399,1.702,-0.303,16,16,LLLDW,https://matchdaynightly.com/clubs/crystal-palace
+24,Derby County,Derby,DER,Championship,Pride Park Stadium,Derby,33597,21,21,4,6,11,19,36,18,1320.3,0.742,2.463,-1.721,38,18,LDDWW,https://matchdaynightly.com/clubs/derby-county
+11,Everton,Everton,EVE,Premier League,Hill Dickinson Stadium,Liverpool,52769,13,15,4,6,5,17,21,18,1577.8,1.245,1.403,-0.157,13,13,LDLDL,https://matchdaynightly.com/clubs/everton
+54,Fulham,Fulham,FUL,Premier League,Craven Cottage,London,28107,16,15,2,7,6,15,20,13,1570.3,1.315,1.404,-0.089,14,14,DLDDL,https://matchdaynightly.com/clubs/fulham
+88,Hull City,Hull,HUL,Premier League,MKM Stadium,Hull,25400,6,15,6,6,3,21,14,24,1485.1,0.991,1.737,-0.746,18,18,WWDWW,https://matchdaynightly.com/clubs/hull-city
+40,Ipswich Town,Ipswich,IPS,Premier League,Portman Road,Ipswich,30311,18,15,3,3,9,18,31,12,1462.3,1.126,1.933,-0.807,22,20,LDLLL,https://matchdaynightly.com/clubs/ipswich-town
+2,Leeds United,Leeds,LEE,Premier League,Elland Road,Leeds,37792,7,15,6,6,3,19,12,24,1616,1.42,1.282,0.138,10,10,WWLWD,https://matchdaynightly.com/clubs/leeds-united
+83,Lincoln City,Lincoln,LIN,Championship,ProAmpac Stadium,Lincoln,11400,19,21,5,5,11,21,36,20,1272.8,0.692,2.705,-2.013,44,24,LDLWD,https://matchdaynightly.com/clubs/lincoln-city
+14,Liverpool,Liverpool,LIV,Premier League,Anfield,Liverpool,61276,4,15,7,5,3,21,15,26,1696.5,1.74,1.261,0.479,3,3,WDWLD,https://matchdaynightly.com/clubs/liverpool
+43,Manchester City,Man City,MCI,Premier League,Etihad Stadium,Manchester,61038,2,15,8,4,3,30,20,28,1755.8,1.956,1.186,0.77,2,2,DDWDD,https://matchdaynightly.com/clubs/manchester-city
+1,Manchester United,Man Utd,MUN,Premier League,Old Trafford,Manchester,75731,19,15,2,5,8,19,32,11,1596.3,1.616,1.604,0.012,11,11,LLLWL,https://matchdaynightly.com/clubs/manchester-united
+25,Middlesbrough,Middlesbrough,MID,Championship,Riverside Stadium,Middlesbrough,34742,1,21,12,6,3,40,24,42,1447.1,1.036,1.946,-0.91,23,3,WLDWW,https://matchdaynightly.com/clubs/middlesbrough
+103,Millwall,Millwall,MIL,Championship,The Den,London,20146,18,21,6,5,10,29,35,23,1363.5,0.829,2.251,-1.422,32,12,LLWDD,https://matchdaynightly.com/clubs/millwall
+4,Newcastle United,Newcastle,NEW,Premier League,St. James' Park,Newcastle,52305,10,15,6,4,5,21,20,22,1616.7,1.488,1.448,0.04,9,9,DWWLW,https://matchdaynightly.com/clubs/newcastle-united
+45,Norwich City,Norwich,NOR,Championship,Carrow Road,Norwich,27244,12,21,8,5,8,41,32,29,1390,1.061,2.401,-1.34,27,7,DDDDD,https://matchdaynightly.com/clubs/norwich-city
+17,Nottingham Forest,Forest,NFO,Premier League,The City Ground,Nottingham,30404,14,15,3,6,6,15,20,15,1581,1.363,1.411,-0.048,12,12,LWDDD,https://matchdaynightly.com/clubs/nottingham-forest
+47,Portsmouth,Portsmouth,POR,Championship,Fratton Park,Portsmouth,21100,14,21,8,5,8,23,23,29,1342.8,0.724,2.174,-1.45,35,15,WLLWL,https://matchdaynightly.com/clubs/portsmouth
+107,Preston North End,Preston,PNE,Championship,Deepdale,Preston,24500,24,21,3,5,13,21,37,14,1278,0.712,2.662,-1.949,42,22,WDDLL,https://matchdaynightly.com/clubs/preston-north-end
+52,Queens Park Rangers,QPR,QPR,Championship,MATRADE Loftus Road,London,18439,9,21,8,8,5,30,24,32,1352.6,0.846,2.367,-1.521,34,14,DDLLW,https://matchdaynightly.com/clubs/queens-park-rangers
+49,Sheffield United,Sheff Utd,SHU,Championship,Bramall Lane,Sheffield,32702,8,21,8,8,5,33,24,32,1393.7,0.972,2.2,-1.228,26,6,DDDDW,https://matchdaynightly.com/clubs/sheffield-united
+20,Southampton,Southampton,SOU,Championship,St. Mary's Stadium,Southampton,32589,7,21,10,6,5,37,25,32,1443.3,1.068,2.07,-1.002,24,4,DWLDL,https://matchdaynightly.com/clubs/southampton
+110,Stoke City,Stoke,STO,Championship,bet365 Stadium,Stoke,27740,3,21,13,2,6,29,22,41,1356.7,0.744,2.109,-1.365,33,13,WLWLW,https://matchdaynightly.com/clubs/stoke-city
+56,Sunderland,Sunderland,SUN,Premier League,Stadium of Light,Sunderland,48339,17,15,3,4,8,12,23,13,1511.5,1.041,1.503,-0.462,17,17,DLLWD,https://matchdaynightly.com/clubs/sunderland
+80,Swansea City,Swansea,SWA,Championship,Swansea.com Stadium,Swansea,21000,6,21,10,4,7,34,27,34,1381.1,0.919,2.277,-1.358,29,9,LWWLD,https://matchdaynightly.com/clubs/swansea-city
+6,Tottenham Hotspur,Spurs,TOT,Premier League,Tottenham Hotspur Stadium,London,62850,12,15,5,5,5,16,15,20,1568.9,1.302,1.361,-0.059,15,15,WWDDL,https://matchdaynightly.com/clubs/tottenham-hotspur
+57,Watford,Watford,WAT,Championship,Vicarage Road,Watford,22000,22,21,4,5,12,19,36,17,1274.8,0.662,2.784,-2.123,43,23,LDLDL,https://matchdaynightly.com/clubs/watford
+35,West Bromwich Albion,West Brom,WBA,Championship,The Hawthorns,West Bromwich,26445,4,21,11,6,4,32,20,39,1401,0.821,1.883,-1.062,25,5,WWWDL,https://matchdaynightly.com/clubs/west-bromwich-albion
+21,West Ham United,West Ham,WHU,Championship,London Stadium,London,62500,10,21,8,7,6,42,28,31,1479.6,1.189,1.852,-0.664,20,1,LWDLW,https://matchdaynightly.com/clubs/west-ham-united
+39,Wolverhampton Wanderers,Wolves,WOL,Championship,Molineux Stadium,Wolverhampton,30852,2,21,12,6,3,37,21,42,1472.9,1.046,1.681,-0.635,21,2,WDWWD,https://matchdaynightly.com/clubs/wolverhampton-wanderers
+109,Wrexham,Wrexham,WRE,Championship,Racecourse Ground,Wrexham,13341,13,21,7,8,6,24,23,29,1374.6,0.835,2.187,-1.352,31,11,DWDWL,https://matchdaynightly.com/clubs/wrexham

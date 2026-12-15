@@ -1,9 +1,9 @@
 
 # English Football Analytics Open Data (Matchday Nightly)
 
-Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated every week from the live data on [matchdaynightly.com](https://matchdaynightly.com/data-license?utm_source=github).
+Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence) and their history since 1993/94, match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points and their record, our shot-model expected goals, player percentiles and similarity, milestones, form, tables, final tables since 1993/94, results, goals and cards, squads, managers, grounds, attendances and match weather. Updated every week from the live data on [matchdaynightly.com](https://matchdaynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-14** · season 2026/27 · 17 tables · License: **CC BY 4.0**
+Last update: **2026-12-15** · season 2026/27 · 43 tables · License: **CC BY 4.0**
 
 It is football: the Premier League (20 clubs, 38 matchweeks) and the EFL Championship (24 clubs, 46 matchweeks).
 
@@ -61,7 +61,7 @@ Live JSON: https://matchdaynightly.com/api/open?part=matches
 ### ratings
 Our club ratings day by day through the season: Elo, attack and defence (goals scored and conceded against an average Premier League side on neutral ground) and power.
 
-- `data/ratings.csv` (846 rows, 8 columns)
+- `data/ratings.csv` (848 rows, 8 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=ratings
 
@@ -97,14 +97,14 @@ Live JSON: https://matchdaynightly.com/api/open?part=season-simulation
 ### season-simulation-history
 The same season simulation for every match day of the season: how each club's title, top-four, promotion and relegation probabilities moved.
 
-- `data/season-simulation-history.csv` (2320 rows, 24 columns)
+- `data/season-simulation-history.csv` (2364 rows, 24 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=season-simulation-history
 
 ### fixture-difficulty
 Every remaining match of every club as our model sees it: win, draw and loss probability, expected goals for and against, clean-sheet probability and a 1 to 5 difficulty rating (overall, for attackers, for defenders).
 
-- `data/fixture-difficulty.csv` (1062 rows, 17 columns)
+- `data/fixture-difficulty.csv` (1060 rows, 17 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=fixture-difficulty
 
@@ -118,7 +118,7 @@ Live JSON: https://matchdaynightly.com/api/open?part=form
 ### table-history
 The table after every match of every club: position, points, goals for and against, and cumulative expected points where we can compute them.
 
-- `data/table-history.csv` (802 rows, 8 columns)
+- `data/table-history.csv` (804 rows, 8 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=table-history
 
@@ -132,7 +132,7 @@ Live JSON: https://matchdaynightly.com/api/open?part=head-to-head
 ### milestones
 Milestones reached in the last fortnight and coming up: career and club totals of players, clubs and managers, open streaks and age records, each with the season our count starts from and a 1 to 100 significance score.
 
-- `data/milestones.csv` (102 rows, 16 columns)
+- `data/milestones.csv` (104 rows, 16 columns)
 
 Live JSON: https://matchdaynightly.com/api/open?part=milestones
 
@@ -150,6 +150,188 @@ Our Fantasy Premier League projections for the coming gameweeks: expected points
 
 Live JSON: https://matchdaynightly.com/api/open?part=fantasy-expected-points
 
+### match-xg
+Our shot-quality model summed per match, current season, both divisions: one row per played match with model expected goals for each side, with and without penalties (no shot coordinates or shot counts).
+
+- `data/match-xg.csv` (402 rows, 15 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=match-xg
+
+### player-xg
+Our shot-quality model summed per player and club, current season, both divisions: model expected goals with and without penalties, goals and penalty goals from the same matches, goals minus model expected goals.
+
+- `data/player-xg.csv` (920 rows, 11 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=player-xg
+
+### shot-model
+Our shot-quality model as a table: for each situation, body part and distance band, the mean model probability that a shot becomes a goal, with the number of shots and goals in our current-season archive it is checked against.
+
+- `data/shot-model.csv` (39 rows, 10 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=shot-model
+
+### ratings-by-season
+Our club ratings summed up by season since 1993/94: one row per club and season with Elo at the start, at the end, peak and low, end-of-season attack, defence and power, and league matches played (every club starts 1993/94 at 1500, a seed rather than a measurement).
+
+- `data/ratings-by-season.csv` (1402 rows, 13 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=ratings-by-season
+
+### match-elo
+Every league match with a full-time score since 2010/11 (Premier League; Championship from 2018/19 where held) with both clubs' Elo before kick-off and after the final whistle and the change the result caused.
+
+- `data/match-elo.csv` (9824 rows, 15 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=match-elo
+
+### final-tables
+The final league table of every completed season since 1993/94, both divisions, rebuilt by us from the results: one row per club and season with position, record, goals and points (official points deductions applied where we hold them).
+
+- `data/final-tables.csv` (1456 rows, 13 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=final-tables
+
+### all-time-table
+The all-time league table since 1993/94, one per division: one row per club with seasons, record, goals, points, titles and best finish (the season in progress included).
+
+- `data/all-time-table.csv` (122 rows, 17 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=all-time-table
+
+### season-outcomes
+Who won, who went up and who went down, every season since 1993/94: one row per season with the Premier League champion and runner-up, the clubs relegated from it, the winner of the second tier (the Championship since 2004/05) and the clubs promoted to and relegated from it, as names.
+
+- `data/season-outcomes.csv` (33 rows, 9 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=season-outcomes
+
+### results-archive
+Every league match of the past seasons we hold from the official match feed (Premier League since 2010/11, Championship 2018/19 to 2025/26 with gaps): date, clubs, full-time and half-time score, ground, attendance, referee, red cards and, in the Premier League, both managers.
+
+- `data/results-archive.csv` (9422 rows, 20 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=results-archive
+
+### goals
+Every league goal with its minute in the matches whose events add up to the final score (Premier League since 2010/11, Championship this season): club credited, opponent, minute, half, scorer and kind (goal, penalty, own goal).
+
+- `data/goals.csv` (18145 rows, 12 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=goals
+
+### cards
+Every yellow and red card in the league matches with event detail (Premier League since 2010/11, Championship this season): club, opponent, minute, half, player and card (yellow, second yellow, red).
+
+- `data/cards.csv` (23754 rows, 12 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=cards
+
+### goal-times
+When clubs score and concede, by season since 2010/11 (Premier League; Championship this season): one row per club and season with goals for and against in each 15-minute band, stoppage time counted apart.
+
+- `data/goal-times.csv` (364 rows, 20 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=goal-times
+
+### game-state
+How clubs handle the score, by season since 2010/11 (Premier League; Championship this season), from the order of the goals: record after scoring first and after conceding first, points won from losing positions and dropped from winning positions, matches led and trailed.
+
+- `data/game-state.csv` (364 rows, 21 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=game-state
+
+### half-time-full-time
+Half-time against full-time, by club and season for every season we hold: record when leading, level and trailing at half-time (wins, draws, defeats), from the official half-time and full-time scores.
+
+- `data/half-time-full-time.csv` (508 rows, 13 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=half-time-full-time
+
+### club-season-splits
+Home, away and overall records of every club in every season we hold (Premier League since 2010/11, Championship seasons since 2018/19): one row per club, season and venue with record, goals, points per match, clean sheets, matches both sides scored, three-goal matches and half-time record.
+
+- `data/club-season-splits.csv` (1524 rows, 20 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=club-season-splits
+
+### referee-clubs
+Every referee with every club since 2010/11 (Premier League; Championship seasons we hold): matches, the club's wins, draws and defeats, and the yellow and red cards the club received where the events are held.
+
+- `data/referee-clubs.csv` (2749 rows, 13 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=referee-clubs
+
+### grounds
+Every ground that hosted a Premier League or Championship home league match since 2010/11: name, city, coordinates (Wikidata, CC0), home clubs, first and last league match, home record and average and record league attendance.
+
+- `data/grounds.csv` (61 rows, 24 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=grounds
+
+### attendances
+League attendance by ground, home club and season since 2010/11: matches, matches with a reported crowd, average crowd and home record (attendance is thin for the Championship before 2025/26).
+
+- `data/attendances.csv` (740 rows, 11 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=attendances
+
+### squads
+Every Premier League squad since 2010/11, from the team sheets and match events: one row per player, club and season with times named, appearances, starts, minutes, goals, yellow and red cards, starts as captain, first and last appearance, age on 1 September.
+
+- `data/squads.csv` (11110 rows, 19 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=squads
+
+### squad-profiles
+The make-up of every Premier League squad since 2010/11: players used, minutes-weighted age, share of minutes by age band, nationalities, and the share of minutes from players kept from the previous season.
+
+- `data/squad-profiles.csv` (340 rows, 20 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=squad-profiles
+
+### player-percentiles
+Our player percentiles for the current season (players with at least 30% of the available minutes): one row per player and statistic with the percentile against the same position and against every outfield player; 100 is always best. Underlying values are not included.
+
+- `data/player-percentiles.csv` (75780 rows, 12 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=player-percentiles
+
+### player-similarity
+Our player similarity for the current season: for every player with enough minutes, the ten most similar players in the same division by statistical profile, with a 0 to 100 similarity score and the statistics they share most.
+
+- `data/player-similarity.csv` (6590 rows, 12 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=player-similarity
+
+### manager-spells
+Every manager spell we can date since 2010/11 (official match sheets in the Premier League, Wikidata in the Championship): manager, club, first and last league match, record, points per match, and our model's expected points per match from the Elo of both clubs.
+
+- `data/manager-spells.csv` (436 rows, 18 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=manager-spells
+
+### fantasy-model-record
+The track record of our Fantasy Premier League projections: one row per scope (all, made before the deadline, reconstructed, each position, each gameweek) with error, bias and rank correlation of the projected points against two naive baselines.
+
+- `data/fantasy-model-record.csv` (19 rows, 16 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=fantasy-model-record
+
+### desk-index
+The index of the Matchday Nightly Desk: one row per published piece with date, club, kind (report, preview ...), title and link. The articles themselves are not part of the open data.
+
+- `data/desk-index.csv` (102 rows, 8 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=desk-index
+
+### match-weather
+Weather at kick-off for every Premier League and Championship league match since 2010/11, from Open-Meteo (ERA5 reanalysis, CC BY 4.0, credit: Weather data by Open-Meteo.com): temperature, rain during the match, wind and gusts, WMO weather code, with the score.
+
+- `data/match-weather.csv` (14882 rows, 16 columns)
+
+Live JSON: https://matchdaynightly.com/api/open?part=match-weather
+
 ## What is in this dataset, what is not, and why
 
 The rule: we publish what is ours to give, and facts nobody owns. Nothing else.
@@ -157,12 +339,17 @@ The rule: we publish what is ours to give, and facts nobody owns. Nothing else.
 **In**
 
 - **Our own models**: club ratings (Elo, attack, defence), match predictions and their track record, season simulations, weekly power rankings, fixture difficulty, Fantasy expected points. We built them; they are ours to license.
-- **What we add up ourselves** from match records: form, open streaks, home and away splits, the table after every match, expected points, head-to-head records, referee card rates, milestones.
-- **Plain facts**: the fixture list, results, the league table, club names and grounds. A score or a date is a fact, not anyone's property; they are here so the model tables can be joined and checked.
+- **Our shot-quality model**: its expected goals summed per match and per player, and the model itself as a table (mean probability by situation, body part and distance). Not the shots it is applied to (see below).
+- **What we add up ourselves** from match records: form, open streaks, home and away splits, the table after every match, expected points, head-to-head records, referee card rates, milestones, final tables and the all-time table since 1993/94, the Elo of every match, when goals come, how clubs handle the score, half-time against full-time, squads (appearances, starts, minutes, goals and cards counted from team sheets and match events), squad profiles, manager spells with their record, referees with every club, grounds and attendances, player percentiles and player similarity.
+- **Plain facts**: the fixture list, results, half-time scores, scorers, cards, referees, managers, attendances, the league table, club names and grounds. A score or a date is a fact, not anyone's property; they are here so the model tables can be joined and checked.
+- **The Desk index**: title, date, club and link of each published piece (not the text).
+- **Match weather** from [Open-Meteo](https://open-meteo.com/) (ERA5 reanalysis), published by Open-Meteo under CC BY 4.0 and passed on under the same licence: *Weather data by Open-Meteo.com*.
 
 **Left out, on purpose**
 
-- **The Premier League's official data feed (Opta)** as such: expected goals per shot, match or player, shots, passes, touches, line-ups, events, and the season statistics of players and clubs. Matchday Nightly shows them on its pages with credit, but a statistics feed is its provider's database: republishing it in bulk is not ours to do. The only numbers here that lean on it are our own derived metrics (expected points, luck), never the inputs.
+- **The Premier League's official data feed (Opta)** as such: its expected goals, shots, passes, touches, assists, line-ups as published, set-piece counts, and the season and match statistics of players and clubs. Matchday Nightly shows them on its pages with credit, but a statistics feed is its provider's database: republishing it in bulk is not ours to do. The numbers here that lean on it are our own derived metrics (expected points, luck, percentiles without the values behind them, similarity scores) and counts of plain facts (appearances, goals, cards), never the statistics themselves.
+- **The shots behind our shot model**: their pitch coordinates, zones and situations come from ESPN's match commentary. Only our model's outputs are here, summed per match and per player, and the model table; no shot coordinates and no shot counts per match or player.
+- **TV channels per match**, which come from the Premier League's broadcasting service.
 - **The Fantasy Premier League game's own data**: prices, ownership, points, form. Our projections are here; the game's numbers are not.
 - **ESPN match detail** for the Championship and the **football-data.co.uk** result files, including any bookmaker prices. There are no bookmaker prices anywhere in this dataset: every probability is our model's estimate.
 - **Photos, club crests, video and articles.**
@@ -174,6 +361,8 @@ The same line is drawn by the other Nightly datasets (for example, the MLB one p
 - **Predictions** use club ratings and home advantage only: no team news, injuries, rest or line-ups. `kind = "before kick-off"` is a real pre-match call, frozen at kick-off; `"reconstructed"` rows were rebuilt afterwards from that morning's ratings, for the matches played before the model existed (9 December 2026). Keep the two apart when you score the model.
 - **Season simulations** assume ratings do not move inside a simulated season, plus random noise for what cannot be known. Places five to seven are finishing positions, not European qualification (which also depends on the cups).
 - **Championship** tables have no expected-goals inputs: ratings there come from results only.
+- **Coverage differs by table**: event-based tables (goals, cards, goal times, game state, referees with clubs) cover the Premier League since 2010/11 and the Championship only from this season; squads and squad profiles cover the Premier League since 2010/11; the shot model covers this season, both divisions. Final tables and the all-time table go back to 1993/94 (1992/93 is missing). Each table's description says its coverage.
+- **Shot-model expected goals** are ours (a logistic model on distance, angle, header and situation, penalties at 0.83), not the official Opta figures shown on the site; they will differ from them.
 - **Milestones** say from which season the count starts (`counted_from_season`); `whole_career` is true only when the total certainly covers the whole career.
 - Seasons are named by their start year: 2026 = 2026/27.
 

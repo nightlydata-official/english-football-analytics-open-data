@@ -1,9 +1,9 @@
 {
  "name": "english-football-analytics-open-data",
  "title": "English Football Analytics Open Data (Matchday Nightly)",
- "description": "Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence), match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points, milestones, form, tables, results and fixtures. Updated weekly from https://matchdaynightly.com.",
- "version": "2026.12.14",
- "created": "2026-12-14T06:04:25.567Z",
+ "description": "Weekly Premier League and EFL Championship analytics: club ratings (Elo, attack, defence) and their history since 1993/94, match predictions with their track record, season simulations (title, top four, promotion, relegation), power rankings, fixture difficulty, Fantasy expected points and their record, our shot-model expected goals, player percentiles and similarity, milestones, form, tables, final tables since 1993/94, results, goals and cards, squads, managers, grounds, attendances and match weather. Updated weekly from https://matchdaynightly.com.",
+ "version": "2026.12.15",
+ "created": "2026-12-15T19:44:08.622Z",
  "homepage": "https://matchdaynightly.com/data-license",
  "id": "https://doi.org/10.5281/zenodo.25090613",
  "licenses": [
@@ -769,7 +769,7 @@
     "fields": [
      {
       "name": "scope",
-      "description": "What the row covers: all matches, clubs with history, a competition or a season",
+      "description": "What the row covers. Prediction record: all matches, clubs with history, a competition or a season. Fantasy model record: all, made before the deadline, reconstructed, a position or a gameweek",
       "type": "string"
      },
      {
@@ -1167,7 +1167,7 @@
      },
      {
       "name": "venue",
-      "description": "home or away",
+      "description": "home or away (club-season-splits: also all = every match)",
       "type": "string"
      },
      {
@@ -1582,7 +1582,7 @@
      },
      {
       "name": "yellow_cards",
-      "description": "Yellow cards shown",
+      "description": "Yellow cards (shown by the referee; squads: received by the player)",
       "type": "integer"
      },
      {
@@ -1642,12 +1642,12 @@
      },
      {
       "name": "first_match",
-      "description": "First match in the data",
+      "description": "First match in the data (manager spells: first league match of the spell)",
       "type": "string"
      },
      {
       "name": "last_match",
-      "description": "Latest match in the data",
+      "description": "Latest match in the data (manager spells: last league match of the spell)",
       "type": "string"
      },
      {
@@ -1669,7 +1669,7 @@
     "fields": [
      {
       "name": "gameweek",
-      "description": "Fantasy Premier League gameweek",
+      "description": "Fantasy Premier League gameweek (empty when the row is not a single gameweek)",
       "type": "integer"
      },
      {
@@ -1736,6 +1736,2268 @@
       "name": "model",
       "description": "Model version",
       "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "match-xg",
+   "path": "data/match-xg.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our shot-quality model summed per match, current season, both divisions: one row per played match with model expected goals for each side, with and without penalties (no shot coordinates or shot counts).",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "matchweek",
+      "description": "Matchweek (round of league fixtures)",
+      "type": "integer"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "home_model_xg",
+      "description": "Home side's expected goals from our shot-quality model (sum over its shots; penalties at 0.83)",
+      "type": "number"
+     },
+     {
+      "name": "away_model_xg",
+      "description": "Away side's expected goals from our shot-quality model",
+      "type": "number"
+     },
+     {
+      "name": "home_model_xg_non_penalty",
+      "description": "Home side's model expected goals without penalties",
+      "type": "number"
+     },
+     {
+      "name": "away_model_xg_non_penalty",
+      "description": "Away side's model expected goals without penalties",
+      "type": "number"
+     },
+     {
+      "name": "xg_model",
+      "description": "Version of our shot-quality model (mn-shot-1: logistic regression on distance, goal angle, header, situation)",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-xg",
+   "path": "data/player-xg.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our shot-quality model summed per player and club, current season, both divisions: model expected goals with and without penalties, goals and penalty goals from the same matches, goals minus model expected goals.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "matches_with_a_shot",
+      "description": "Matches in which the player had at least one shot in our archive",
+      "type": "integer"
+     },
+     {
+      "name": "model_xg",
+      "description": "Expected goals from our shot-quality model, summed over the player's shots",
+      "type": "number"
+     },
+     {
+      "name": "model_xg_non_penalty",
+      "description": "The same without penalties",
+      "type": "number"
+     },
+     {
+      "name": "goals",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "penalty_goals",
+      "description": "Goals from penalties",
+      "type": "integer"
+     },
+     {
+      "name": "goals_minus_model_xg",
+      "description": "Goals minus model expected goals (positive = more goals than the chances were worth)",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-model",
+   "path": "data/shot-model.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our shot-quality model as a table: for each situation, body part and distance band, the mean model probability that a shot becomes a goal, with the number of shots and goals in our current-season archive it is checked against.",
+   "schema": {
+    "fields": [
+     {
+      "name": "situation",
+      "description": "open play, fast break, set piece (corners and indirect free kicks), direct free kick or penalty",
+      "type": "string"
+     },
+     {
+      "name": "body_part",
+      "description": "foot or head",
+      "type": "string"
+     },
+     {
+      "name": "distance_from_m",
+      "description": "Lower edge of the distance band, metres from the centre of the goal",
+      "type": "integer"
+     },
+     {
+      "name": "distance_to_m",
+      "description": "Upper edge of the distance band in metres (empty = no upper limit)",
+      "type": "integer"
+     },
+     {
+      "name": "model_xg_mean",
+      "description": "Mean probability our model gives a shot in this cell",
+      "type": "number"
+     },
+     {
+      "name": "shots_in_archive",
+      "description": "Shots of the current season in this cell",
+      "type": "integer"
+     },
+     {
+      "name": "goals_in_archive",
+      "description": "Of those, goals",
+      "type": "integer"
+     },
+     {
+      "name": "conversion_in_archive",
+      "description": "Goals divided by shots in the cell, to compare with the model",
+      "type": "number"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "xg_model",
+      "description": "Version of our shot-quality model (mn-shot-1: logistic regression on distance, goal angle, header, situation)",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ratings-by-season",
+   "path": "data/ratings-by-season.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our club ratings summed up by season since 1993/94: one row per club and season with Elo at the start, at the end, peak and low, end-of-season attack, defence and power, and league matches played (every club starts 1993/94 at 1500, a seed rather than a measurement).",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "elo_start",
+      "description": "Elo before the club's first league match of the season",
+      "type": "number"
+     },
+     {
+      "name": "elo_end",
+      "description": "Elo after its last league match of the season (so far, for the season in progress)",
+      "type": "number"
+     },
+     {
+      "name": "elo_change_season",
+      "description": "Elo at the end minus Elo at the start",
+      "type": "number"
+     },
+     {
+      "name": "elo_peak",
+      "description": "Highest Elo during the season",
+      "type": "number"
+     },
+     {
+      "name": "elo_low",
+      "description": "Lowest Elo during the season",
+      "type": "number"
+     },
+     {
+      "name": "attack_end",
+      "description": "Attack rating at the end of the season (goals scored against an average Premier League side on neutral ground)",
+      "type": "number"
+     },
+     {
+      "name": "defence_end",
+      "description": "Defence rating at the end of the season (goals conceded; lower is better)",
+      "type": "number"
+     },
+     {
+      "name": "power_end",
+      "description": "Attack minus defence at the end of the season",
+      "type": "number"
+     },
+     {
+      "name": "matches_played",
+      "description": "League matches played that season at that date",
+      "type": "integer"
+     },
+     {
+      "name": "last_rating_date",
+      "description": "Date of the club's last rating of the season",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "match-elo",
+   "path": "data/match-elo.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every league match with a full-time score since 2010/11 (Premier League; Championship from 2018/19 where held) with both clubs' Elo before kick-off and after the final whistle and the change the result caused.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "home_elo_before",
+      "description": "Home club's Elo before kick-off (its last rating before the match day)",
+      "type": "number"
+     },
+     {
+      "name": "away_elo_before",
+      "description": "Away club's Elo before kick-off",
+      "type": "number"
+     },
+     {
+      "name": "home_elo_after",
+      "description": "Home club's Elo after the matches of that day",
+      "type": "number"
+     },
+     {
+      "name": "away_elo_after",
+      "description": "Away club's Elo after the matches of that day",
+      "type": "number"
+     },
+     {
+      "name": "home_elo_change",
+      "description": "Home club's Elo change on the match day",
+      "type": "number"
+     },
+     {
+      "name": "away_elo_change",
+      "description": "Away club's Elo change on the match day",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "final-tables",
+   "path": "data/final-tables.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The final league table of every completed season since 1993/94, both divisions, rebuilt by us from the results: one row per club and season with position, record, goals and points (official points deductions applied where we hold them).",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "League position",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "goal_difference",
+      "description": "Goals scored minus goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "points_deducted",
+      "description": "Points deducted by the league",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "all-time-table",
+   "path": "data/all-time-table.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The all-time league table since 1993/94, one per division: one row per club with seasons, record, goals, points, titles and best finish (the season in progress included).",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "all_time_rank",
+      "description": "Rank in the all-time table of the division (points, then goal difference, then goals)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons in the division in the data",
+      "type": "integer"
+     },
+     {
+      "name": "first_season",
+      "description": "First season in the data (start year)",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Latest season in the data (start year)",
+      "type": "integer"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "goal_difference",
+      "description": "Goals scored minus goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "titles",
+      "description": "Seasons finished first",
+      "type": "integer"
+     },
+     {
+      "name": "best_finish",
+      "description": "Best final position",
+      "type": "integer"
+     },
+     {
+      "name": "best_finish_season",
+      "description": "Season of the best final position (the first time)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-outcomes",
+   "path": "data/season-outcomes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Who won, who went up and who went down, every season since 1993/94: one row per season with the Premier League champion and runner-up, the clubs relegated from it, the winner of the second tier (the Championship since 2004/05) and the clubs promoted to and relegated from it, as names.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "premier_league_champion",
+      "description": "Premier League champion",
+      "type": "string"
+     },
+     {
+      "name": "champion_points",
+      "description": "Champion's points",
+      "type": "integer"
+     },
+     {
+      "name": "premier_league_runner_up",
+      "description": "Premier League runner-up",
+      "type": "string"
+     },
+     {
+      "name": "relegated_from_premier_league",
+      "description": "Clubs relegated from the Premier League, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "promoted_to_premier_league",
+      "description": "Clubs promoted to the Premier League, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "championship_winner",
+      "description": "Championship winner (second tier)",
+      "type": "string"
+     },
+     {
+      "name": "relegated_from_championship",
+      "description": "Clubs relegated from the Championship, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "promoted_to_championship",
+      "description": "Clubs promoted to the Championship from the third tier, separated by ;",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "results-archive",
+   "path": "data/results-archive.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every league match of the past seasons we hold from the official match feed (Premier League since 2010/11, Championship 2018/19 to 2025/26 with gaps): date, clubs, full-time and half-time score, ground, attendance, referee, red cards and, in the Premier League, both managers.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "matchweek",
+      "description": "Matchweek (round of league fixtures)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "kickoff_utc",
+      "description": "Kick-off, UTC, ISO 8601",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_home",
+      "description": "Home goals at half-time",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_away",
+      "description": "Away goals at half-time",
+      "type": "integer"
+     },
+     {
+      "name": "ground",
+      "description": "Stadium",
+      "type": "string"
+     },
+     {
+      "name": "attendance",
+      "description": "Attendance",
+      "type": "integer"
+     },
+     {
+      "name": "referee",
+      "description": "Referee",
+      "type": "string"
+     },
+     {
+      "name": "home_red_cards",
+      "description": "Red cards of the home side",
+      "type": "integer"
+     },
+     {
+      "name": "away_red_cards",
+      "description": "Red cards of the away side",
+      "type": "integer"
+     },
+     {
+      "name": "home_manager",
+      "description": "Home manager on the official match sheet (Premier League)",
+      "type": "string"
+     },
+     {
+      "name": "away_manager",
+      "description": "Away manager on the official match sheet (Premier League)",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goals",
+   "path": "data/goals.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every league goal with its minute in the matches whose events add up to the final score (Premier League since 2010/11, Championship this season): club credited, opponent, minute, half, scorer and kind (goal, penalty, own goal).",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "home or away (club-season-splits: also all = every match)",
+      "type": "string"
+     },
+     {
+      "name": "minute",
+      "description": "Minute of the match, stoppage time added (a goal in the 3rd minute of first-half stoppage time is 48 with half 1)",
+      "type": "integer"
+     },
+     {
+      "name": "half",
+      "description": "1 = first half, 2 = second half",
+      "type": "integer"
+     },
+     {
+      "name": "scorer",
+      "description": "Scorer (for an own goal, the player who put it in his own net)",
+      "type": "string"
+     },
+     {
+      "name": "goal_kind",
+      "description": "goal (not a penalty), penalty or own goal; the club column is always the club credited with the goal",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "cards",
+   "path": "data/cards.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every yellow and red card in the league matches with event detail (Premier League since 2010/11, Championship this season): club, opponent, minute, half, player and card (yellow, second yellow, red).",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "home or away (club-season-splits: also all = every match)",
+      "type": "string"
+     },
+     {
+      "name": "minute",
+      "description": "Minute of the match, stoppage time added (a goal in the 3rd minute of first-half stoppage time is 48 with half 1)",
+      "type": "integer"
+     },
+     {
+      "name": "half",
+      "description": "1 = first half, 2 = second half",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "card",
+      "description": "yellow, second yellow (the sending-off of a second yellow) or red (straight)",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goal-times",
+   "path": "data/goal-times.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "When clubs score and concede, by season since 2010/11 (Premier League; Championship this season): one row per club and season with goals for and against in each 15-minute band, stoppage time counted apart.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_0_15",
+      "description": "Goals scored in minutes 1-15",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_16_30",
+      "description": "Goals scored in minutes 16-30",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_31_45",
+      "description": "Goals scored in minutes 31-45",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_45plus",
+      "description": "Goals scored in first-half stoppage time",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_46_60",
+      "description": "Goals scored in minutes 46-60",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_61_75",
+      "description": "Goals scored in minutes 61-75",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_76_90",
+      "description": "Goals scored in minutes 76-90",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_90plus",
+      "description": "Goals scored in second-half stoppage time",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_0_15",
+      "description": "Goals conceded in minutes 1-15",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_16_30",
+      "description": "Goals conceded in minutes 16-30",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_31_45",
+      "description": "Goals conceded in minutes 31-45",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_45plus",
+      "description": "Goals conceded in first-half stoppage time",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_46_60",
+      "description": "Goals conceded in minutes 46-60",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_61_75",
+      "description": "Goals conceded in minutes 61-75",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_76_90",
+      "description": "Goals conceded in minutes 76-90",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_90plus",
+      "description": "Goals conceded in second-half stoppage time",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "game-state",
+   "path": "data/game-state.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How clubs handle the score, by season since 2010/11 (Premier League; Championship this season), from the order of the goals: record after scoring first and after conceding first, points won from losing positions and dropped from winning positions, matches led and trailed.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "goalless_draws",
+      "description": "Matches that ended 0-0",
+      "type": "integer"
+     },
+     {
+      "name": "scored_first",
+      "description": "Matches in which the club scored the first goal",
+      "type": "integer"
+     },
+     {
+      "name": "scored_first_won",
+      "description": "Of those, won",
+      "type": "integer"
+     },
+     {
+      "name": "scored_first_drawn",
+      "description": "Of those, drawn",
+      "type": "integer"
+     },
+     {
+      "name": "scored_first_lost",
+      "description": "Of those, lost",
+      "type": "integer"
+     },
+     {
+      "name": "conceded_first",
+      "description": "Matches in which the club conceded the first goal",
+      "type": "integer"
+     },
+     {
+      "name": "conceded_first_won",
+      "description": "Of those, won",
+      "type": "integer"
+     },
+     {
+      "name": "conceded_first_drawn",
+      "description": "Of those, drawn",
+      "type": "integer"
+     },
+     {
+      "name": "conceded_first_lost",
+      "description": "Of those, lost",
+      "type": "integer"
+     },
+     {
+      "name": "matches_led",
+      "description": "Matches in which the club was ahead at some point",
+      "type": "integer"
+     },
+     {
+      "name": "matches_trailed",
+      "description": "Matches in which the club was behind at some point",
+      "type": "integer"
+     },
+     {
+      "name": "won_from_behind",
+      "description": "Matches won after being behind",
+      "type": "integer"
+     },
+     {
+      "name": "drawn_from_behind",
+      "description": "Matches drawn after being behind",
+      "type": "integer"
+     },
+     {
+      "name": "points_won_from_losing_positions",
+      "description": "Points won in matches in which the club was behind at some point",
+      "type": "integer"
+     },
+     {
+      "name": "lost_from_ahead",
+      "description": "Matches lost after being ahead",
+      "type": "integer"
+     },
+     {
+      "name": "drawn_from_ahead",
+      "description": "Matches drawn after being ahead",
+      "type": "integer"
+     },
+     {
+      "name": "points_dropped_from_winning_positions",
+      "description": "Points not won (3 minus points) in matches in which the club was ahead at some point",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "half-time-full-time",
+   "path": "data/half-time-full-time.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Half-time against full-time, by club and season for every season we hold: record when leading, level and trailing at half-time (wins, draws, defeats), from the official half-time and full-time scores.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "led_at_half_time_won",
+      "description": "Ahead at half-time, won",
+      "type": "integer"
+     },
+     {
+      "name": "led_at_half_time_drawn",
+      "description": "Ahead at half-time, drawn",
+      "type": "integer"
+     },
+     {
+      "name": "led_at_half_time_lost",
+      "description": "Ahead at half-time, lost",
+      "type": "integer"
+     },
+     {
+      "name": "level_at_half_time_won",
+      "description": "Level at half-time, won",
+      "type": "integer"
+     },
+     {
+      "name": "level_at_half_time_drawn",
+      "description": "Level at half-time, drawn",
+      "type": "integer"
+     },
+     {
+      "name": "level_at_half_time_lost",
+      "description": "Level at half-time, lost",
+      "type": "integer"
+     },
+     {
+      "name": "trailed_at_half_time_won",
+      "description": "Behind at half-time, won",
+      "type": "integer"
+     },
+     {
+      "name": "trailed_at_half_time_drawn",
+      "description": "Behind at half-time, drawn",
+      "type": "integer"
+     },
+     {
+      "name": "trailed_at_half_time_lost",
+      "description": "Behind at half-time, lost",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "club-season-splits",
+   "path": "data/club-season-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home, away and overall records of every club in every season we hold (Premier League since 2010/11, Championship seasons since 2018/19): one row per club, season and venue with record, goals, points per match, clean sheets, matches both sides scored, three-goal matches and half-time record.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "home or away (club-season-splits: also all = every match)",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Matches played",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "points_per_match",
+      "description": "Points per match",
+      "type": "number"
+     },
+     {
+      "name": "clean_sheets",
+      "description": "Matches without conceding",
+      "type": "integer"
+     },
+     {
+      "name": "failed_to_score",
+      "description": "Matches without scoring",
+      "type": "integer"
+     },
+     {
+      "name": "both_scored",
+      "description": "Matches in which both sides scored",
+      "type": "integer"
+     },
+     {
+      "name": "three_plus_goals",
+      "description": "Matches with three or more goals in total",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_goals_for",
+      "description": "Goals scored in first halves",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_goals_against",
+      "description": "Goals conceded in first halves",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_leads",
+      "description": "Matches ahead at half-time",
+      "type": "integer"
+     },
+     {
+      "name": "half_time_level",
+      "description": "Matches level at half-time",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "referee-clubs",
+   "path": "data/referee-clubs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every referee with every club since 2010/11 (Premier League; Championship seasons we hold): matches, the club's wins, draws and defeats, and the yellow and red cards the club received where the events are held.",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee",
+      "description": "Referee",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "competitions",
+      "description": "Competitions in which the pair met, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "first_season",
+      "description": "First season in the data (start year)",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Latest season in the data (start year)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "club_won",
+      "description": "The club's wins with this referee",
+      "type": "integer"
+     },
+     {
+      "name": "club_drawn",
+      "description": "The club's draws with this referee",
+      "type": "integer"
+     },
+     {
+      "name": "club_lost",
+      "description": "The club's defeats with this referee",
+      "type": "integer"
+     },
+     {
+      "name": "matches_with_cards_data",
+      "description": "Matches with card detail loaded",
+      "type": "integer"
+     },
+     {
+      "name": "club_yellow_cards",
+      "description": "Yellow cards the club received from this referee (matches with card detail only)",
+      "type": "integer"
+     },
+     {
+      "name": "club_red_cards",
+      "description": "Red cards the club received from this referee (matches with card detail only)",
+      "type": "integer"
+     },
+     {
+      "name": "club_yellows_per_match",
+      "description": "Yellow cards the club received per match with card detail",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "grounds",
+   "path": "data/grounds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every ground that hosted a Premier League or Championship home league match since 2010/11: name, city, coordinates (Wikidata, CC0), home clubs, first and last league match, home record and average and record league attendance.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ground",
+      "description": "Stadium",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "latitude",
+      "description": "Latitude (Wikidata P625, CC0)",
+      "type": "number"
+     },
+     {
+      "name": "longitude",
+      "description": "Longitude (Wikidata P625, CC0)",
+      "type": "number"
+     },
+     {
+      "name": "wikidata_id",
+      "description": "Wikidata item of the ground",
+      "type": "string"
+     },
+     {
+      "name": "home_clubs",
+      "description": "Clubs that played home league matches there since 2010/11, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "current_ground",
+      "description": "True when a club of this season plays its home matches there",
+      "type": "boolean"
+     },
+     {
+      "name": "opened",
+      "description": "Year the ground opened, when known",
+      "type": "integer"
+     },
+     {
+      "name": "closed",
+      "description": "Year the ground closed, when it has",
+      "type": "integer"
+     },
+     {
+      "name": "capacity",
+      "description": "Stadium capacity",
+      "type": "integer"
+     },
+     {
+      "name": "first_league_match",
+      "description": "First home league match there in the data (since 2010/11)",
+      "type": "string"
+     },
+     {
+      "name": "last_league_match",
+      "description": "Latest home league match there in the data",
+      "type": "string"
+     },
+     {
+      "name": "league_matches",
+      "description": "Home league matches there in the data",
+      "type": "integer"
+     },
+     {
+      "name": "home_won",
+      "description": "Home wins",
+      "type": "integer"
+     },
+     {
+      "name": "home_drawn",
+      "description": "Home draws",
+      "type": "integer"
+     },
+     {
+      "name": "home_lost",
+      "description": "Home defeats",
+      "type": "integer"
+     },
+     {
+      "name": "home_goals_for",
+      "description": "Goals scored at home",
+      "type": "integer"
+     },
+     {
+      "name": "home_goals_against",
+      "description": "Goals conceded at home",
+      "type": "integer"
+     },
+     {
+      "name": "home_points_per_match",
+      "description": "Points per match of the home side",
+      "type": "number"
+     },
+     {
+      "name": "matches_with_attendance",
+      "description": "Matches with a reported attendance",
+      "type": "integer"
+     },
+     {
+      "name": "average_attendance",
+      "description": "Mean reported attendance",
+      "type": "integer"
+     },
+     {
+      "name": "record_attendance",
+      "description": "Highest reported league attendance in the data",
+      "type": "integer"
+     },
+     {
+      "name": "record_attendance_date",
+      "description": "Date of that match",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "attendances",
+   "path": "data/attendances.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "League attendance by ground, home club and season since 2010/11: matches, matches with a reported crowd, average crowd and home record (attendance is thin for the Championship before 2025/26).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ground",
+      "description": "Stadium",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "home_club",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "matches_with_attendance",
+      "description": "Matches with a reported attendance",
+      "type": "integer"
+     },
+     {
+      "name": "average_attendance",
+      "description": "Mean reported attendance",
+      "type": "integer"
+     },
+     {
+      "name": "home_won",
+      "description": "Home wins",
+      "type": "integer"
+     },
+     {
+      "name": "home_drawn",
+      "description": "Home draws",
+      "type": "integer"
+     },
+     {
+      "name": "home_lost",
+      "description": "Home defeats",
+      "type": "integer"
+     },
+     {
+      "name": "home_points_per_match",
+      "description": "Points per match of the home side",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "squads",
+   "path": "data/squads.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every Premier League squad since 2010/11, from the team sheets and match events: one row per player, club and season with times named, appearances, starts, minutes, goals, yellow and red cards, starts as captain, first and last appearance, age on 1 September.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_position",
+      "description": "Player's position (Goalkeeper, Defender, Midfielder, Forward)",
+      "type": "string"
+     },
+     {
+      "name": "nationality",
+      "description": "Nationality as given by the official feed",
+      "type": "string"
+     },
+     {
+      "name": "age_on_1_september",
+      "description": "Age in years on 1 September of the season's start year",
+      "type": "number"
+     },
+     {
+      "name": "times_named",
+      "description": "League matches in the matchday squad (bench included)",
+      "type": "integer"
+     },
+     {
+      "name": "appearances",
+      "description": "League appearances (started or came on)",
+      "type": "integer"
+     },
+     {
+      "name": "starts",
+      "description": "League starts",
+      "type": "integer"
+     },
+     {
+      "name": "minutes",
+      "description": "League minutes played (squads: official where held, otherwise from substitutions and dismissals; percentiles: minutes in the season)",
+      "type": "integer"
+     },
+     {
+      "name": "matches_with_estimated_minutes",
+      "description": "Appearances whose minutes come from substitutions and dismissals, not the official count",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "yellow_cards",
+      "description": "Yellow cards (shown by the referee; squads: received by the player)",
+      "type": "integer"
+     },
+     {
+      "name": "red_cards",
+      "description": "Red cards shown (straight and second yellow)",
+      "type": "integer"
+     },
+     {
+      "name": "starts_as_captain",
+      "description": "Starts with the armband",
+      "type": "integer"
+     },
+     {
+      "name": "first_appearance",
+      "description": "First appearance of the season for the club",
+      "type": "string"
+     },
+     {
+      "name": "last_appearance",
+      "description": "Latest appearance of the season for the club",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "squad-profiles",
+   "path": "data/squad-profiles.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The make-up of every Premier League squad since 2010/11: players used, minutes-weighted age, share of minutes by age band, nationalities, and the share of minutes from players kept from the previous season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "matches_with_team_sheets",
+      "description": "League matches of the club with a team sheet in the data",
+      "type": "integer"
+     },
+     {
+      "name": "players_used",
+      "description": "Players who made at least one appearance",
+      "type": "integer"
+     },
+     {
+      "name": "named_but_unused",
+      "description": "Players named in a squad who never came on",
+      "type": "integer"
+     },
+     {
+      "name": "minutes_weighted_age",
+      "description": "Average age on 1 September, weighted by minutes played",
+      "type": "number"
+     },
+     {
+      "name": "minutes_share_age_under_21",
+      "description": "Share of minutes played by players under 21",
+      "type": "number"
+     },
+     {
+      "name": "minutes_share_age_21_24",
+      "description": "Share of minutes played by players aged 21 to 24",
+      "type": "number"
+     },
+     {
+      "name": "minutes_share_age_25_28",
+      "description": "Share of minutes played by players aged 25 to 28",
+      "type": "number"
+     },
+     {
+      "name": "minutes_share_age_29_32",
+      "description": "Share of minutes played by players aged 29 to 32",
+      "type": "number"
+     },
+     {
+      "name": "minutes_share_age_33_plus",
+      "description": "Share of minutes played by players aged 33 or more",
+      "type": "number"
+     },
+     {
+      "name": "nationalities",
+      "description": "Different nationalities among the players used",
+      "type": "integer"
+     },
+     {
+      "name": "different_scorers",
+      "description": "Players with at least one league goal",
+      "type": "integer"
+     },
+     {
+      "name": "ever_present_players",
+      "description": "Players who appeared in every match with a team sheet",
+      "type": "integer"
+     },
+     {
+      "name": "minutes_share_kept_from_previous_season",
+      "description": "Share of minutes played by players who also played for the club the season before (when we hold both seasons)",
+      "type": "number"
+     },
+     {
+      "name": "new_players_used",
+      "description": "Players used who did not play for the club the season before",
+      "type": "integer"
+     },
+     {
+      "name": "players_gone_from_previous_season",
+      "description": "Players of the season before who did not play for the club this season",
+      "type": "integer"
+     },
+     {
+      "name": "managers",
+      "description": "Managers on the official match sheets that season, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-percentiles",
+   "path": "data/player-percentiles.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our player percentiles for the current season (players with at least 30% of the available minutes): one row per player and statistic with the percentile against the same position and against every outfield player; 100 is always best. Underlying values are not included.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "player_position",
+      "description": "Player's position (Goalkeeper, Defender, Midfielder, Forward)",
+      "type": "string"
+     },
+     {
+      "name": "minutes",
+      "description": "League minutes played (squads: official where held, otherwise from substitutions and dismissals; percentiles: minutes in the season)",
+      "type": "integer"
+     },
+     {
+      "name": "stat_key",
+      "description": "Statistic key (stable identifier)",
+      "type": "string"
+     },
+     {
+      "name": "stat_label",
+      "description": "Statistic in words",
+      "type": "string"
+     },
+     {
+      "name": "stat_group",
+      "description": "Family of the statistic",
+      "type": "string"
+     },
+     {
+      "name": "percentile_position",
+      "description": "Percentile against players of the same position with enough minutes (100 = best)",
+      "type": "number"
+     },
+     {
+      "name": "percentile_all",
+      "description": "Percentile against every player with enough minutes (100 = best)",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-similarity",
+   "path": "data/player-similarity.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our player similarity for the current season: for every player with enough minutes, the ten most similar players in the same division by statistical profile, with a 0 to 100 similarity score and the statistics they share most.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "player_position",
+      "description": "Player's position (Goalkeeper, Defender, Midfielder, Forward)",
+      "type": "string"
+     },
+     {
+      "name": "similarity_rank",
+      "description": "1 = the most similar player, 2 = the next ...",
+      "type": "integer"
+     },
+     {
+      "name": "similar_player",
+      "description": "The similar player",
+      "type": "string"
+     },
+     {
+      "name": "similar_player_club",
+      "description": "The similar player's club",
+      "type": "string"
+     },
+     {
+      "name": "similarity",
+      "description": "Similarity score, 0 to 100 (100 = identical profile)",
+      "type": "number"
+     },
+     {
+      "name": "distance",
+      "description": "Distance between the two statistical profiles (lower = closer)",
+      "type": "number"
+     },
+     {
+      "name": "shared_stats",
+      "description": "Statistic keys the two players share most, separated by ;",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "manager-spells",
+   "path": "data/manager-spells.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every manager spell we can date since 2010/11 (official match sheets in the Premier League, Wikidata in the Championship): manager, club, first and last league match, record, points per match, and our model's expected points per match from the Elo of both clubs.",
+   "schema": {
+    "fields": [
+     {
+      "name": "manager",
+      "description": "Manager",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "first_match",
+      "description": "First match in the data (manager spells: first league match of the spell)",
+      "type": "string"
+     },
+     {
+      "name": "last_match",
+      "description": "Latest match in the data (manager spells: last league match of the spell)",
+      "type": "string"
+     },
+     {
+      "name": "current",
+      "description": "True when the spell is still going",
+      "type": "boolean"
+     },
+     {
+      "name": "source",
+      "description": "Where the spell comes from: official match sheets (Premier League), Wikidata (Championship, can be incomplete) or the club profile",
+      "type": "string"
+     },
+     {
+      "name": "started_mid_season",
+      "description": "True when the spell began during a season",
+      "type": "boolean"
+     },
+     {
+      "name": "matches",
+      "description": "Number of matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Defeats",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals scored",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals conceded",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "League points",
+      "type": "integer"
+     },
+     {
+      "name": "points_per_match",
+      "description": "Points per match",
+      "type": "number"
+     },
+     {
+      "name": "model_expected_points_per_match",
+      "description": "Points per match our Elo model expected from the same matches (strength of both clubs and home advantage)",
+      "type": "number"
+     },
+     {
+      "name": "points_above_expected_per_match",
+      "description": "Points per match minus the points our Elo model expected",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fantasy-model-record",
+   "path": "data/fantasy-model-record.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The track record of our Fantasy Premier League projections: one row per scope (all, made before the deadline, reconstructed, each position, each gameweek) with error, bias and rank correlation of the projected points against two naive baselines.",
+   "schema": {
+    "fields": [
+     {
+      "name": "scope",
+      "description": "What the row covers. Prediction record: all matches, clubs with history, a competition or a season. Fantasy model record: all, made before the deadline, reconstructed, a position or a gameweek",
+      "type": "string"
+     },
+     {
+      "name": "gameweek",
+      "description": "Fantasy Premier League gameweek (empty when the row is not a single gameweek)",
+      "type": "integer"
+     },
+     {
+      "name": "made",
+      "description": "before the deadline = projections made before the gameweek deadline; reconstructed = rebuilt afterwards from earlier data only",
+      "type": "string"
+     },
+     {
+      "name": "player_gameweeks",
+      "description": "Player-gameweeks scored",
+      "type": "integer"
+     },
+     {
+      "name": "mae",
+      "description": "Mean absolute error of the projected points",
+      "type": "number"
+     },
+     {
+      "name": "rmse",
+      "description": "Root mean squared error of the projected points",
+      "type": "number"
+     },
+     {
+      "name": "bias",
+      "description": "Mean projected minus mean actual points",
+      "type": "number"
+     },
+     {
+      "name": "spearman",
+      "description": "Rank correlation between projected and actual points",
+      "type": "number"
+     },
+     {
+      "name": "mean_expected_points",
+      "description": "Mean projected points",
+      "type": "number"
+     },
+     {
+      "name": "mean_actual_points",
+      "description": "Mean actual points",
+      "type": "number"
+     },
+     {
+      "name": "top20_mean_expected_points",
+      "description": "Mean projected points of the top 20 projections of each gameweek",
+      "type": "number"
+     },
+     {
+      "name": "top20_mean_actual_points",
+      "description": "Mean actual points of those top 20",
+      "type": "number"
+     },
+     {
+      "name": "baseline_season_average_mae",
+      "description": "Error of the naive baseline: the player's average points so far",
+      "type": "number"
+     },
+     {
+      "name": "baseline_season_average_spearman",
+      "description": "Rank correlation of that baseline",
+      "type": "number"
+     },
+     {
+      "name": "baseline_recent_form_mae",
+      "description": "Error of the naive baseline: the player's recent form",
+      "type": "number"
+     },
+     {
+      "name": "baseline_recent_form_spearman",
+      "description": "Rank correlation of that baseline",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "desk-index",
+   "path": "data/desk-index.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The index of the Matchday Nightly Desk: one row per published piece with date, club, kind (report, preview ...), title and link. The articles themselves are not part of the open data.",
+   "schema": {
+    "fields": [
+     {
+      "name": "published_utc",
+      "description": "Publication time, UTC",
+      "type": "string"
+     },
+     {
+      "name": "club",
+      "description": "Club name",
+      "type": "string"
+     },
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "piece_kind",
+      "description": "Rubric of the piece (report, preview ...)",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "description": "Title of the piece",
+      "type": "string"
+     },
+     {
+      "name": "match_id",
+      "description": "Match id (official Premier League / Opta id)",
+      "type": "integer"
+     },
+     {
+      "name": "words",
+      "description": "Length of the piece in words",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "The page on matchdaynightly.com that shows this row",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "match-weather",
+   "path": "data/match-weather.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather at kick-off for every Premier League and Championship league match since 2010/11, from Open-Meteo (ERA5 reanalysis, CC BY 4.0, credit: Weather data by Open-Meteo.com): temperature, rain during the match, wind and gusts, WMO weather code, with the score.",
+   "schema": {
+    "fields": [
+     {
+      "name": "competition",
+      "description": "Premier League or Championship",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season by its start year (2026 = 2026/27); 0 = every season held (referees)",
+      "type": "integer"
+     },
+     {
+      "name": "date_uk",
+      "description": "Match date in the United Kingdom",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home club",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away club",
+      "type": "string"
+     },
+     {
+      "name": "ground_slug",
+      "description": "Ground identifier (as in grounds on matchdaynightly.com/grounds)",
+      "type": "string"
+     },
+     {
+      "name": "kickoff_utc",
+      "description": "Kick-off, UTC, ISO 8601",
+      "type": "string"
+     },
+     {
+      "name": "kickoff_time_known",
+      "description": "False when the kick-off time is not known and 15:00 UK time was assumed",
+      "type": "boolean"
+     },
+     {
+      "name": "temperature_c",
+      "description": "Temperature at half-time, degrees Celsius (Open-Meteo)",
+      "type": "number"
+     },
+     {
+      "name": "rain_mm",
+      "description": "Rain in the two hours of the match, millimetres (Open-Meteo)",
+      "type": "number"
+     },
+     {
+      "name": "wind_kmh",
+      "description": "Mean wind at 10 m in the three hours from kick-off, km/h (Open-Meteo)",
+      "type": "number"
+     },
+     {
+      "name": "gust_kmh",
+      "description": "Strongest gust in the three hours from kick-off, km/h (Open-Meteo)",
+      "type": "string"
+     },
+     {
+      "name": "weather_code",
+      "description": "Most severe WMO weather code in the match window (Open-Meteo)",
+      "type": "integer"
+     },
+     {
+      "name": "home_score",
+      "description": "Home goals at full time",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "description": "Away goals at full time",
+      "type": "integer"
      },
      {
       "name": "url",

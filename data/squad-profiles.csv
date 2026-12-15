@@ -1,0 +1,341 @@
+competition,season,club,matches_with_team_sheets,players_used,named_but_unused,minutes_weighted_age,minutes_share_age_under_21,minutes_share_age_21_24,minutes_share_age_25_28,minutes_share_age_29_32,minutes_share_age_33_plus,nationalities,different_scorers,ever_present_players,minutes_share_kept_from_previous_season,new_players_used,players_gone_from_previous_season,managers,url
+Premier League,2010,Arsenal,38,27,3,24.89,0.1254,0.4147,0.3067,0.1316,0.0216,17,17,0,,,,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2010-11
+Premier League,2010,Aston Villa,38,32,6,27.61,0.1704,0.0797,0.4032,0.2491,0.0976,13,13,2,,,,Kevin MacDonald; Gerard Houllier,https://matchdaynightly.com/clubs/aston-villa/squads/2010-11
+Premier League,2010,Birmingham City,38,26,5,28.04,0.0065,0.1911,0.4746,0.1696,0.1582,9,12,3,,,,Alex McLeish,https://matchdaynightly.com/clubs/birmingham-city/squads/2010-11
+Premier League,2010,Blackburn Rovers,38,29,5,27.81,0.1189,0.1719,0.2521,0.3755,0.0816,17,13,0,,,,Sam Allardyce; Steve Kean,https://matchdaynightly.com/clubs/blackburn-rovers/squads/2010-11
+Premier League,2010,Blackpool,38,30,1,26.88,0.0285,0.3245,0.3773,0.248,0.0217,10,14,1,,,,Ian Holloway,https://matchdaynightly.com/clubs/blackpool/squads/2010-11
+Premier League,2010,Bolton Wanderers,38,24,3,28.19,0.0488,0.2624,0.2114,0.3033,0.1742,14,16,1,,,,Owen Coyle,https://matchdaynightly.com/clubs/bolton-wanderers/squads/2010-11
+Premier League,2010,Chelsea,38,24,6,28.32,0.0145,0.1367,0.3815,0.4673,0,14,13,3,,,,Carlo Ancelotti,https://matchdaynightly.com/clubs/chelsea/squads/2010-11
+Premier League,2010,Everton,38,24,6,28.14,0.0441,0.1253,0.4002,0.3593,0.0711,14,15,3,,,,David Moyes,https://matchdaynightly.com/clubs/everton/squads/2010-11
+Premier League,2010,Fulham,38,29,5,29.93,0.0114,0.0682,0.2562,0.5067,0.1574,19,14,1,,,,Mark Hughes,https://matchdaynightly.com/clubs/fulham/squads/2010-11
+Premier League,2010,Liverpool,38,30,6,27.02,0.0564,0.1721,0.4162,0.3553,0,13,13,2,,,,Roy Hodgson; Kenny Dalglish,https://matchdaynightly.com/clubs/liverpool/squads/2010-11
+Premier League,2010,Manchester City,38,27,3,25.49,0.039,0.4917,0.3304,0.1259,0.013,15,15,1,,,,Roberto Mancini,https://matchdaynightly.com/clubs/manchester-city/squads/2010-11
+Premier League,2010,Manchester United,38,29,4,28.35,0.0838,0.2543,0.1716,0.3249,0.1654,17,15,0,,,,Alex Ferguson,https://matchdaynightly.com/clubs/manchester-united/squads/2010-11
+Premier League,2010,Newcastle United,38,30,6,26.43,0.0246,0.4103,0.4576,0.0543,0.0531,12,11,0,,,,Chris Hughton; Alan Pardew,https://matchdaynightly.com/clubs/newcastle-united/squads/2010-11
+Premier League,2010,Stoke City,38,25,2,27.72,0,0.2028,0.4665,0.2218,0.109,14,14,0,,,,Tony Pulis,https://matchdaynightly.com/clubs/stoke-city/squads/2010-11
+Premier League,2010,Sunderland,38,31,4,25.04,0.1524,0.3106,0.3957,0.1118,0.0296,11,11,0,,,,Steve Bruce,https://matchdaynightly.com/clubs/sunderland/squads/2010-11
+Premier League,2010,Tottenham Hotspur,38,28,7,26.64,0.0095,0.3602,0.4063,0.1425,0.0815,14,14,0,,,,Harry Redknapp,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2010-11
+Premier League,2010,West Bromwich Albion,38,28,1,26.76,0.0034,0.2951,0.3892,0.3122,0,21,15,0,,,,Roberto Di Matteo; Michael Appleton; Roy Hodgson,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2010-11
+Premier League,2010,West Ham United,38,35,3,27.93,0.0344,0.2493,0.1955,0.4806,0.0402,21,14,0,,,,Avram Grant; Kevin Keen,https://matchdaynightly.com/clubs/west-ham-united/squads/2010-11
+Premier League,2010,Wigan Athletic,38,25,6,25.84,0.0748,0.2345,0.552,0.1379,0.0007,15,14,0,,,,Roberto Martinez,https://matchdaynightly.com/clubs/wigan-athletic/squads/2010-11
+Premier League,2010,Wolverhampton Wanderers,38,30,7,25.91,0.0008,0.4891,0.4085,0.0363,0.0654,12,16,0,,,,Mick McCarthy,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2010-11
+Premier League,2011,Arsenal,38,32,5,25.22,0.124,0.3593,0.3601,0.1565,0,21,17,2,0.7265,15,10,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2011-12
+Premier League,2011,Aston Villa,38,27,9,27.43,0.0498,0.2609,0.309,0.2663,0.1141,10,16,0,0.7528,8,13,Alex McLeish,https://matchdaynightly.com/clubs/aston-villa/squads/2011-12
+Premier League,2011,Blackburn Rovers,38,31,4,25.57,0.1589,0.4132,0.1444,0.2511,0.0324,17,12,0,0.6828,13,11,Steve Kean,https://matchdaynightly.com/clubs/blackburn-rovers/squads/2011-12
+Premier League,2011,Bolton Wanderers,38,30,4,27.52,0.0664,0.2977,0.2293,0.3131,0.0935,16,15,0,0.6606,13,7,Owen Coyle,https://matchdaynightly.com/clubs/bolton-wanderers/squads/2011-12
+Premier League,2011,Chelsea,38,29,3,27.68,0.03,0.29,0.2304,0.3452,0.1044,12,15,0,0.8167,8,3,Andre Villas-Boas; Roberto Di Matteo,https://matchdaynightly.com/clubs/chelsea/squads/2011-12
+Premier League,2011,Everton,38,30,3,28.54,0.044,0.2075,0.1957,0.4018,0.151,17,18,1,0.8696,9,3,David Moyes,https://matchdaynightly.com/clubs/everton/squads/2011-12
+Premier League,2011,Fulham,38,28,3,29.69,0.0328,0.0858,0.304,0.4327,0.1447,19,12,1,0.7823,11,12,Martin Jol,https://matchdaynightly.com/clubs/fulham/squads/2011-12
+Premier League,2011,Liverpool,38,26,3,26.42,0.0433,0.283,0.3943,0.2333,0.0461,12,13,0,0.6684,9,13,Kenny Dalglish,https://matchdaynightly.com/clubs/liverpool/squads/2011-12
+Premier League,2011,Manchester City,38,24,3,25.9,0.0147,0.3383,0.4752,0.1718,0,12,16,1,0.7873,7,10,Roberto Mancini,https://matchdaynightly.com/clubs/manchester-city/squads/2011-12
+Premier League,2011,Manchester United,38,31,4,26.42,0.1845,0.2602,0.2101,0.275,0.0701,16,16,0,0.7417,10,8,Alex Ferguson,https://matchdaynightly.com/clubs/manchester-united/squads/2011-12
+Premier League,2011,Newcastle United,38,26,7,25.73,0.058,0.3242,0.5045,0.1133,0,12,11,1,0.7283,7,11,Alan Pardew,https://matchdaynightly.com/clubs/newcastle-united/squads/2011-12
+Premier League,2011,Norwich City,38,27,1,25.84,0.0159,0.4149,0.4165,0.1287,0.0241,8,13,0,,,,Paul Lambert,https://matchdaynightly.com/clubs/norwich-city/squads/2011-12
+Premier League,2011,Queens Park Rangers,38,35,7,28.89,0.0019,0.1707,0.2934,0.3513,0.1826,17,15,0,,,,Neil Warnock; Mark Hughes,https://matchdaynightly.com/clubs/queens-park-rangers/squads/2011-12
+Premier League,2011,Stoke City,38,23,4,28.02,0,0.2523,0.394,0.2718,0.0819,10,11,1,0.8233,5,7,Tony Pulis,https://matchdaynightly.com/clubs/stoke-city/squads/2011-12
+Premier League,2011,Sunderland,38,28,5,25.9,0.0255,0.3976,0.435,0.1419,0,12,15,0,0.5324,13,16,Steve Bruce; Eric Black; Martin O'Neill,https://matchdaynightly.com/clubs/sunderland/squads/2011-12
+Premier League,2011,Swansea City,38,25,3,25.46,0.0809,0.3452,0.5079,0.066,0,10,10,1,,,,Brendan Rodgers,https://matchdaynightly.com/clubs/swansea-city/squads/2011-12
+Premier League,2011,Tottenham Hotspur,38,29,10,27.67,0.0007,0.2849,0.4549,0.1198,0.1397,13,12,1,0.7311,8,7,Harry Redknapp,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2011-12
+Premier League,2011,West Bromwich Albion,38,25,7,27.85,0.0027,0.2508,0.4109,0.3355,0,13,15,0,0.6604,9,12,Roy Hodgson,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2011-12
+Premier League,2011,Wigan Athletic,38,23,3,26.38,0.1635,0.1845,0.3254,0.3266,0,15,12,3,0.8912,5,7,Roberto Martinez,https://matchdaynightly.com/clubs/wigan-athletic/squads/2011-12
+Premier League,2011,Wolverhampton Wanderers,38,32,1,26.06,0.0262,0.2686,0.6574,0.0459,0.002,14,10,1,0.8784,11,9,Mick McCarthy; Terry Connor,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2011-12
+Premier League,2012,Arsenal,38,26,5,25.72,0.1056,0.2602,0.4658,0.1684,0,12,12,1,0.6985,8,14,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2012-13
+Premier League,2012,Aston Villa,38,28,3,24.19,0.0011,0.6476,0.3464,0,0.0048,12,10,0,0.5509,12,11,Paul Lambert,https://matchdaynightly.com/clubs/aston-villa/squads/2012-13
+Premier League,2012,Chelsea,38,26,3,26.49,0.0703,0.2741,0.4159,0.1889,0.0509,12,15,0,0.7503,8,11,Roberto Di Matteo; Rafael Benitez,https://matchdaynightly.com/clubs/chelsea/squads/2012-13
+Premier League,2012,Everton,38,23,5,28.85,0.0069,0.2817,0.2324,0.2759,0.2031,15,10,1,0.8971,5,12,David Moyes,https://matchdaynightly.com/clubs/everton/squads/2012-13
+Premier League,2012,Fulham,38,29,7,30.54,0.0126,0.0415,0.2622,0.4933,0.1904,21,12,0,0.6307,12,11,Martin Jol,https://matchdaynightly.com/clubs/fulham/squads/2012-13
+Premier League,2012,Liverpool,38,28,5,26.28,0.1424,0.1538,0.479,0.1836,0.0412,10,15,0,0.8182,11,9,Brendan Rodgers,https://matchdaynightly.com/clubs/liverpool/squads/2012-13
+Premier League,2012,Manchester City,38,25,6,26.76,0.0509,0.1023,0.6281,0.2187,0,11,15,1,0.8773,6,5,Roberto Mancini; Brian Kidd,https://matchdaynightly.com/clubs/manchester-city/squads/2012-13
+Premier League,2012,Manchester United,38,25,6,27.34,0.0328,0.3715,0.1944,0.2883,0.113,14,20,1,0.8709,4,10,Alex Ferguson,https://matchdaynightly.com/clubs/manchester-united/squads/2012-13
+Premier League,2012,Newcastle United,38,32,5,26.24,0.0235,0.2505,0.5673,0.1464,0.0122,11,12,0,0.7861,12,6,Alan Pardew,https://matchdaynightly.com/clubs/newcastle-united/squads/2012-13
+Premier League,2012,Norwich City,38,27,6,26.73,0.0036,0.2511,0.5971,0.1482,0,10,15,0,0.5401,11,11,Chris Hughton,https://matchdaynightly.com/clubs/norwich-city/squads/2012-13
+Premier League,2012,Queens Park Rangers,38,30,5,28.26,0.0024,0.2365,0.2966,0.3102,0.1542,17,12,0,0.4846,15,20,Mark Hughes; Mark Bowen; Harry Redknapp,https://matchdaynightly.com/clubs/queens-park-rangers/squads/2012-13
+Premier League,2012,Reading,38,28,6,27.29,0.0005,0.2811,0.399,0.2643,0.0551,14,12,1,,,,Brian McDermott; Eamonn Dolan; Nigel Adkins,https://matchdaynightly.com/clubs/reading/squads/2012-13
+Premier League,2012,Southampton,38,25,6,25.34,0.0869,0.4747,0.207,0.2086,0.0227,13,10,1,,,,Nigel Adkins; Mauricio Pochettino,https://matchdaynightly.com/clubs/southampton/squads/2012-13
+Premier League,2012,Stoke City,38,24,3,27.18,0,0.2223,0.6257,0.1493,0.0027,9,12,2,0.7629,7,6,Tony Pulis,https://matchdaynightly.com/clubs/stoke-city/squads/2012-13
+Premier League,2012,Sunderland,38,29,6,26.24,0.013,0.3487,0.4416,0.1919,0.0048,11,12,2,0.6722,12,11,Martin O'Neill; Paolo Di Canio,https://matchdaynightly.com/clubs/sunderland/squads/2012-13
+Premier League,2012,Swansea City,38,25,5,26.71,0.0812,0.2074,0.5123,0.1449,0.0542,9,12,0,0.5386,10,10,Michael Laudrup,https://matchdaynightly.com/clubs/swansea-city/squads/2012-13
+Premier League,2012,Tottenham Hotspur,38,28,5,26.43,0.0441,0.2956,0.4369,0.1564,0.067,13,13,0,0.6221,13,14,Andre Villas-Boas,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2012-13
+Premier League,2012,West Bromwich Albion,38,25,5,27.71,0.0597,0.0024,0.5389,0.3689,0.0301,15,11,0,0.8231,6,6,Steve Clarke,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2012-13
+Premier League,2012,West Ham United,38,26,9,28.11,0.0032,0.2094,0.354,0.3423,0.091,14,15,1,,,,Sam Allardyce,https://matchdaynightly.com/clubs/west-ham-united/squads/2012-13
+Premier League,2012,Wigan Athletic,38,28,4,27.78,0.0088,0.2521,0.3243,0.4148,0,15,15,1,0.801,11,6,Roberto Martinez,https://matchdaynightly.com/clubs/wigan-athletic/squads/2012-13
+Premier League,2013,Arsenal,38,27,6,26.9,0.0287,0.3381,0.3991,0.234,0,11,17,0,0.8899,7,6,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2013-14
+Premier League,2013,Aston Villa,38,26,4,24.71,0.0013,0.7001,0.2886,0.01,0,14,10,1,0.8038,10,12,Paul Lambert,https://matchdaynightly.com/clubs/aston-villa/squads/2013-14
+Premier League,2013,Cardiff City,37,32,3,25.43,0.0718,0.3516,0.4843,0.0599,0.0324,15,12,1,,,,Malky Mackay; David Kerslake; Ole Gunnar Solskjaer,https://matchdaynightly.com/clubs/cardiff-city/squads/2013-14
+Premier League,2013,Chelsea,38,29,2,27.75,0.0065,0.2497,0.3243,0.3647,0.0549,14,14,0,0.8126,12,9,José Mourinho; José Mário dos Santos Mourinho Félix,https://matchdaynightly.com/clubs/chelsea/squads/2013-14
+Premier League,2013,Crystal Palace,38,31,6,28.2,0.013,0.2322,0.3425,0.2669,0.1454,14,14,1,,,,Ian Holloway; Keith Millen; Tony Pulis,https://matchdaynightly.com/clubs/crystal-palace/squads/2013-14
+Premier League,2013,Everton,38,28,6,27.68,0.1894,0.1853,0.2058,0.2548,0.1647,14,12,1,0.6877,11,6,Roberto Martinez,https://matchdaynightly.com/clubs/everton/squads/2013-14
+Premier League,2013,Fulham,38,39,6,29.06,0.023,0.1414,0.2884,0.483,0.0643,23,16,1,0.6553,21,11,Martin Jol; Rene Meulensteen; Felix Magath,https://matchdaynightly.com/clubs/fulham/squads/2013-14
+Premier League,2013,Hull City,38,27,0,27.62,0,0.2371,0.511,0.2153,0.0366,14,16,1,,,,Steve Bruce,https://matchdaynightly.com/clubs/hull-city/squads/2013-14
+Premier League,2013,Liverpool,38,25,5,25.76,0.1165,0.3032,0.3979,0.1053,0.0771,13,12,1,0.7203,10,13,Brendan Rodgers,https://matchdaynightly.com/clubs/liverpool/squads/2013-14
+Premier League,2013,Manchester City,38,23,2,27.79,0.0274,0.014,0.7951,0.1636,0,11,14,0,0.7447,7,9,Manuel Pellegrini,https://matchdaynightly.com/clubs/manchester-city/squads/2013-14
+Premier League,2013,Manchester United,38,30,4,26.74,0.0479,0.3631,0.2841,0.2615,0.0434,16,14,0,0.8876,7,2,David Moyes; Ryan Giggs,https://matchdaynightly.com/clubs/manchester-united/squads/2013-14
+Premier League,2013,Newcastle United,38,26,5,26.54,0.0122,0.3148,0.4952,0.1779,0,10,11,0,0.8947,4,10,Alan Pardew,https://matchdaynightly.com/clubs/newcastle-united/squads/2013-14
+Premier League,2013,Norwich City,38,25,4,26.38,0.0617,0.1412,0.6209,0.1761,0,11,13,1,0.6392,10,12,Chris Hughton; Neil Adams,https://matchdaynightly.com/clubs/norwich-city/squads/2013-14
+Premier League,2013,Southampton,38,24,5,25.18,0.1762,0.3867,0.1952,0.1686,0.0733,14,11,1,0.805,6,7,Mauricio Pochettino,https://matchdaynightly.com/clubs/southampton/squads/2013-14
+Premier League,2013,Stoke City,38,26,3,27.38,0.006,0.166,0.526,0.2936,0.0084,16,13,0,0.7228,9,7,Mark Hughes,https://matchdaynightly.com/clubs/stoke-city/squads/2013-14
+Premier League,2013,Sunderland,38,31,4,26.54,0.0272,0.3328,0.4766,0.1081,0.0552,15,13,0,0.4681,19,17,Paolo Di Canio; Kevin Ball; Gus Poyet; Gustavo Poyet,https://matchdaynightly.com/clubs/sunderland/squads/2013-14
+Premier League,2013,Swansea City,38,27,7,26.59,0.0787,0.2187,0.4066,0.2673,0.0288,10,12,0,0.7487,10,8,Michael Laudrup; Garry Monk,https://matchdaynightly.com/clubs/swansea-city/squads/2013-14
+Premier League,2013,Tottenham Hotspur,38,28,4,25.32,0.0535,0.4008,0.408,0.1354,0.0024,14,18,0,0.6375,12,12,Andre Villas-Boas; Tim Sherwood,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2013-14
+Premier League,2013,West Bromwich Albion,38,28,3,28.45,0.0378,0.0577,0.4444,0.3485,0.1116,17,17,0,0.7476,11,8,Steve Clarke; Keith Downing; Pepe Mel,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2013-14
+Premier League,2013,West Ham United,37,29,2,28.47,0.0327,0.1174,0.3903,0.4163,0.0432,16,14,1,0.7924,10,7,Sam Allardyce,https://matchdaynightly.com/clubs/west-ham-united/squads/2013-14
+Premier League,2014,Arsenal,38,29,3,26.13,0.0841,0.3074,0.3549,0.2383,0.0153,12,15,0,0.6666,11,9,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2014-15
+Premier League,2014,Aston Villa,38,27,6,26.34,0.022,0.3987,0.3197,0.2524,0.0072,13,10,0,0.6261,14,13,Paul Lambert; Tim Sherwood,https://matchdaynightly.com/clubs/aston-villa/squads/2014-15
+Premier League,2014,Burnley,38,24,3,27.27,0.0018,0.3809,0.3086,0.2576,0.0511,7,7,3,,,,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2014-15
+Premier League,2014,Chelsea,38,25,7,27.07,0.0218,0.2316,0.5001,0.1324,0.114,14,13,3,0.6971,11,15,José Mário dos Santos Mourinho Félix; José Mourinho,https://matchdaynightly.com/clubs/chelsea/squads/2014-15
+Premier League,2014,Crystal Palace,38,30,4,27.87,0.0009,0.2764,0.43,0.1113,0.1814,16,13,0,0.7109,12,13,Keith Millen; Neil Warnock; Alan Pardew,https://matchdaynightly.com/clubs/crystal-palace/squads/2014-15
+Premier League,2014,Everton,38,28,3,27.96,0.1119,0.209,0.2369,0.1995,0.2427,14,14,0,0.9083,6,6,Roberto Martínez,https://matchdaynightly.com/clubs/everton/squads/2014-15
+Premier League,2014,Hull City,38,29,1,27.49,0.0408,0.1999,0.4146,0.3219,0.0228,14,13,1,0.7555,10,8,Steve Bruce,https://matchdaynightly.com/clubs/hull-city/squads/2014-15
+Premier League,2014,Leicester City,38,28,2,28.03,0.0024,0.292,0.3185,0.185,0.202,14,14,0,,,,Nigel Pearson,https://matchdaynightly.com/clubs/leicester-city/squads/2014-15
+Premier League,2014,Liverpool,38,25,6,25.27,0.1984,0.3537,0.228,0.1415,0.0784,13,15,0,0.6747,11,11,Brendan Rodgers,https://matchdaynightly.com/clubs/liverpool/squads/2014-15
+Premier League,2014,Manchester City,38,24,2,28.7,0.0036,0.0816,0.5492,0.2712,0.0944,10,15,0,0.8293,8,7,Manuel Pellegrini,https://matchdaynightly.com/clubs/manchester-city/squads/2014-15
+Premier League,2014,Manchester United,38,33,6,26.04,0.107,0.3121,0.3492,0.1928,0.0388,12,12,0,0.6874,13,10,Louis van Gaal,https://matchdaynightly.com/clubs/manchester-united/squads/2014-15
+Premier League,2014,Newcastle United,38,27,7,26,0.0088,0.3851,0.3944,0.2117,0,11,16,0,0.6201,11,10,Alan Pardew; John Carver,https://matchdaynightly.com/clubs/newcastle-united/squads/2014-15
+Premier League,2014,Queens Park Rangers,38,32,4,28.32,0.0102,0.3404,0.2411,0.1624,0.246,14,10,0,,,,Harry Redknapp; Kevin Bond; Chris Ramsey,https://matchdaynightly.com/clubs/queens-park-rangers/squads/2014-15
+Premier League,2014,Southampton,38,29,6,26.05,0.0591,0.2772,0.4009,0.2465,0.0164,17,13,1,0.4949,17,12,Ronald Koeman,https://matchdaynightly.com/clubs/southampton/squads/2014-15
+Premier League,2014,Stoke City,38,25,3,27.44,0,0.115,0.5867,0.2487,0.0496,14,9,1,0.7702,8,9,Mark Hughes,https://matchdaynightly.com/clubs/stoke-city/squads/2014-15
+Premier League,2014,Sunderland,38,25,7,27.84,0.0001,0.2279,0.3997,0.1967,0.1755,12,9,0,0.5977,12,18,Gustavo Poyet; Dick Advocaat; Dirk Advocaat,https://matchdaynightly.com/clubs/sunderland/squads/2014-15
+Premier League,2014,Swansea City,38,28,4,26.71,0.0043,0.2647,0.377,0.351,0.0029,15,10,0,0.5759,13,12,Garry Monk,https://matchdaynightly.com/clubs/swansea-city/squads/2014-15
+Premier League,2014,Tottenham Hotspur,38,27,6,24.48,0.1196,0.4499,0.3781,0.0524,0,14,11,1,0.7839,7,8,Mauricio Pochettino,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2014-15
+Premier League,2014,West Bromwich Albion,38,26,6,28.09,0,0.2204,0.3416,0.3822,0.0558,14,14,1,0.6397,13,15,Alan Irvine; Rob Kelly; Tony Pulis,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2014-15
+Premier League,2014,West Ham United,38,28,4,26.87,0.0138,0.3367,0.3983,0.2402,0.011,16,13,2,0.545,11,12,Sam Allardyce,https://matchdaynightly.com/clubs/west-ham-united/squads/2014-15
+Premier League,2015,Arsenal,38,25,2,27.06,0.1118,0.2496,0.2678,0.2848,0.086,12,13,1,0.8802,3,7,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2015-16
+Premier League,2015,Aston Villa,38,29,6,26.68,0.0403,0.2689,0.4162,0.2053,0.0693,14,11,0,0.5559,14,12,Tim Sherwood; Kevin MacDonald; Rémi Garde; Eric Black,https://matchdaynightly.com/clubs/aston-villa/squads/2015-16
+Premier League,2015,Bournemouth,38,28,6,27.75,0,0.2422,0.4457,0.2127,0.0993,12,14,2,,,,Eddie Howe,https://matchdaynightly.com/clubs/bournemouth/squads/2015-16
+Premier League,2015,Chelsea,38,28,7,26.88,0.0929,0.1867,0.5313,0.1361,0.0531,12,19,0,0.8408,11,8,José Mourinho; Eddie Newton; Guus Hiddink,https://matchdaynightly.com/clubs/chelsea/squads/2015-16
+Premier League,2015,Crystal Palace,38,30,4,27.8,0.0017,0.1466,0.5446,0.2089,0.0982,16,14,0,0.8262,8,8,Alan Pardew,https://matchdaynightly.com/clubs/crystal-palace/squads/2015-16
+Premier League,2015,Everton,38,31,4,26.59,0.0477,0.4243,0.2545,0.0783,0.1952,12,12,1,0.8427,9,6,Roberto Martinez; David Unsworth,https://matchdaynightly.com/clubs/everton/squads/2015-16
+Premier League,2015,Leicester City,38,23,4,27.78,0.0079,0.1992,0.4516,0.3332,0.008,16,13,3,0.7718,9,14,Claudio Ranieri,https://matchdaynightly.com/clubs/leicester-city/squads/2015-16
+Premier League,2015,Liverpool,38,34,3,25.33,0.0803,0.4078,0.3745,0.1146,0.0229,15,17,0,0.6616,20,11,Brendan Rodgers; Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2015-16
+Premier League,2015,Manchester City,38,25,9,28.36,0.0719,0.1067,0.3288,0.4574,0.0352,10,14,0,0.7838,8,7,Manuel Pellegrini,https://matchdaynightly.com/clubs/manchester-city/squads/2015-16
+Premier League,2015,Manchester United,38,33,5,25.66,0.146,0.1872,0.4669,0.1472,0.0526,15,14,1,0.6805,14,14,Louis van Gaal,https://matchdaynightly.com/clubs/manchester-united/squads/2015-16
+Premier League,2015,Newcastle United,38,31,6,25.48,0.0708,0.4075,0.321,0.1394,0.0613,12,13,1,0.6512,13,9,Steve McClaren; Rafael Benítez,https://matchdaynightly.com/clubs/newcastle-united/squads/2015-16
+Premier League,2015,Norwich City,38,28,2,27.78,0,0.1966,0.3705,0.3795,0.0535,11,15,0,,,,Alex Neil,https://matchdaynightly.com/clubs/norwich-city/squads/2015-16
+Premier League,2015,Southampton,38,26,2,26.51,0.0696,0.3677,0.3077,0.2526,0.0024,15,14,0,0.6894,10,13,Ronald Koeman,https://matchdaynightly.com/clubs/southampton/squads/2015-16
+Premier League,2015,Stoke City,38,27,3,27.52,0,0.2241,0.3905,0.3645,0.0209,14,9,0,0.7316,8,6,Mark Hughes,https://matchdaynightly.com/clubs/stoke-city/squads/2015-16
+Premier League,2015,Sunderland,38,31,5,27.39,0.0048,0.2497,0.4901,0.1876,0.0678,16,13,0,0.5686,16,10,Dick Advocaat; Sam Allardyce,https://matchdaynightly.com/clubs/sunderland/squads/2015-16
+Premier League,2015,Swansea City,38,27,4,27.71,0.0024,0.0831,0.5607,0.3538,0,16,11,0,0.8648,6,7,Garry Monk; Alan Curtis; Francesco Guidolin,https://matchdaynightly.com/clubs/swansea-city/squads/2015-16
+Premier League,2015,Tottenham Hotspur,38,24,3,24.54,0.072,0.4587,0.4669,0.0025,0,11,14,2,0.7581,9,12,Mauricio Pochettino,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2015-16
+Premier League,2015,Watford,38,25,8,28.32,0.0502,0.0059,0.5977,0.2554,0.0907,21,8,2,,,,Enrique Sánchez Flores,https://matchdaynightly.com/clubs/watford/squads/2015-16
+Premier League,2015,West Bromwich Albion,38,28,4,29.14,0.0081,0.0553,0.4688,0.3651,0.1026,15,12,2,0.7366,11,9,Tony Pulis,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2015-16
+Premier League,2015,West Ham United,38,28,11,26.65,0.0056,0.1462,0.7974,0.0493,0.0015,15,15,0,0.6579,13,13,Slaven Bilic,https://matchdaynightly.com/clubs/west-ham-united/squads/2015-16
+Premier League,2016,Arsenal,38,29,3,26.96,0.0606,0.2642,0.3835,0.2091,0.0826,13,15,1,0.8373,7,3,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2016-17
+Premier League,2016,Bournemouth,38,27,3,27.09,0.0471,0.2884,0.3328,0.2478,0.0839,10,12,1,0.8278,9,10,Eddie Howe,https://matchdaynightly.com/clubs/bournemouth/squads/2016-17
+Premier League,2016,Burnley,38,27,3,27.81,0.0028,0.2001,0.4625,0.298,0.0366,8,14,0,,,,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2016-17
+Premier League,2016,Chelsea,38,24,2,27.33,0.0035,0.118,0.5865,0.2789,0.0131,9,14,1,0.6863,8,12,Antonio Conte,https://matchdaynightly.com/clubs/chelsea/squads/2016-17
+Premier League,2016,Crystal Palace,38,31,9,27.82,0,0.1248,0.5017,0.3201,0.0534,15,12,1,0.6634,12,11,Alan Pardew; Sam Allardyce,https://matchdaynightly.com/clubs/crystal-palace/squads/2016-17
+Premier League,2016,Everton,38,27,4,27.58,0.0947,0.181,0.3893,0.1744,0.1607,13,17,0,0.6723,9,13,Ronald Koeman,https://matchdaynightly.com/clubs/everton/squads/2016-17
+Premier League,2016,Hull City,38,28,7,27.47,0.0134,0.2027,0.4921,0.2843,0.0075,13,16,0,,,,Mike Phelan; Marco Silva,https://matchdaynightly.com/clubs/hull-city/squads/2016-17
+Premier League,2016,Leicester City,38,25,3,27.89,0.0875,0.076,0.3009,0.5333,0.0024,15,16,0,0.8509,8,6,Claudio Ranieri; Craig Shakespeare,https://matchdaynightly.com/clubs/leicester-city/squads/2016-17
+Premier League,2016,Liverpool,38,23,5,26.15,0.0078,0.3348,0.5067,0.1508,0,13,12,0,0.727,9,20,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2016-17
+Premier League,2016,Manchester City,38,25,4,28.55,0.0809,0.1206,0.2345,0.3853,0.1787,11,17,0,0.7875,7,7,Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2016-17
+Premier League,2016,Manchester United,38,31,4,26.76,0.1072,0.2216,0.432,0.1319,0.1074,13,15,0,0.7572,10,12,José Mário dos Santos Mourinho Félix,https://matchdaynightly.com/clubs/manchester-united/squads/2016-17
+Premier League,2016,Middlesbrough,38,27,5,27.37,0.0412,0.2433,0.3677,0.2801,0.0677,13,11,1,,,,Aitor Karanka; Steve Agnew,https://matchdaynightly.com/clubs/middlesbrough/squads/2016-17
+Premier League,2016,Southampton,38,26,8,26.12,0.0154,0.3494,0.4885,0.1467,0,14,13,1,0.7729,9,9,Claude Puel,https://matchdaynightly.com/clubs/southampton/squads/2016-17
+Premier League,2016,Stoke City,38,26,4,28.81,0.0238,0.1989,0.3911,0.2716,0.1146,16,12,0,0.7096,7,8,Mark Hughes,https://matchdaynightly.com/clubs/stoke-city/squads/2016-17
+Premier League,2016,Sunderland,38,31,8,26.87,0.0099,0.3273,0.3899,0.1021,0.1708,19,9,0,0.627,14,14,David Moyes,https://matchdaynightly.com/clubs/sunderland/squads/2016-17
+Premier League,2016,Swansea City,38,27,3,27.49,0.002,0.2704,0.4694,0.2049,0.0531,13,12,1,0.732,9,9,Francesco Guidolin; Bob Bradley; Alan Curtis; Paul Clement,https://matchdaynightly.com/clubs/swansea-city/squads/2016-17
+Premier League,2016,Tottenham Hotspur,38,24,5,25.42,0.0942,0.382,0.301,0.2228,0,11,13,0,0.8597,6,6,Mauricio Pochettino,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2016-17
+Premier League,2016,Watford,38,33,6,29.05,0.0221,0.0696,0.3841,0.4354,0.0889,21,15,1,0.6607,20,12,Walter Mazzarri,https://matchdaynightly.com/clubs/watford/squads/2016-17
+Premier League,2016,West Bromwich Albion,38,23,5,29.52,0.0169,0.0065,0.5114,0.2747,0.1905,11,11,3,0.7484,7,12,Tony Pulis,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2016-17
+Premier League,2016,West Ham United,38,29,9,27.17,0.0362,0.2016,0.475,0.2357,0.0515,19,13,0,0.7473,13,12,Slaven Bilic,https://matchdaynightly.com/clubs/west-ham-united/squads/2016-17
+Premier League,2017,Arsenal,38,30,3,26.86,0.0359,0.3262,0.408,0.1489,0.081,15,17,1,0.8226,8,7,Arsène Wenger,https://matchdaynightly.com/clubs/arsenal/squads/2017-18
+Premier League,2017,Bournemouth,38,22,6,26.95,0.0615,0.2326,0.3586,0.3184,0.0288,9,14,2,0.8767,4,9,Eddie Howe,https://matchdaynightly.com/clubs/bournemouth/squads/2017-18
+Premier League,2017,Brighton and Hove Albion,38,24,5,27.55,0.0081,0.0602,0.6747,0.1405,0.1164,14,9,3,,,,Chris Hughton,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2017-18
+Premier League,2017,Burnley,38,24,5,27.55,0,0.1053,0.707,0.1867,0.001,10,11,1,0.6898,10,13,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2017-18
+Premier League,2017,Chelsea,38,26,6,26.8,0.0024,0.2498,0.4938,0.2468,0.0072,11,16,0,0.6906,14,12,Antonio Conte,https://matchdaynightly.com/clubs/chelsea/squads/2017-18
+Premier League,2017,Crystal Palace,38,28,9,27.21,0.0713,0.1745,0.4635,0.2619,0.0288,16,11,0,0.8426,8,11,Frank de Boer; Roy Hodgson,https://matchdaynightly.com/clubs/crystal-palace/squads/2017-18
+Premier League,2017,Everton,38,30,3,26.83,0.1987,0.1743,0.3871,0.1363,0.1037,15,11,1,0.5463,14,11,Ronald Koeman; David Unsworth; Sam Allardyce,https://matchdaynightly.com/clubs/everton/squads/2017-18
+Premier League,2017,Huddersfield Town,38,25,3,26.47,0.0104,0.1706,0.8171,0,0.0018,11,8,2,,,,David Wagner,https://matchdaynightly.com/clubs/huddersfield-town/squads/2017-18
+Premier League,2017,Leicester City,38,27,4,27.3,0.1588,0.1648,0.2281,0.3731,0.0751,16,10,1,0.7705,10,8,Craig Shakespeare; Michael Appleton; Claude Puel,https://matchdaynightly.com/clubs/leicester-city/squads/2017-18
+Premier League,2017,Liverpool,38,27,5,25.68,0.1082,0.1931,0.5615,0.1372,0,14,16,0,0.7243,7,3,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2017-18
+Premier League,2017,Manchester City,38,25,1,26.52,0.0616,0.3248,0.2914,0.3102,0.0121,11,13,0,0.7036,11,11,Josep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2017-18
+Premier League,2017,Manchester United,38,27,1,26.74,0.0648,0.3057,0.333,0.2909,0.0056,14,14,0,0.7788,4,8,José Mourinho,https://matchdaynightly.com/clubs/manchester-united/squads/2017-18
+Premier League,2017,Newcastle United,38,27,1,25.71,0,0.4208,0.4804,0.0987,0,14,15,0,,,,Rafael Benítez,https://matchdaynightly.com/clubs/newcastle-united/squads/2017-18
+Premier League,2017,Southampton,38,26,1,26.31,0.0045,0.3589,0.4518,0.1848,0,15,13,0,0.8206,6,6,Mauricio Pellegrino; Mark Hughes,https://matchdaynightly.com/clubs/southampton/squads/2017-18
+Premier League,2017,Stoke City,38,30,2,27.57,0.0546,0.2341,0.3249,0.264,0.1224,17,11,0,0.6539,13,9,Mark Hughes; Eddie Niedzwiecki; Paul Lambert,https://matchdaynightly.com/clubs/stoke-city/squads/2017-18
+Premier League,2017,Swansea City,38,26,3,27.23,0.0659,0.161,0.5347,0.2259,0.0125,12,11,2,0.7843,9,10,Paul Clement; Leon Britton; Carlos Carvalhal,https://matchdaynightly.com/clubs/swansea-city/squads/2017-18
+Premier League,2017,Tottenham Hotspur,38,25,6,25.87,0.005,0.4244,0.3405,0.2277,0.0024,13,10,0,0.8755,6,5,Mauricio Pochettino,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2017-18
+Premier League,2017,Watford,38,29,7,27.96,0.0767,0.139,0.3953,0.2686,0.1205,16,16,1,0.6744,11,15,Marco Silva; Javier Gracia,https://matchdaynightly.com/clubs/watford/squads/2017-18
+Premier League,2017,West Bromwich Albion,38,24,8,29.16,0.0244,0,0.619,0.2023,0.1543,11,13,1,0.6492,9,8,Tony Pulis; Gary Megson; Alan Pardew; Darren Moore,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2017-18
+Premier League,2017,West Ham United,38,27,10,28.13,0.0381,0.1612,0.3485,0.3998,0.0525,16,14,0,0.7293,9,11,Slaven Bilic; David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2017-18
+Premier League,2018,Arsenal,38,28,3,26.8,0.0647,0.206,0.3821,0.3068,0.0404,14,15,0,0.7145,8,10,Unai Emery,https://matchdaynightly.com/clubs/arsenal/squads/2018-19
+Premier League,2018,Bournemouth,38,28,4,26.66,0.0367,0.3638,0.3996,0.1379,0.062,12,13,2,0.7606,9,3,Eddie Howe,https://matchdaynightly.com/clubs/bournemouth/squads/2018-19
+Premier League,2018,Brighton and Hove Albion,38,21,7,27.48,0,0.1928,0.5449,0.165,0.0974,15,12,1,0.7724,7,10,Chris Hughton,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2018-19
+Premier League,2018,Burnley,38,23,4,28.07,0.0425,0.0861,0.5488,0.2698,0.0528,8,12,3,0.9423,4,5,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2018-19
+Premier League,2018,Cardiff City,38,25,3,27.79,0,0.2435,0.4993,0.1914,0.0658,15,12,2,,,,Neil Warnock,https://matchdaynightly.com/clubs/cardiff-city/squads/2018-19
+Premier League,2018,Chelsea,38,24,3,27.37,0.0104,0.2255,0.423,0.3363,0.0048,11,14,1,0.7282,5,7,Maurizio Sarri,https://matchdaynightly.com/clubs/chelsea/squads/2018-19
+Premier League,2018,Crystal Palace,38,26,5,27.52,0.0834,0.0622,0.595,0.257,0.0024,16,12,3,0.8121,7,9,Roy Hodgson,https://matchdaynightly.com/clubs/crystal-palace/squads/2018-19
+Premier League,2018,Everton,38,23,4,25.79,0.0421,0.3353,0.4789,0.1249,0.0188,9,13,2,0.6463,6,13,Marco Silva,https://matchdaynightly.com/clubs/everton/squads/2018-19
+Premier League,2018,Fulham,38,28,2,26.04,0.0827,0.4066,0.314,0.1967,0,17,10,0,,,,Slavisa Jokanovic; Claudio Ranieri; Scott Parker,https://matchdaynightly.com/clubs/fulham/squads/2018-19
+Premier League,2018,Huddersfield Town,38,31,1,26.32,0.0284,0.3316,0.3914,0.2486,0,15,11,0,0.7893,13,7,David Wagner; Mark Hudson; Jan Siewert,https://matchdaynightly.com/clubs/huddersfield-town/squads/2018-19
+Premier League,2018,Leicester City,38,25,2,25.99,0.0429,0.4705,0.1885,0.2466,0.0515,16,13,2,0.6723,7,9,Claude Puel; Mike Stowell; Brendan Rodgers,https://matchdaynightly.com/clubs/leicester-city/squads/2018-19
+Premier League,2018,Liverpool,38,23,3,26.18,0.0656,0.2141,0.6343,0.0861,0,12,15,3,0.7904,5,9,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2018-19
+Premier League,2018,Manchester City,38,21,3,26.8,0.0088,0.4092,0.3232,0.1954,0.0634,10,15,1,0.9644,1,5,Pep Guardiola; Josep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2018-19
+Premier League,2018,Manchester United,38,28,2,26.38,0.0941,0.2373,0.4078,0.18,0.0808,15,16,1,0.9247,7,6,José Mourinho; Ole Gunnar Solskjær,https://matchdaynightly.com/clubs/manchester-united/squads/2018-19
+Premier League,2018,Newcastle United,38,24,6,26.94,0.0183,0.2161,0.5428,0.2228,0,18,13,1,0.7507,8,11,Rafael Benítez,https://matchdaynightly.com/clubs/newcastle-united/squads/2018-19
+Premier League,2018,Southampton,38,30,1,25.49,0.0546,0.4769,0.3057,0.1603,0.0026,14,16,1,0.7619,10,6,Mark Hughes; Kelvin Davis; Ralph Hasenhüttl,https://matchdaynightly.com/clubs/southampton/squads/2018-19
+Premier League,2018,Tottenham Hotspur,38,28,4,26.85,0.0295,0.1943,0.4691,0.284,0.023,13,14,0,0.9705,3,0,Mauricio Pochettino,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2018-19
+Premier League,2018,Watford,38,25,2,28.59,0.0096,0.2046,0.2905,0.335,0.1602,15,14,1,0.822,7,11,Javier Gracia,https://matchdaynightly.com/clubs/watford/squads/2018-19
+Premier League,2018,West Ham United,38,26,4,27.71,0.0977,0.1263,0.3327,0.2966,0.1467,17,14,1,0.5409,14,15,Manuel Pellegrini,https://matchdaynightly.com/clubs/west-ham-united/squads/2018-19
+Premier League,2018,Wolverhampton Wanderers,38,21,4,26.18,0.0361,0.3375,0.4544,0.172,0,9,13,4,,,,Nuno Espírito Santo,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2018-19
+Premier League,2019,Arsenal,38,29,5,25.87,0.1698,0.2789,0.2981,0.2459,0.0072,15,17,0,0.7025,11,10,Unai Emery; Fredrik Ljungberg; Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2019-20
+Premier League,2019,Aston Villa,38,28,3,25.72,0.0013,0.6369,0.2217,0.0635,0.0767,15,14,0,,,,Dean Smith,https://matchdaynightly.com/clubs/aston-villa/squads/2019-20
+Premier League,2019,Bournemouth,38,27,4,25.28,0.0194,0.5237,0.3688,0.056,0.032,9,13,0,0.7245,6,7,Eddie Howe,https://matchdaynightly.com/clubs/bournemouth/squads/2019-20
+Premier League,2019,Brighton and Hove Albion,38,25,4,26.45,0.0903,0.2503,0.5598,0.0786,0.0211,17,13,1,0.5689,10,6,Graham Potter,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2019-20
+Premier League,2019,Burnley,38,22,11,28.09,0.0889,0.0214,0.4,0.4394,0.0502,7,11,3,0.7827,6,7,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2019-20
+Premier League,2019,Chelsea,38,27,3,25.61,0.1916,0.2867,0.3107,0.1991,0.012,14,16,0,0.6693,11,8,Frank Lampard,https://matchdaynightly.com/clubs/chelsea/squads/2019-20
+Premier League,2019,Crystal Palace,38,25,7,29.45,0.0055,0.0377,0.3856,0.5136,0.0577,14,11,1,0.8671,7,8,Roy Hodgson,https://matchdaynightly.com/clubs/crystal-palace/squads/2019-20
+Premier League,2019,Everton,38,24,7,25.62,0.0419,0.3677,0.3691,0.2107,0.0107,12,11,1,0.8317,7,6,Marco Silva; Duncan Ferguson; Carlo Ancelotti,https://matchdaynightly.com/clubs/everton/squads/2019-20
+Premier League,2019,Leicester City,38,24,3,26.23,0.0074,0.5084,0.1588,0.2936,0.0319,13,14,2,0.873,7,8,Brendan Rodgers,https://matchdaynightly.com/clubs/leicester-city/squads/2019-20
+Premier League,2019,Liverpool,38,24,5,26.73,0.094,0.1,0.6679,0.1135,0.0246,14,17,3,0.9608,5,4,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2019-20
+Premier League,2019,Manchester City,38,24,3,27.03,0.0453,0.2368,0.4475,0.1483,0.1221,11,13,0,0.8596,6,3,Josep Guardiola; Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2019-20
+Premier League,2019,Manchester United,38,29,2,24.9,0.0649,0.4562,0.3858,0.0678,0.0254,15,12,2,0.6971,8,7,Ole Gunnar Solskjær,https://matchdaynightly.com/clubs/manchester-united/squads/2019-20
+Premier League,2019,Newcastle United,38,28,5,26.66,0.0163,0.2606,0.441,0.282,0,19,17,2,0.7008,11,7,Steve Bruce,https://matchdaynightly.com/clubs/newcastle-united/squads/2019-20
+Premier League,2019,Norwich City,38,30,3,26.11,0.0972,0.2763,0.3525,0.2043,0.0697,14,10,0,,,,Daniel Farke,https://matchdaynightly.com/clubs/norwich-city/squads/2019-20
+Premier League,2019,Sheffield United,38,26,4,27,0,0.2214,0.5145,0.229,0.0351,10,12,4,,,,Chris Wilder,https://matchdaynightly.com/clubs/sheffield-united/squads/2019-20
+Premier League,2019,Southampton,38,25,6,26.02,0.0588,0.3434,0.405,0.1928,0,12,12,2,0.8864,8,13,Ralph Hasenhüttl,https://matchdaynightly.com/clubs/southampton/squads/2019-20
+Premier League,2019,Tottenham Hotspur,38,29,5,26.74,0.0269,0.2669,0.446,0.2601,0,14,12,0,0.8899,7,6,Mauricio Pochettino; José Mourinho; José Mário dos Santos Mourinho Félix,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2019-20
+Premier League,2019,Watford,38,26,4,28.99,0.0011,0.1424,0.3957,0.3424,0.1184,16,11,1,0.8575,6,5,Javier Gracia; Enrique Sánchez Flores; Hayden Mullins; Nigel Pearson,https://matchdaynightly.com/clubs/watford/squads/2019-20
+Premier League,2019,West Ham United,38,29,7,27.48,0.1099,0.1879,0.258,0.3393,0.1049,18,15,1,0.7791,10,7,Manuel Pellegrini; David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2019-20
+Premier League,2019,Wolverhampton Wanderers,38,21,8,26.73,0.0456,0.3077,0.3839,0.2628,0,9,12,6,0.9554,5,5,Nuno Espírito Santo; Nuno Herlander Simões Espírito Santo,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2019-20
+Premier League,2020,Arsenal,38,29,2,25.96,0.1245,0.2796,0.3873,0.1713,0.0373,16,15,0,0.7963,7,7,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2020-21
+Premier League,2020,Aston Villa,38,24,5,25.27,0.0169,0.53,0.4244,0.0286,0,12,12,2,0.6291,9,13,Dean Smith,https://matchdaynightly.com/clubs/aston-villa/squads/2020-21
+Premier League,2020,Brighton and Hove Albion,38,27,10,25.84,0.0448,0.3747,0.4311,0.1494,0,17,15,0,0.6815,11,9,Graham Potter,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2020-21
+Premier League,2020,Burnley,38,25,6,28.38,0.0886,0.0925,0.3695,0.4421,0.0073,9,12,1,0.9636,7,4,Sean Dyche,https://matchdaynightly.com/clubs/burnley/squads/2020-21
+Premier League,2020,Chelsea,38,27,3,26.07,0.0982,0.3613,0.3254,0.1412,0.074,13,16,0,0.6728,6,6,Frank Lampard; Thomas Tuchel,https://matchdaynightly.com/clubs/chelsea/squads/2020-21
+Premier League,2020,Crystal Palace,38,24,8,29.16,0,0.1677,0.1848,0.4751,0.1724,11,14,0,0.874,5,6,Roy Hodgson,https://matchdaynightly.com/clubs/crystal-palace/squads/2020-21
+Premier League,2020,Everton,38,29,9,26.42,0.0061,0.3662,0.3979,0.2298,0,14,10,0,0.7357,10,5,Carlo Ancelotti,https://matchdaynightly.com/clubs/everton/squads/2020-21
+Premier League,2020,Fulham,38,28,5,25.29,0.0072,0.5488,0.3965,0.0474,0,16,12,0,,,,Scott Parker,https://matchdaynightly.com/clubs/fulham/squads/2020-21
+Premier League,2020,Leeds United,38,23,9,26.16,0.1069,0.3245,0.2099,0.3405,0.0183,13,13,3,,,,Marcelo Bielsa,https://matchdaynightly.com/clubs/leeds-united/squads/2020-21
+Premier League,2020,Leicester City,38,27,5,26.54,0.0884,0.4754,0.138,0.1127,0.1856,15,15,2,0.8481,7,4,Brendan Rodgers,https://matchdaynightly.com/clubs/leicester-city/squads/2020-21
+Premier League,2020,Liverpool,38,28,7,26.88,0.0768,0.1695,0.517,0.2013,0.0354,17,16,2,0.8385,7,3,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2020-21
+Premier League,2020,Manchester City,38,24,9,26.22,0.089,0.2434,0.4072,0.2264,0.034,12,16,0,0.8622,6,6,Josep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2020-21
+Premier League,2020,Manchester United,38,29,3,25.69,0.0626,0.3363,0.4604,0.1042,0.0364,15,16,0,0.8925,9,9,Ole Gunnar Solskjær,https://matchdaynightly.com/clubs/manchester-united/squads/2020-21
+Premier League,2020,Newcastle United,38,27,2,27.23,0.0101,0.2071,0.5259,0.2568,0,14,15,0,0.7036,8,9,Steve Bruce,https://matchdaynightly.com/clubs/newcastle-united/squads/2020-21
+Premier League,2020,Sheffield United,38,27,7,26.75,0.1235,0.2396,0.2699,0.3334,0.0336,9,9,1,0.7097,11,10,Chris Wilder; Paul Heckingbottom,https://matchdaynightly.com/clubs/sheffield-united/squads/2020-21
+Premier League,2020,Southampton,38,29,4,26.72,0.0117,0.3327,0.4461,0.2042,0.0053,12,12,1,0.8621,10,6,Ralph Hasenhüttl,https://matchdaynightly.com/clubs/southampton/squads/2020-21
+Premier League,2020,Tottenham Hotspur,38,24,4,27.26,0,0.2845,0.4984,0.1261,0.0909,13,12,2,0.7642,7,12,José Mourinho; Ryan Mason,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2020-21
+Premier League,2020,West Bromwich Albion,38,30,7,26.5,0.0695,0.309,0.3774,0.2171,0.027,13,11,0,,,,Slaven Bilic; Sam Allardyce,https://matchdaynightly.com/clubs/west-bromwich-albion/squads/2020-21
+Premier League,2020,West Ham United,38,24,6,27.87,0.0138,0.2507,0.3291,0.2966,0.1099,16,15,2,0.7925,4,9,David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2020-21
+Premier League,2020,Wolverhampton Wanderers,38,27,9,26.37,0.1863,0.2265,0.2766,0.2409,0.0698,14,15,0,0.7641,11,5,Nuno Espírito Santo; Nuno Herlander Simões Espírito Santo,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2020-21
+Premier League,2021,Arsenal,38,27,14,24.52,0.1315,0.5534,0.1689,0.1461,0,16,15,1,0.7332,6,8,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2021-22
+Premier League,2021,Aston Villa,38,31,10,26.17,0.0769,0.3128,0.4886,0.0887,0.033,12,15,1,0.7328,12,5,Dean Smith; Steven Gerrard,https://matchdaynightly.com/clubs/aston-villa/squads/2021-22
+Premier League,2021,Brentford,38,29,7,25.52,0.0014,0.5085,0.3578,0.1322,0,15,15,0,,,,Thomas Frank,https://matchdaynightly.com/clubs/brentford/squads/2021-22
+Premier League,2021,Brighton and Hove Albion,38,26,9,26.29,0.0615,0.3138,0.2766,0.3066,0.0415,14,14,0,0.8301,9,10,Graham Potter,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2021-22
+Premier League,2021,Burnley,38,23,9,28.58,0.0444,0.1299,0.2786,0.4818,0.0653,8,14,1,0.7788,6,8,Sean Dyche; Michael Jackson,https://matchdaynightly.com/clubs/burnley/squads/2021-22
+Premier League,2021,Chelsea,38,26,5,27.45,0.0257,0.2624,0.3389,0.3024,0.0706,12,18,0,0.8904,5,6,Thomas Tuchel,https://matchdaynightly.com/clubs/chelsea/squads/2021-22
+Premier League,2021,Crystal Palace,38,24,6,27.15,0.0326,0.3356,0.2488,0.2741,0.1089,11,11,0,0.6582,8,8,Patrick Vieira,https://matchdaynightly.com/clubs/crystal-palace/squads/2021-22
+Premier League,2021,Everton,38,33,7,26.77,0.0747,0.287,0.4242,0.2068,0.0072,16,15,0,0.8065,13,9,Rafael Benítez; Duncan Ferguson; Frank Lampard,https://matchdaynightly.com/clubs/everton/squads/2021-22
+Premier League,2021,Leeds United,38,29,4,26.15,0.0455,0.4021,0.2084,0.3441,0,12,12,1,0.8046,13,7,Marcelo Bielsa; Jesse Marsch,https://matchdaynightly.com/clubs/leeds-united/squads/2021-22
+Premier League,2021,Leicester City,38,28,4,26.56,0.0683,0.4575,0.22,0.0815,0.1726,14,14,0,0.8179,9,8,Brendan Rodgers,https://matchdaynightly.com/clubs/leicester-city/squads/2021-22
+Premier League,2021,Liverpool,38,27,8,27.82,0.0341,0.2044,0.2987,0.4402,0.0226,17,17,0,0.937,5,6,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2021-22
+Premier League,2021,Manchester City,38,26,7,27.11,0.0042,0.2066,0.5692,0.1945,0.0255,11,16,0,0.945,5,3,Josep Guardiola; Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2021-22
+Premier League,2021,Manchester United,38,29,7,27.33,0.0689,0.248,0.4591,0.0953,0.1287,15,15,1,0.7733,7,7,Ole Gunnar Solskjær; Michael Carrick; Ralf Rangnick,https://matchdaynightly.com/clubs/manchester-united/squads/2021-22
+Premier League,2021,Newcastle United,38,29,4,27.63,0,0.2123,0.389,0.3987,0,14,17,0,0.8393,6,4,Steve Bruce; Graeme Jones; Eddie Howe,https://matchdaynightly.com/clubs/newcastle-united/squads/2021-22
+Premier League,2021,Norwich City,38,28,6,26.27,0.1517,0.2086,0.3141,0.2561,0.0694,14,10,0,,,,Daniel Farke; Dean Smith,https://matchdaynightly.com/clubs/norwich-city/squads/2021-22
+Premier League,2021,Southampton,38,25,5,25.78,0.1113,0.3284,0.3348,0.167,0.0584,12,12,0,0.7245,7,11,Ralph Hasenhüttl,https://matchdaynightly.com/clubs/southampton/squads/2021-22
+Premier League,2021,Tottenham Hotspur,38,25,10,26.62,0.0382,0.3087,0.4114,0.1507,0.091,13,14,1,0.7539,7,6,Nuno Espírito Santo; Antonio Conte,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2021-22
+Premier League,2021,Watford,38,30,9,28.48,0.0675,0.2251,0.2249,0.3684,0.114,20,9,0,,,,Francisco Javier Muñoz Llompart; Claudio Ranieri; Roy Hodgson,https://matchdaynightly.com/clubs/watford/squads/2021-22
+Premier League,2021,West Ham United,38,25,6,28.25,0.0003,0.2415,0.3445,0.2919,0.1218,14,16,0,0.9272,7,6,David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2021-22
+Premier League,2021,Wolverhampton Wanderers,38,26,8,27.41,0.077,0.2058,0.4293,0.2051,0.0828,12,14,1,0.8082,7,8,Bruno Lage,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2021-22
+Premier League,2022,Arsenal,38,26,9,24.76,0.0849,0.5708,0.1721,0.1722,0,14,16,4,0.752,9,10,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2022-23
+Premier League,2022,Aston Villa,38,26,12,27.09,0.0045,0.2846,0.3577,0.2988,0.0543,12,12,2,0.8855,7,12,Steven Gerrard; Aaron Danks; Unai Emery,https://matchdaynightly.com/clubs/aston-villa/squads/2022-23
+Premier League,2022,Bournemouth,38,31,11,26.41,0.0412,0.3649,0.4027,0.1279,0.0634,15,11,0,,,,Scott Parker; Gary O'Neil,https://matchdaynightly.com/clubs/bournemouth/squads/2022-23
+Premier League,2022,Brentford,38,25,8,26.24,0.0706,0.2965,0.4256,0.2072,0,14,10,3,0.8077,6,10,Thomas Frank,https://matchdaynightly.com/clubs/brentford/squads/2022-23
+Premier League,2022,Brighton and Hove Albion,38,29,6,26.39,0.1847,0.2416,0.2385,0.3159,0.0194,15,15,0,0.758,13,10,Graham Potter; Roberto De Zerbi,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2022-23
+Premier League,2022,Chelsea,38,32,8,26.38,0.054,0.4378,0.2542,0.1362,0.1179,18,16,0,0.5943,17,11,Thomas Tuchel; Graham Potter; Bruno Saltor; Frank Lampard,https://matchdaynightly.com/clubs/chelsea/squads/2022-23
+Premier League,2022,Crystal Palace,38,26,9,26.83,0.0815,0.3849,0.118,0.3405,0.0751,12,12,2,0.8701,8,6,Patrick Vieira; Patrick McCarthy; Roy Hodgson,https://matchdaynightly.com/clubs/crystal-palace/squads/2022-23
+Premier League,2022,Everton,38,28,11,26.7,0.0354,0.2959,0.3367,0.2854,0.0466,14,14,2,0.5652,10,15,Frank Lampard; Sean Dyche,https://matchdaynightly.com/clubs/everton/squads/2022-23
+Premier League,2022,Fulham,38,29,8,28.28,0.0026,0.0868,0.5684,0.2079,0.1343,17,15,0,,,,Marco Silva; Marco Alexandre Saraiva da Silva,https://matchdaynightly.com/clubs/fulham/squads/2022-23
+Premier League,2022,Leeds United,38,29,6,25.37,0.0996,0.3615,0.3481,0.1908,0,13,14,0,0.6165,12,12,Jesse Marsch; Michael Skubala; Javier Gracia; Sam Allardyce,https://matchdaynightly.com/clubs/leeds-united/squads/2022-23
+Premier League,2022,Leicester City,38,28,6,26.2,0.0238,0.3961,0.4044,0.0985,0.0772,14,15,0,0.8104,6,6,Brendan Rodgers; Adam Sadler; Dean Smith,https://matchdaynightly.com/clubs/leicester-city/squads/2022-23
+Premier League,2022,Liverpool,38,28,7,27.47,0.0668,0.2335,0.2655,0.4105,0.0238,14,14,1,0.8902,7,6,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2022-23
+Premier League,2022,Manchester City,38,24,8,27.25,0.0348,0.1708,0.4728,0.3217,0,13,12,0,0.7772,9,11,Josep Guardiola i Sala; Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2022-23
+Premier League,2022,Manchester United,38,26,11,27.03,0.028,0.3596,0.2705,0.328,0.0139,13,14,1,0.7069,9,12,Erik ten Hag,https://matchdaynightly.com/clubs/manchester-united/squads/2022-23
+Premier League,2022,Newcastle United,38,27,5,27.36,0.0109,0.3453,0.2315,0.4081,0.0042,12,14,2,0.7655,6,8,Eddie Howe,https://matchdaynightly.com/clubs/newcastle-united/squads/2022-23
+Premier League,2022,Nottingham Forest,38,33,7,26.61,0.0002,0.4254,0.2418,0.2469,0.0856,14,13,1,,,,Steve Cooper,https://matchdaynightly.com/clubs/nottingham-forest/squads/2022-23
+Premier League,2022,Southampton,38,36,4,24.78,0.274,0.1526,0.4894,0.0539,0.0301,15,15,1,0.6109,17,6,Ralph Hasenhüttl; Nathan Jones; Rubén Sellés,https://matchdaynightly.com/clubs/southampton/squads/2022-23
+Premier League,2022,Tottenham Hotspur,38,29,4,27.66,0.0061,0.2638,0.3327,0.2502,0.1471,17,16,1,0.7634,12,8,Antonio Conte; Cristian Stellini; Ryan Mason,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2022-23
+Premier League,2022,West Ham United,38,25,7,28.31,0.001,0.1547,0.5094,0.2193,0.1156,14,13,1,0.7331,10,10,David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2022-23
+Premier League,2022,Wolverhampton Wanderers,38,32,7,26.76,0.0422,0.254,0.4508,0.1721,0.0809,14,14,0,0.6397,16,10,Bruno Lage; Steve Davis; Julen Lopetegui,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2022-23
+Premier League,2023,Arsenal,38,25,7,25.11,0.0003,0.5713,0.3807,0.0476,0,15,15,2,0.7654,4,5,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2023-24
+Premier League,2023,Aston Villa,38,31,8,27.01,0.0176,0.1641,0.5861,0.2213,0.0108,13,16,1,0.7581,11,6,Unai Emery,https://matchdaynightly.com/clubs/aston-villa/squads/2023-24
+Premier League,2023,Bournemouth,38,30,7,25.75,0.1681,0.3095,0.3856,0.0601,0.0767,18,13,1,0.7983,11,12,Andoni Iraola,https://matchdaynightly.com/clubs/bournemouth/squads/2023-24
+Premier League,2023,Brentford,38,28,11,26.73,0.0196,0.2651,0.4112,0.2412,0.063,17,18,1,0.7537,8,5,Thomas Frank,https://matchdaynightly.com/clubs/brentford/squads/2023-24
+Premier League,2023,Brighton and Hove Albion,38,30,9,25.98,0.1715,0.3242,0.1588,0.2616,0.0839,16,13,0,0.6837,12,11,Roberto De Zerbi,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2023-24
+Premier League,2023,Burnley,38,31,2,24.54,0.1873,0.4725,0.2202,0.0976,0.0224,18,15,0,,,,Vincent Kompany,https://matchdaynightly.com/clubs/burnley/squads/2023-24
+Premier League,2023,Chelsea,38,32,16,24.29,0.1174,0.5761,0.2392,0,0.0673,14,16,0,0.4907,19,19,Mauricio Pochettino,https://matchdaynightly.com/clubs/chelsea/squads/2023-24
+Premier League,2023,Crystal Palace,38,26,11,26.85,0.0482,0.262,0.4496,0.1873,0.0529,9,10,1,0.8105,7,7,Roy Hodgson; Patrick McCarthy; Oliver Glasner,https://matchdaynightly.com/clubs/crystal-palace/squads/2023-24
+Premier League,2023,Everton,38,26,6,27.19,0.0113,0.3881,0.1944,0.2773,0.1289,11,15,2,0.7318,10,12,Sean Dyche,https://matchdaynightly.com/clubs/everton/squads/2023-24
+Premier League,2023,Fulham,38,25,9,28.47,0.002,0.1061,0.5913,0.2058,0.0948,16,17,1,0.7162,8,12,Marco Alexandre Saraiva da Silva,https://matchdaynightly.com/clubs/fulham/squads/2023-24
+Premier League,2023,Liverpool,38,30,8,26.43,0.0914,0.4095,0.167,0.332,0,18,16,0,0.7456,10,8,Jürgen Klopp,https://matchdaynightly.com/clubs/liverpool/squads/2023-24
+Premier League,2023,Luton Town,38,28,10,26.75,0.0021,0.3065,0.3507,0.3407,0,13,16,2,,,,Rob Edwards,https://matchdaynightly.com/clubs/luton-town/squads/2023-24
+Premier League,2023,Manchester City,38,25,5,26.74,0.0293,0.3209,0.314,0.2622,0.0736,12,15,0,0.8292,6,5,Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2023-24
+Premier League,2023,Manchester United,38,31,12,26.2,0.1919,0.1499,0.4224,0.1988,0.0371,17,17,1,0.7404,12,7,Erik ten Hag,https://matchdaynightly.com/clubs/manchester-united/squads/2023-24
+Premier League,2023,Newcastle United,38,32,3,27.26,0.1158,0.1967,0.2488,0.3828,0.056,12,20,0,0.9078,11,6,Eddie Howe,https://matchdaynightly.com/clubs/newcastle-united/squads/2023-24
+Premier League,2023,Nottingham Forest,38,33,8,25.77,0.0068,0.404,0.3736,0.2001,0.0155,16,13,0,0.5297,17,17,Steve Cooper; Nuno Herlander Simões Espírito Santo,https://matchdaynightly.com/clubs/nottingham-forest/squads/2023-24
+Premier League,2023,Sheffield United,38,35,9,25.77,0.1322,0.3566,0.2394,0.2633,0.0085,17,10,0,,,,Paul Heckingbottom; Chris Wilder,https://matchdaynightly.com/clubs/sheffield-united/squads/2023-24
+Premier League,2023,Tottenham Hotspur,38,29,7,25.25,0.1215,0.346,0.417,0.1129,0.0026,18,16,1,0.6155,13,13,Ange Postecoglou,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2023-24
+Premier League,2023,West Ham United,38,26,6,28.44,0.0029,0.0804,0.5744,0.2493,0.093,15,14,0,0.7416,7,6,David Moyes,https://matchdaynightly.com/clubs/west-ham-united/squads/2023-24
+Premier League,2023,Wolverhampton Wanderers,38,27,12,26.72,0.0328,0.3958,0.1824,0.3301,0.059,14,13,1,0.8695,9,14,Gary O'Neil,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2023-24
+Premier League,2024,Arsenal,38,25,13,25.89,0.0604,0.3104,0.4541,0.1751,0,14,17,2,0.8746,6,6,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2024-25
+Premier League,2024,Aston Villa,38,28,6,27.1,0.0326,0.2633,0.4234,0.2746,0.006,13,16,1,0.8321,11,14,Unai Emery,https://matchdaynightly.com/clubs/aston-villa/squads/2024-25
+Premier League,2024,Bournemouth,38,29,9,25.17,0.1545,0.3344,0.3326,0.1311,0.0473,18,13,1,0.782,9,10,Andoni Iraola,https://matchdaynightly.com/clubs/bournemouth/squads/2024-25
+Premier League,2024,Brentford,38,28,7,25.85,0.0545,0.4048,0.3224,0.2134,0.0048,17,10,5,0.8917,11,11,Thomas Frank,https://matchdaynightly.com/clubs/brentford/squads/2024-25
+Premier League,2024,Brighton and Hove Albion,38,32,10,24.9,0.2538,0.3924,0.1592,0.1287,0.0659,18,18,0,0.7596,11,9,Fabian Hürzeler,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2024-25
+Premier League,2024,Chelsea,38,29,6,23.78,0.0328,0.7072,0.2599,0,0,10,15,1,0.7815,12,15,Enzo Maresca,https://matchdaynightly.com/clubs/chelsea/squads/2024-25
+Premier League,2024,Crystal Palace,38,29,8,26.31,0.0538,0.23,0.5813,0.1201,0.0147,12,13,2,0.7213,11,8,Oliver Glasner,https://matchdaynightly.com/clubs/crystal-palace/squads/2024-25
+Premier League,2024,Everton,38,26,9,28.07,0.0048,0.3385,0.2545,0.2652,0.137,12,13,1,0.7791,10,10,Sean Dyche; David Moyes,https://matchdaynightly.com/clubs/everton/squads/2024-25
+Premier League,2024,Fulham,38,26,2,28.13,0.0034,0.2003,0.6128,0.0938,0.0898,15,11,3,0.7757,9,8,Marco Alexandre Saraiva da Silva,https://matchdaynightly.com/clubs/fulham/squads/2024-25
+Premier League,2024,Ipswich Town,38,32,3,25.86,0.0926,0.2955,0.4992,0.1127,0,11,14,0,,,,Kieran McKenna,https://matchdaynightly.com/clubs/ipswich-town/squads/2024-25
+Premier League,2024,Leicester City,38,32,6,26.64,0.1173,0.2653,0.3821,0.1599,0.0755,15,12,0,,,,Steve Cooper; Ben Dawson; Ruud van Nistelrooij,https://matchdaynightly.com/clubs/leicester-city/squads/2024-25
+Premier League,2024,Liverpool,38,24,5,27.25,0.0003,0.2393,0.4414,0.2302,0.0887,17,12,1,0.9969,2,8,Arne Slot,https://matchdaynightly.com/clubs/liverpool/squads/2024-25
+Premier League,2024,Manchester City,38,30,6,26.91,0.1282,0.2775,0.1573,0.3067,0.1303,13,17,0,0.8111,10,5,Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2024-25
+Premier League,2024,Manchester United,38,31,10,25.56,0.1834,0.1929,0.3917,0.2236,0.0084,15,13,0,0.6895,13,13,Erik ten Hag; Ruud van Nistelrooij; Ruben Filipe Marques Diogo Amorim,https://matchdaynightly.com/clubs/manchester-united/squads/2024-25
+Premier League,2024,Newcastle United,38,24,6,27.47,0.0665,0.2988,0.2562,0.3197,0.0588,9,11,1,0.9887,2,10,Eddie Howe,https://matchdaynightly.com/clubs/newcastle-united/squads/2024-25
+Premier League,2024,Nottingham Forest,38,23,4,26.24,0.0007,0.458,0.3276,0.2098,0.0039,14,13,2,0.7481,8,18,Nuno Herlander Simões Espírito Santo,https://matchdaynightly.com/clubs/nottingham-forest/squads/2024-25
+Premier League,2024,Southampton,38,36,2,25.28,0.1766,0.2587,0.4535,0.0897,0.0215,15,15,0,,,,Russell Martin; Simon Rusk; Ivan Juric,https://matchdaynightly.com/clubs/southampton/squads/2024-25
+Premier League,2024,Tottenham Hotspur,38,31,9,25.08,0.1363,0.4152,0.3401,0.0916,0.0167,17,14,0,0.7069,13,11,Ange Postecoglou,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2024-25
+Premier League,2024,West Ham United,38,27,2,28.23,0.0266,0.1431,0.4549,0.3001,0.0753,17,12,1,0.6373,12,11,Julen Lopetegui; Graham Potter,https://matchdaynightly.com/clubs/west-ham-united/squads/2024-25
+Premier League,2024,Wolverhampton Wanderers,38,32,5,26.96,0.0081,0.3453,0.3391,0.2817,0.0258,17,13,0,0.7114,16,11,Gary O'Neil; Vítor Manuel de Oliveira Lopes Pereira,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2024-25
+Premier League,2025,Arsenal,38,25,4,26.12,0.027,0.3741,0.4246,0.1742,0,12,18,1,0.6973,9,9,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2025-26
+Premier League,2025,Aston Villa,38,30,9,28.09,0.0026,0.2254,0.4156,0.3409,0.0156,12,11,0,0.8915,11,9,Unai Emery,https://matchdaynightly.com/clubs/aston-villa/squads/2025-26
+Premier League,2025,Bournemouth,38,26,10,25.05,0.1537,0.256,0.5354,0.0262,0.0286,15,14,2,0.6032,11,14,Andoni Iraola,https://matchdaynightly.com/clubs/bournemouth/squads/2025-26
+Premier League,2025,Brentford,38,26,10,25.3,0.0022,0.6075,0.2706,0.0685,0.0512,16,12,1,0.7759,10,12,Keith Andrews,https://matchdaynightly.com/clubs/brentford/squads/2025-26
+Premier League,2025,Brighton and Hove Albion,38,28,4,26.19,0.0638,0.4185,0.2879,0.001,0.2288,14,19,1,0.878,9,13,Fabian Hürzeler,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2025-26
+Premier League,2025,Burnley,38,28,6,27.12,0.0002,0.408,0.319,0.1054,0.1674,17,12,0,,,,Scott Parker; Michael Jackson,https://matchdaynightly.com/clubs/burnley/squads/2025-26
+Premier League,2025,Chelsea,38,30,6,24.18,0.0874,0.5393,0.3733,0,0,11,14,0,0.759,11,10,Enzo Maresca; Calum McFarlane; Liam Rosenior,https://matchdaynightly.com/clubs/chelsea/squads/2025-26
+Premier League,2025,Crystal Palace,38,30,7,26.25,0.0392,0.2023,0.5379,0.2048,0.0159,16,13,1,0.8342,11,10,Oliver Glasner,https://matchdaynightly.com/clubs/crystal-palace/squads/2025-26
+Premier League,2025,Everton,38,22,10,27.44,0.029,0.3258,0.2963,0.2924,0.0565,9,12,3,0.8023,6,10,David Moyes,https://matchdaynightly.com/clubs/everton/squads/2025-26
+Premier League,2025,Fulham,38,24,5,28.23,0.036,0.0693,0.4312,0.2936,0.1698,16,16,1,0.9273,4,6,Marco Alexandre Saraiva da Silva,https://matchdaynightly.com/clubs/fulham/squads/2025-26
+Premier League,2025,Leeds United,38,24,7,26.86,0.001,0.1627,0.7835,0.0002,0.0527,15,12,0,,,,Daniel Farke,https://matchdaynightly.com/clubs/leeds-united/squads/2025-26
+Premier League,2025,Liverpool,38,24,9,26.65,0.0152,0.464,0.2749,0.0979,0.148,14,15,1,0.7381,9,9,Arne Slot,https://matchdaynightly.com/clubs/liverpool/squads/2025-26
+Premier League,2025,Manchester City,38,27,9,25.46,0.0853,0.2808,0.4836,0.1502,0,14,16,1,0.7148,9,12,Pep Guardiola,https://matchdaynightly.com/clubs/manchester-city/squads/2025-26
+Premier League,2025,Manchester United,38,27,7,26.19,0.1583,0.2225,0.3384,0.2119,0.069,15,14,1,0.7384,8,12,Ruben Filipe Marques Diogo Amorim; Darren Fletcher; Michael Carrick,https://matchdaynightly.com/clubs/manchester-united/squads/2025-26
+Premier League,2025,Newcastle United,38,26,4,26.82,0.0982,0.309,0.3013,0.0969,0.1946,10,14,0,0.7549,9,7,Eddie Howe,https://matchdaynightly.com/clubs/newcastle-united/squads/2025-26
+Premier League,2025,Nottingham Forest,38,31,5,25.97,0.0181,0.5182,0.3486,0.02,0.0951,16,15,2,0.7414,16,8,Nuno Herlander Simões Espírito Santo; Ange Postecoglou; Sean Dyche; Vítor Manuel de Oliveira Lopes Pereira,https://matchdaynightly.com/clubs/nottingham-forest/squads/2025-26
+Premier League,2025,Sunderland,38,29,9,25.34,0.1608,0.3127,0.3611,0.1654,0,17,14,1,,,,Régis Le Bris,https://matchdaynightly.com/clubs/sunderland/squads/2025-26
+Premier League,2025,Tottenham Hotspur,38,31,8,25.41,0.1316,0.248,0.5419,0.0785,0,17,17,0,0.7725,9,9,Thomas Frank; Igor Tudor; Roberto De Zerbi,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2025-26
+Premier League,2025,West Ham United,38,32,5,26.34,0.0995,0.2256,0.501,0.1409,0.0331,17,10,1,0.5677,17,12,Graham Potter; Nuno Herlander Simões Espírito Santo,https://matchdaynightly.com/clubs/west-ham-united/squads/2025-26
+Premier League,2025,Wolverhampton Wanderers,38,31,8,25.87,0.0571,0.441,0.3223,0.1579,0.0217,17,15,0,0.6674,14,15,Vítor Manuel de Oliveira Lopes Pereira; James Collins; Rob Edwards,https://matchdaynightly.com/clubs/wolverhampton-wanderers/squads/2025-26
+Premier League,2026,Arsenal,15,23,2,27.1,0.0385,0.2399,0.6058,0.1157,0,11,10,4,0.8335,3,5,Mikel Arteta,https://matchdaynightly.com/clubs/arsenal/squads/2026-27
+Premier League,2026,Aston Villa,15,25,5,27.04,0.1432,0.2022,0.2326,0.381,0.041,15,9,1,0.6207,11,16,Unai Emery,https://matchdaynightly.com/clubs/aston-villa/squads/2026-27
+Premier League,2026,Bournemouth,15,23,2,26.27,0.1101,0.3294,0.3956,0.0815,0.0835,15,7,9,0.9008,4,7,Marco Rose,https://matchdaynightly.com/clubs/bournemouth/squads/2026-27
+Premier League,2026,Brentford,15,21,8,25.73,0.0202,0.3999,0.5377,0.0286,0.0136,16,11,6,0.8258,5,10,Keith Andrews,https://matchdaynightly.com/clubs/brentford/squads/2026-27
+Premier League,2026,Brighton and Hove Albion,15,25,4,25.44,0.1722,0.3678,0.3135,0,0.1465,20,11,6,0.7425,11,14,Fabian Hürzeler,https://matchdaynightly.com/clubs/brighton-and-hove-albion/squads/2026-27
+Premier League,2026,Chelsea,15,26,4,25.54,0.1206,0.502,0.2443,0,0.133,10,10,3,0.602,12,16,Xabi Alonso,https://matchdaynightly.com/clubs/chelsea/squads/2026-27
+Premier League,2026,Coventry City,15,23,4,26.61,0.1227,0.0392,0.5874,0.1709,0.0798,11,9,3,,,,Frank Lampard,https://matchdaynightly.com/clubs/coventry-city/squads/2026-27
+Premier League,2026,Crystal Palace,15,27,3,26.23,0.0818,0.2405,0.418,0.2291,0.0306,15,10,4,0.7236,10,13,Pierre Sage; Thomas Frank,https://matchdaynightly.com/clubs/crystal-palace/squads/2026-27
+Premier League,2026,Everton,15,22,5,26.45,0.1436,0.2686,0.3332,0.163,0.0914,10,7,6,0.9105,4,4,David Moyes,https://matchdaynightly.com/clubs/everton/squads/2026-27
+Premier League,2026,Fulham,15,23,5,26.8,0.0731,0.2576,0.3133,0.2574,0.0986,15,9,4,0.7391,7,8,Álvaro Arbeloa,https://matchdaynightly.com/clubs/fulham/squads/2026-27
+Premier League,2026,Hull City,15,27,4,27.11,0.0398,0.3964,0.1966,0.2923,0.0749,16,11,4,,,,Sergej Jakirovic,https://matchdaynightly.com/clubs/hull-city/squads/2026-27
+Premier League,2026,Ipswich Town,15,24,1,26.38,0.0681,0.2363,0.4628,0.2328,0,14,10,6,,,,Gary O'Neil,https://matchdaynightly.com/clubs/ipswich-town/squads/2026-27
+Premier League,2026,Leeds United,15,21,6,27.06,0,0.1826,0.6215,0.1959,0,11,7,5,0.6985,6,9,Daniel Farke,https://matchdaynightly.com/clubs/leeds-united/squads/2026-27
+Premier League,2026,Liverpool,15,21,4,26.19,0.0726,0.3819,0.3526,0.0165,0.1764,13,8,5,0.7159,7,10,Andoni Iraola,https://matchdaynightly.com/clubs/liverpool/squads/2026-27
+Premier League,2026,Manchester City,15,23,6,25.46,0.0401,0.3511,0.5172,0.0915,0,13,10,4,0.7509,9,13,Enzo Maresca,https://matchdaynightly.com/clubs/manchester-city/squads/2026-27
+Premier League,2026,Manchester United,15,23,6,26.95,0.0718,0.2669,0.3785,0.2028,0.08,12,8,3,0.8522,4,8,Michael Carrick; Mauricio Pochettino,https://matchdaynightly.com/clubs/manchester-united/squads/2026-27
+Premier League,2026,Newcastle United,15,23,9,25.59,0.1078,0.4112,0.2996,0.1186,0.0628,14,12,3,0.7432,7,10,Matthias Jaissle,https://matchdaynightly.com/clubs/newcastle-united/squads/2026-27
+Premier League,2026,Nottingham Forest,15,21,4,26.78,0,0.3561,0.4402,0.0991,0.1046,14,7,4,0.7445,4,14,Oliver Glasner,https://matchdaynightly.com/clubs/nottingham-forest/squads/2026-27
+Premier League,2026,Sunderland,15,25,4,26.48,0.0816,0.4006,0.2644,0.1545,0.0989,16,6,1,0.8467,7,11,Régis Le Bris,https://matchdaynightly.com/clubs/sunderland/squads/2026-27
+Premier League,2026,Tottenham Hotspur,15,26,4,25.74,0.1108,0.2189,0.4981,0.1707,0.0015,16,11,1,0.5813,12,17,Roberto De Zerbi,https://matchdaynightly.com/clubs/tottenham-hotspur/squads/2026-27
